@@ -1,7 +1,9 @@
 # 01 — Source Inventory
 
-> Corpus: `~/Documents/GitHub/KL-old/ref/` (see `00` §2 for the
-> `refs` vs `ref` discrepancy, AM-01). Read-only; nothing in the corpus was
+> Corpus: `~/Documents/GitHub/KL-old/ref/` — confirmed by the project
+> owner on 2026-12-20 as the correct and authorized corpus; the briefed
+> `refs/` path was a typographical error (AM-01, resolved; see `00` §2).
+> Read-only; nothing in the corpus was
 > modified. HTML files are Wayback Machine captures of
 > `http://www.haxial.com/products/compiler/docs/` (and one `HCLibDoc/`
 > navigation capture). Capture dates below are the Wayback timestamp embedded

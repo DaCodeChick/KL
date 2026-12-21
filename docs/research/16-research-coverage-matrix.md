@@ -96,4 +96,4 @@ ID and evidence label in its topical document.
 - **Never documented:** keyword list, import mechanism, general
   conversions, function-implementation definition, record creation,
   diagnostic model, GC algorithm, executable format.
-- All 62 register entries (AM-01 … AM-62) are open; see `15`.
+- 61 of 62 register entries (AM-02 … AM-62) remain open; AM-01 was resolved by project-owner confirmation on 2026-12-20 (`KL-old/ref/` is the authorized corpus; `refs/` was a typographical error); see `15`.

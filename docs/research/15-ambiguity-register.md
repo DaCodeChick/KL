@@ -1,16 +1,17 @@
 # 15 — Ambiguity Register
 
-Every entry is **open** at the end of Phase R1. Nothing here is resolved
-by inference from other languages. "Status" uses the evidence classes
-from `00` §3. A later specification phase must either resolve each entry
-from new primary evidence or make an explicit, recorded decision —
-it must not silently adopt one reading.
+All entries are **open** except AM-01, which was resolved by project-owner
+confirmation on 2026-12-20 (see below). Nothing here is resolved by
+inference from other languages. "Status" uses the evidence classes
+from `00` §3. A later specification phase must either resolve each
+remaining entry from new primary evidence or make an explicit, recorded
+decision — it must not silently adopt one reading.
 
 ## A. Corpus / provenance
 
 | ID | Question | Sources | Status |
 |---|---|---|---|
-| AM-01 | Briefed path `KL-old/refs` does not exist; singular `KL-old/ref/` was used as the intended corpus. Was a different `refs` corpus intended? | Brief vs directory listing | **AMBIGUOUS** — confirm owner intent before later phases. |
+| AM-01 | Briefed path `KL-old/refs` does not exist; singular `KL-old/ref/` was used as the intended corpus. Was a different `refs` corpus intended? | Brief vs directory listing; project-owner confirmation, 2026-12-20 | **RESOLVED** — owner confirms `~/Documents/GitHub/KL-old/ref/` is the correct and authorized historical reference corpus; the original `refs/` path was a typographical error. All existing source-access restrictions remain in effect. |
 | AM-62 | HTML companion `*_files/` directories and S17's `op-pref-form.gif` are absent; one precedence-form image is unrecoverable. | S17, `01` §1 | **UNDOCUMENTED** (lost evidence). |
 
 ## B. Lexical / syntax

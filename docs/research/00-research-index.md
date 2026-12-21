@@ -17,7 +17,7 @@ method*, *ErrorResponse*, …) and marking every substantive finding with its
 evidence class. This index orients a reader; the topical documents are the
 evidence record.
 
-## 2. Reference authority and path discrepancy
+## 2. Reference authority and path discrepancy (resolved)
 
 | Item | Finding |
 |---|---|
@@ -25,7 +25,7 @@ evidence record.
 | Path actually present | `~/Documents/GitHub/KL-old/ref` (singular) |
 | Evidence class | **DOCUMENTED** (directory listing at research time) — the briefed plural path does not exist; the singular `ref/` contains exactly the historical Haxial HTML documentation and one `.kl` example described in the brief. |
 | Handling | The singular `ref/` was treated as the intended designated corpus. **No other source was substituted** — in particular, no other repository's `refs`/`corpus` directory, and nothing under `KL-old/src`, `KL-old/stdlib`, or `KL-old/examples`, was read for language behaviour. Only directory *names* under `KL-old/` were listed to locate `ref/`. |
-| Residual risk | If the plural path was intended to be a different, later corpus, this research is incomplete by definition. This is registered as **AM-01** and must be confirmed by the project owner before any later phase. |
+| Resolution (AM-01) | **RESOLVED by project-owner confirmation, 2026-12-20:** `~/Documents/GitHub/KL-old/ref/` is the correct and authorized historical reference corpus; the original `refs/` path was a typographical error. All existing source-access restrictions remain in effect. This is an owner-authority resolution, not evidence from the corpus itself. |
 
 All 26 files under `KL-old/ref/` (25 HTML, 1 `.kl`) were inventoried and
 examined. See `01-source-inventory.md` for per-file provenance (Wayback
