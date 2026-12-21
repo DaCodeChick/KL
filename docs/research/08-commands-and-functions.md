@@ -97,7 +97,8 @@ References"):
 
 Only a handful of non-module commands are defined anywhere:
 
-- `set` / `Set`, `incr`, `decr`, assignment shortcuts (S25).
+- `set` / `Set`, `incr`, `decr`, assignment shortcuts (S25); `inc` in
+  S06's retry example (third spelling — AM-63).
 - `if`/`elif`/`else`/`eif`, `ifnot`, `goto`, `loc`, `repeat`/`erepeat`,
   `break`, `continue`, conditional gotos `GotoIf`, `GotoIfNot`,
   `GotoIfEQZ`, `GotoIfNEQZ`, `GotoIfDecr` (S08).

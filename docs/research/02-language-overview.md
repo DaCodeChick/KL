@@ -86,9 +86,12 @@ evaluation), and where it does not, the topic is marked UNDOCUMENTED.
 
 ## 6. Documentation index as the map of intent
 
-S10 lists 22 core documentation pages and 3 module pages as present, plus
-17 module pages "to be added" and 5 third-party libraries. Only 25 of
-those 47 linked targets exist in the corpus. The index is therefore
+S10 lists 47 linked targets: 22 core documentation pages, 1 HCLibDoc
+index, 3 module pages (MText, MArray, MURL), 16 module pages "to be
+added", and 5 third-party libraries. Only 24 of the 47 linked targets
+are present in the corpus (20 core + HCLibDoc + 3 modules; the two
+missing core pages are Function Implementations and Configurations).
+The 25th HTML file in the corpus is S10, the index itself. The index is therefore
 evidence of **ambition, not delivery**; `12` and `16` keep the two strictly
 separate.
 

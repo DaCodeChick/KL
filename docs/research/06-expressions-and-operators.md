@@ -184,7 +184,7 @@ is "circular add" (S01, §7).
 ## 6. Reference / pointer functions
 
 Documented in S18 (pointers) and S24 (`TAny`); no general reference-function
-catalogue exists (S21 is obsolete). See `10` §3 for the pointer function
+catalogue exists (S21 is obsolete). See `10` §7 for the pointer function
 table (`MakePtr`, `TargetOf`, `GetTarget`, `MovePtrFwd`, …,
 `EqualTarget`, `EqualPtr`, `IsNullPtr`, `PtrToUInt`, `UIntToPtr`).
 Reference-specific functions such as `EqualNull` (used in S07's unary
@@ -197,8 +197,10 @@ corpus. See AM-33.
   the remainder of the command is skipped and an error message displayed
   if uncaught. No silent truncation. **DOCUMENTED** (S01).
 - Overflow is checked against the **destination variable's** capacity in
-  S01's example (255). Interaction with silent upgrading (S25) — which
-  width is checked — is **AMBIGUOUS** (AM-36).
+  S01's example (255). Interaction with silent upgrading (S25): when the
+  compiler upgrades a variable, S25 states checking is at the upgraded
+  width (32-bit for an upgraded `TUInt8`); upgrading itself is permitted,
+  not guaranteed. See AM-36.
 - "Circular add" wraps modulo the maximum; never overflows. **DOCUMENTED
   as existence only** (S01): no function name, symbol, or syntax is given.
   **UNDOCUMENTED** (AM-12). Whether circular variants exist for other
@@ -214,10 +216,10 @@ corpus. See AM-33.
   and the prefix form `Sub[Div[Add[a,b], Add[x,Mul[y,Div[6,3]]]], Mul[52,Sub[34,1]]]`
   are asserted equal with answer **4149**, annotated "divide and multiply
   are NOT given higher precedence". **EXAMPLE-SUPPORTED** (S26).
-  *Research note (INFERRED verification):* this is consistent with
-  left-to-right evaluation of the infix form, but the value was not
-  independently recomputed as evidence of KL semantics — it is recorded
-  as the example's own claim.*
+  Recomputed from the primary sources: `627562 / 107` with truncating
+  integer division (S25: fractional part discarded) = 5865, and
+  `5865 − 52 × 33` = `5865 − 1716` = **4149** — the example's claimed
+  answer, consistent with the documented left-to-right rule.
 
 ## 8. Functions vs commands (summary, S07)
 

@@ -12,7 +12,7 @@ cross-referenced).
 ```
 {Example program for Haxial Compiler}
 module MyProgram;
-  cmd Initialize;      (lines 4–131: main demonstration)
+  cmd Initialize;      (lines 6–135: main demonstration)
   cmd AppendSecretCodeNumber;  (prm inMsg, inCodeNum, outTest)
   cmd TestSomeArithmetic;
   cmd RepetitionTest;
@@ -21,7 +21,7 @@ emodule MyProgram;
 SetInitCmd MyProgram.Initialize;
 ```
 
-All four `cmd` blocks use lowercase `cmd`/`ecmd`, `var`, `prm`, `set`,
+All five `cmd` blocks use lowercase `cmd`/`ecmd`, `var`, `prm`, `set`,
 `if`/`elif`/`else`/`eif`, `goto`/`loc`, `repeat`/`erepeat` — the
 lowercase generation (S03/S09/S25), **not** the capitalised generation
 of S02/S18. **EXAMPLE-SUPPORTED** (S26).
@@ -35,8 +35,10 @@ of S02/S18. **EXAMPLE-SUPPORTED** (S26).
 - `var temperature, uint; set temperature, 19;` — `var` without initial
   value, then `set`. **EXAMPLE-SUPPORTED** (rule in S25).
 - `MText.Set msg, "The temperature is ";` — `MText.Set` on a `TText`
-  variable (not an `RText` object). **EXAMPLE-SUPPORTED**; conflicts
-  with S15's object model (AM-06).
+  variable (not an `RText` object). The command itself is **DOCUMENTED
+  in S12** (destination/source text variables; second parameter
+  `Ref[ReadOnly[TText]]`); this S26 usage is **EXAMPLE-SUPPORTED** and
+  conflicts with S15's `RText` object model (AM-06).
 - Comment admits `MText.AppendDecInt` "is not working currently, so
   instead we are using AppendUInt32": `MText.AppendUInt32 msg,
   temperature, kDecimal;`. **EXAMPLE-SUPPORTED** — a historical bug
@@ -140,17 +142,18 @@ block).
 | S03 | `module MyProgram; cmd Test; MCLI.Output "Hello"; ecmd;` and parameter copy-in/copy-out, reference-parameter examples | DOCUMENTED rules with illustrative examples |
 | S06 | `ErrorResponse`/`ContinueError`/`CancelError` chains; `enum kMyError` | The **only** `enum` evidence in the corpus |
 | S07 | `Add[56, Mul[89,3]]`, infix/prefix equivalences, `set` examples | DOCUMENTED rules |
-| S08 | `if` 5-branch trace; `repeat` grid; `break 2`; goto-equivalence of `repeat` | DOCUMENTED rules |
+| S08 | `if` 5-branch trace; `repeat` grid; `break 2`; goto-equivalence of `repeat`; Multi-Value Switch and Action Switch examples (`switch a, b; case 1, 60;`, nested switches, stacked `case` lines, `default;` no colon) — proposal/pattern syntax, not established behaviour | DOCUMENTED rules; switch syntax as proposal/pattern (AM-50) |
 | S09 | `module MyProgram;`, `var x, uint, 123;`, `MText.AppendChar` | DOCUMENTED rules |
 | S19 | `record TPerson`, `tuple TRect`, deferred-evaluation numbering | DOCUMENTED rules; instance creation is TO DO |
-| S23 | `translate`/`switch` examples | Unfinished page — EXAMPLE-SUPPORTED only |
+| S23 | `translate` examples; `switch` example with `default:` (colon) and range case `300 .. 399` | Unfinished page — EXAMPLE-SUPPORTED only; switch syntax also in S08 (see above) |
 | S25 | `module MyProgram; cmd BakeChippies; …` full-path example; `loc` variable/command name clash | DOCUMENTED rules |
 | S02 | `Module`/`Command`/`Parameter`/`Function` examples | Capitalised generation — AM-05 |
-| S18 | `Command TestPtrs; Parameter inA, Ptr[TUInt32]; …` | Capitalised generation — AM-05 |
+| S18 | `Command TestPtrs; Parameter inA, Ptr[TUInt32]; …` **and** lowercase `cmd Test1; prm inX, uint16; … ecmd;` (`Load`/`Store` example) | Mixed generations within one page — AM-05 |
 
 ## 4. Cross-example contradictions (recorded, not resolved)
 
-1. **Syntax generation:** S26 (lowercase) vs S02/S18 (capitalised) vs
+1. **Syntax generation:** S26 (lowercase) vs S02 (capitalised) vs
+   S18 (mixed: capitalised and lowercase examples on one page) vs
    S15/S13 body (`::`). AM-05, AM-07.
 2. **Text/array model:** S26's `TText`/`TArray[uint32]` variables vs
    S15/S13's `RText`/`RNumArray` objects. AM-06.

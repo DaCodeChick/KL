@@ -109,6 +109,8 @@ Every declaration is a command invocation (S09, S03). Documented forms:
   bigger size (e.g. `TUInt16` → `TUInt32`); declared size is a **minimum**.
   Compile-time constant-range checking still uses the declared size, but
   the runtime value may exceed it; programmers must not rely on either.
+  S25's example states an upgraded `TUInt8` may be a `TUInt32` "with
+  32-bit arithmetic being performed (and with 32-bit overflow checking)".
   **Not** applied to record attributes. **DOCUMENTED** (S25 Silent
   Upgrading of Size). See `05` §7, `06` §7 (AM-36).
 
@@ -123,13 +125,18 @@ Every declaration is a command invocation (S09, S03). Documented forms:
   `<<=`, `>>=` (complete list in S25). **DOCUMENTED** (S25).
 - `incr`/`decr` commands (1 parameter) and postfix `++`/`--`:
   `n++;` ≡ `set n, n + 1;`. **DOCUMENTED** (S25). Assignment/`++` forms
-  are **invalid inside expressions**. **DOCUMENTED** (S25).
-- Capitalisation: S25 uses both `Set` and `set`; S26 uses lowercase
-  `set`/`var`/`if` consistently but `MText.Set` (module command,
-  capitalised). Whether command names are case-sensitive is
-  **UNDOCUMENTED** — S09 says *names* are case-sensitive, but `Set`/`set`
-  and `If`/`if` are both used for the same command across the corpus.
-  See AM-24.
+  are **invalid inside expressions**. **DOCUMENTED** (S25). S06's retry
+  example additionally uses a third spelling, `inc retryCount;` —
+  whether `inc` is an alias or an example error is **UNDOCUMENTED**
+  (AM-63).
+- Capitalisation: paired full/shortcut spellings are **DOCUMENTED** —
+  S25: "the 'Set' (or 'set') command", "'Increment' (or 'incr')";
+  S08: "You can use either the full name or the shortcut name" (`If`/`if`,
+  `IfNot`/`ifnot`, `ElseIf`/`elif`, `Else`/`else`, `EndIf`/`eif`); S07:
+  `True`/`true`, `Null`/`null`, `False`/`false`. What remains
+  **UNDOCUMENTED** is whether these are distinct registered names or
+  case-insensitive aliases of one name (S09 says *names* are
+  case-sensitive). See AM-24.
 
 ## 7. Enumerations
 
@@ -149,7 +156,7 @@ Every declaration is a command invocation (S09, S03). Documented forms:
 
 ## 8. Declarations in the example program (S26)
 
-`module MyProgram;` … four `cmd` blocks … `emodule MyProgram;` then
+`module MyProgram;` … five `cmd` blocks … `emodule MyProgram;` then
 top-level `SetInitCmd MyProgram.Initialize;`. Parameters `prm inMsg,
 Ref[TText];`, `prm outTest, Out[uint];`. Locals declared mid-body
 (after statements), including a `var` + `set` on the same line

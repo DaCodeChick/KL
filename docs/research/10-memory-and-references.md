@@ -64,12 +64,13 @@ central issue in this document — see §5.
 - Reference types are type expressions: `Ref[t]`, `RefN[t]` (nullable
   reference), `Nullable[Ref[t]]`, `ReadOnly[Ref[…]]`, etc. (S24).
   **DOCUMENTED**.
-- Reference targets (S21's list, the only enumeration, though S21 is
-  partly obsolete — see §5): boxed record instance, unboxed record
-  instance, attribute of a record instance, command-local variable in
-  the activation record, constant value, array item, another reference,
-  a Command Implementation. **DOCUMENTED in S21** — reliability of the
-  list against the newer model is **AMBIGUOUS** (AM-03); the targets
+- Reference targets (S21's list, the only enumeration): boxed record
+  instance, unboxed record instance, attribute of a record instance,
+  command-local variable in the activation record, constant value,
+  array item, another reference, a Command Implementation. **DOCUMENTED
+  in S21** — note the list appears *before* S21's `OLD INFO TO UPDATE`
+  banner, so only the KRE prose below the banner is superseded; the
+  list's reliability against the newer model is **AMBIGUOUS** (AM-03); the targets
   that matter for the newer model (records, attributes, locals, array
   items) are corroborated by S19/S24/S03 examples.
 - A reference variable holds the reference, not the target value.
@@ -141,7 +142,10 @@ end exclusive; 0-based. Commands: `SetSubsetRange`/`SetSubsetExtent`,
 rules (clamp beyond-end to end; end < start → end = start; overflow of
 `offset + count` → count = total − offset; null → fail). Module commands
 append/insert relative to the subset end and expand the range.
-**DOCUMENTED as the old design** (S20). The unresolved problem —
+Subsets are supported only for **command-local variables**: "References
+  existing in places other than command local variables do not support a
+  subset range" — copy the reference to a command local variable first.
+  **DOCUMENTED as the old design** (S20). The unresolved problem —
 cross-implementation subset-range propagation — is documented in S20
 itself. **No evidence** that subsets exist in the newer model except as
 a possible storage method (S20 header). See AM-04.
@@ -178,6 +182,9 @@ a possible storage method (S20 header). See AM-04.
   `DecrPtr`/`decp`, `Load`, `Store` (S18 Pointer Commands).
 - `Load type, sourcePtr, offset, variable;` / `Store type,
   destinationPtr, offset, value;` — offset in bytes from the pointer;
+  the second parameter is `Ptr[ReadOnly[TAny]]` for `Load` and
+  `Ptr[TAny]` for `Store` (S18). `UIntToPtr[i, pt]` takes an optional
+  second operand, defaulting to `Ptr[TAny]` (S18).
   type expression may use `LittleEndian`/`BigEndian` (`LE`/`BE` shortcuts)
   and `Aligned`/`Unaligned` wrappers (default aligned). Worked byte
   examples in S18. **DOCUMENTED** (S18 Load and Store Commands).

@@ -43,10 +43,14 @@ S12 (quoted-text type), S26 (example usage). All claims labelled.
   `TArray[Nullable[Ref[TMyInfo]]]`, `ConstantSize[TArray[uint],
   Mul[Add[6,3],2]]` = 18 items, `TArrayCS[TArrayCS[uint,4], 4]` = 4×4
   matrix, `Ref[TArray[TArrayCS[uint,4]]]`, etc. **DOCUMENTED** (S24
-  Examples). Note one S24 example's C++ gloss writes
-  `ConstantSize[TArray[uint], Mul[Add[6,3],2]]` as "(6+3)*2" — the
-  prose meaning (18) is given; the precedence oddity is a C++-gloss
-  artefact, not a KL rule. See AM-30.
+  Examples). The `Mul[Add[6,3],2]` example is given in three forms —
+  prefix `Mul[Add[6,3],2]`, KL shortcut `TArrayCS[uint, 6+3*2]`, and C++
+  `unsigned int pickles[(6+3)*2]` — with the stated meaning 18. These
+  are equivalent in their respective contexts: under KL's documented
+  left-to-right evaluation (`06` §2), `6+3*2` is `(6+3)*2` = 18, and the
+  parentheses in the C++ form preserve that order under C++ precedence.
+  There is no error or artefact in the C++ translation. See AM-30
+  (resolved).
 
 ## 2. Primitive numeric types
 
@@ -64,18 +68,21 @@ S12 (quoted-text type), S26 (example usage). All claims labelled.
 | `TSInt64` | `sint64` | 64 (8) | −9,223,372,036,854,775,808 | +9,223,372,036,854,775,807 |
 | `TUInt` | `uint` | 32 (4) | 0 | 4,294,967,295 |
 | `TSInt` | `sint` | 32 (4) | −2,147,483,648 | +2,147,483,647 |
-| `TBool` | `bool` | "10" in source table — see note | 0 | 1 |
+| `TBool` | `bool` | 1 | 0 | 1 |
 | `TBool8` | `bool8` | 8 (1) | 0 | 255 |
 | `TChar` | `char` | 32 (4) | 0 | 4,294,967,295 |
 
 - `TUInt` ≡ `TUInt32`, `TSInt` ≡ `TSInt32`; `TChar` ≡ `TUInt32` used for
   Unicode character numbers. `TUInt` is "the most commonly used variable
   type". **DOCUMENTED** (S25).
-- **Table anomaly:** the `TBool` size cell reads "10" in the extracted
-  table, i.e. ambiguous between "1 bit" and a typesetting artefact.
-  Prose (S25 Booleans) says size is *not precisely defined* and `TBool8`
-  is the precisely-8-bit form; there is no `TBool1`. **The prose governs;
-  the table cell is not relied on.** See AM-31.
+- **Table vs prose tension:** the S25 table gives `TBool` size **1**
+  (min 0, max 1 — three separate cells; the apparent "10" in plain-text
+  extraction is the concatenation of the size `1` and min `0` cells).
+  Prose (S25 Booleans) says the size of `TBool` is *not precisely
+  defined* — a boolean may be implemented as 8 or 32 bits, only 0 and 1
+  are guaranteed — and `TBool8` is the precisely-8-bit form; there is no
+  `TBool1`. Both statements are documented; the effective size when
+  `TBool8` is not used remains open. See AM-31.
 - Signed vs unsigned: unsigned cannot store negatives (interpretation
   aside); unsigned holds twice the magnitude in the same storage.
   Recommendation "use unsigned unless you need negatives". **DOCUMENTED**
@@ -202,8 +209,11 @@ catalogue exists.** Do not infer C-like promotion rules. See AM-35.
   upgraded to a bigger size (e.g. `TUInt8` → `TUInt32`); the declared size
   is a *minimum*, constant-range checks still apply at compile time, but
   runtime values may exceed the declared range. **Does not apply to
-  records.** **DOCUMENTED** (S25). This interacts with overflow checking
-  (which width is checked at runtime?) — see AM-36.
+  records.** **DOCUMENTED** (S25). S25's worked example states that an
+  upgraded `TUInt8` "might actually be a `TUInt32` variable with 32-bit
+  arithmetic being performed (and with 32-bit overflow checking)" — so
+  when upgrading occurs, checking is at the upgraded width. Whether
+  upgrading occurs is permitted, not guaranteed. See AM-36.
 - Record attribute storage order is free (S19).
 - `TBool` implementation size is free (S25).
 - Type-expression evaluation may be deferred (S19 Order of Evaluation).

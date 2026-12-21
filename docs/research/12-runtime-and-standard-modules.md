@@ -49,7 +49,12 @@ naming system.
   build text by appending pieces. Internally UTF8 / UTF16-BE /
   UTF16-LE; maximum "indefinitely large". Plain text only (no rich
   text). **DOCUMENTED** (S15 Description).
-- **Detailed body (4 commands only):** `MText::Create outTxt`
+- **Documented commands:** the S15 body details 4 commands; a fifth,
+  `MText.Set`, is documented in **S12** (not in S15's body): it sets a
+  text variable's contents from a source text variable (2 parameters,
+  both text-variable references; second parameter type
+  `Ref[ReadOnly[TText]]`, compatible with quoted text). S15's body:
+  `MText::Create outTxt`
   (creates empty object; replaces existing reference; on failure the
   variable is unchanged; non-subset reference); `MText::Append
   inDstTxt, inSrcTxt` (subset-aware; error list); `MText::AppendChar
@@ -57,7 +62,8 @@ naming system.
   inTxt, inIntVal, inNumFmt` (format options or number-format object;
   `**** TO DO: Document the number format options. Document number
   format objects.`). **DOCUMENTED** (S15).
-- **Contents list only (~45 commands):** `Set`, `Append`,
+- **Contents list only (45 command entries; 46 TOC items including
+  Description):** `Set` (also documented in S12, above), `Append`,
   `AppendRepeated`, `AppendChar`, `AppendRepeatedChar`,
   `AppendLineBreak`, `AppendTab`, `AppendSpace`, `AppendInt`,
   `AppendDecInt`, `AppendFloat`, `AppendTime`, `AppendByteSize`,
@@ -69,7 +75,7 @@ naming system.
   `RemoveLeadTrailWhiteSpace`, `RemoveTruncatedChar`, `FixLineBreaks`.
   Signatures (parameter names only) are in S15's TOC. **EXAMPLE-
   SUPPORTED / TOC-supported** — semantics are **UNDOCUMENTED** for all
-  but the four above.
+  but the five documented above (4 in S15, `Set` in S12).
 - Naming: `MText::` (`::`) qualification and `RText` types in the body
   are the old model; S26 calls `MText.Set msg, "…"` on a `TText`
   variable with `.` qualification. **CONTRADICTORY generations** (AM-06,
@@ -89,7 +95,7 @@ naming system.
   instead); `MNumArray::Get` (its prose repeats the `Set` description
   verbatim — a copy error in the source, recorded as such); `GetCount`
   (subset count if subset). **DOCUMENTED** (S13).
-- **Contents list only (~55 commands):** `Set`, `Append`,
+- **Contents list only (51 command entries; 53 TOC items including Description/Ordinals):** `Set`, `Append`,
   `AppendRepeated`, `AppendItem`, `AppendItemRepeated`, `Insert*`,
   `Replace`, `Remove*`, `Truncate*`, `Preallocate`, `FreeUnusedMemory`,
   `SetItem*`, `GetItem*`, `FindItem*`, `Contains`, `Move*`, `Swap*`,
@@ -105,7 +111,7 @@ naming system.
 
 ## 4. MURL (S16) — contents list only
 
-- 42 command signatures in a TOC, **no body at all**: `Set`, `SetScheme`/
+- 38 command signatures in a TOC, **no body at all**: `Set`, `SetScheme`/
   `GetScheme`, `SetHostName`/`GetHostName`, `SetHostAddress`/
   `GetHostAddress`, `SetPortNumber`/`GetPortNumber` (+ `AsInt` forms),
   `SetNIC`/`GetNIC`, `SetUserName`/`GetUserName`,
@@ -187,11 +193,11 @@ defined. **UNDOCUMENTED** (AM-56).
 
 | Module | Corpus evidence | Recorded in |
 |---|---|---|
-| MText | Page, 4 commands detailed, ~45 TOC | `12` §2 |
-| MArray / MNumArray | Page, 7 commands detailed, ~55 TOC | `12` §3 |
-| MURL | TOC only (42 signatures) | `12` §4 |
+| MText | Page, 4 commands detailed in S15 + `Set` documented in S12, 45 TOC command entries | `12` §2 |
+| MArray / MNumArray | Page, 7 commands detailed, 51 TOC command entries | `12` §3 |
+| MURL | TOC only (38 signatures) | `12` §4 |
 | MError | S06 command list | `11` §2 |
 | MCLI | S26 + inline examples only | `12` §7 |
 | MFile | S26 only | `12` §7 |
-| MGUI, MSocket, MIndexedArray, MChain, MMessage, MFileSys, MDatabase, MExtFlatten, MEncrypt, MMsgDigest, MTime, MFracFloat, MJournalFile, MBinDataReader, MBinDataMaker, MZlib, MPNG, MJPEG, MImageMagick, MRegex | S10 announcement only | `12` §1 |
+| MGUI, MCLI, MSocket, MIndexedArray, MChain, MMessage, MFileSys, MDatabase, MExtFlatten, MEncrypt, MMsgDigest, MTime, MFracFloat, MJournalFile, MBinDataReader, MBinDataMaker (16 to-be-added), MZlib, MPNG, MJPEG, MImageMagick, MRegex (5 third-party) | S10 announcement only | `12` §1 |
 | KLStdLib (`C*` classes) | S22 index only (588 entries) | `12` §5 |

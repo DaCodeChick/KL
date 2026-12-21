@@ -52,15 +52,20 @@ command-invocation := command-name parameter-list? ';'
 - Command implementations **cannot be defined outside a module**.
   **DOCUMENTED** (S03).
 - **Syntax generations:** S03/S25/S26 use the lowercase short forms above.
-  S02 and S18 use capitalised long forms: `Module … EndModule`,
+  S02 uses capitalised long forms: `Module … EndModule`,
   `Command … EndCommand`, `Parameter …`, `Variable …`, `Function …,
-  returnType … EndFunction`. S15/S13 body pages use `::` qualification
+  returnType … EndFunction`. S18 is **mixed within one page**: its early
+  pointer examples use `Command`/`Parameter`/`Variable`, but its final
+  `Load`/`Store` example uses the lowercase generation (`cmd Test1; prm
+  inX, uint16; … ecmd;`). S15/S13 body pages use `::` qualification
   (`MText::Create`, `MNumArray::Append`). **CONTRADICTORY / AMBIGUOUS** —
   the corpus never states whether these are aliases, successive revisions,
-  or distinct notations. Recorded as AM-05; both are preserved verbatim in
-  the topical documents. **INFERRED:** the lowercase form is the later
-  (S26, dated example) one, but no dating evidence in the corpus proves
-  this.
+  or distinct notations, and **no chronology between the lowercase and
+  capitalised forms is established by any evidence in the corpus**: S26
+  carries no date or metadata of any kind, and Wayback capture dates are
+  not revision dates (see `01` §5). Recorded as AM-05; both forms are
+  preserved verbatim in the topical documents; neither is preferred on
+  chronological grounds.
 - `Function` implementations: the dedicated page is absent (S10 link,
   AM-09). The only shape is S02's `Function ActionFunc, TUInt, Stub; …
   EndFunction;` and `Return inA + inB;`. Whether a lowercase `func`
@@ -167,9 +172,15 @@ See `03` §5 for lexical rules. Grammar-relevant facts:
   where (e.g. is `var` legal only inside `cmd`? S25 says "within a
   Command Implementation"; `prm` only there too — but no general
   placement grammar exists). **UNDOCUMENTED** throughout.
-- Whether `switch`/`case`/`default:` syntax in S23 (`default:` with colon)
-  matches any other page: Flow Control's switch section is unwritten, so
-  S23 is the only switch evidence, and it is self-marked unfinished.
+- `switch` syntax is documented in two places, and they differ. S23
+  (self-marked unfinished) gives `switch sourceVar; case 123; … case 300
+  .. 399; … default:` — `default:` **with colon**. S08's `Switch` heading
+  itself is `**** MORE INFO TO BE WRITTEN ****`, but its following
+  Multi-Value Switch and Action Switch sections give complete examples
+  using `default;` (**no colon**), nested switches, multi-value
+  `switch a, b; case 1, 60;`, and stacked `case` lines. Whether stacked
+  cases fall through or group, and whether `default` is required, is
+  **UNDOCUMENTED** (AM-50). See `09` §5.
 - This document therefore **does not define a grammar**. It inventories
   documented shapes so a later specification phase can decide what to
   settle. See AM-29.

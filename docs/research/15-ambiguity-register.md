@@ -1,18 +1,26 @@
 # 15 — Ambiguity Register
 
-All entries are **open** except AM-01, which was resolved by project-owner
-confirmation on 2026-12-20 (see below). Nothing here is resolved by
-inference from other languages. "Status" uses the evidence classes
-from `00` §3. A later specification phase must either resolve each
-remaining entry from new primary evidence or make an explicit, recorded
-decision — it must not silently adopt one reading.
+**Accounting (reproducible from the Status column below):** 63 entries
+(AM-01…AM-63). **Fully resolved: 2** (AM-01 by owner authority; AM-30 by
+primary evidence). **Partially resolved: 5** (AM-19, AM-24, AM-31, AM-36,
+AM-41 — part documented, residual question open; partial evidence is
+labelled at sub-claim level in the topical documents, per `00` §3, not
+with a separate evidence class). **Unresolved: 56.** One entry, AM-54, is
+a sub-question merged into AM-10 and is not counted as a distinct
+question. Distinct historical questions: 62; distinct questions with
+residual openness: 60 (56 unresolved + 5 partially resolved − 1 merged
+duplicate). Nothing here is resolved by inference from other languages.
+"Status" uses the evidence classes from `00` §3. A later specification
+phase must either resolve each remaining entry from new primary evidence
+or make an explicit, recorded decision — it must not silently adopt one
+reading.
 
 ## A. Corpus / provenance
 
 | ID | Question | Sources | Status |
 |---|---|---|---|
 | AM-01 | Briefed path `KL-old/refs` does not exist; singular `KL-old/ref/` was used as the intended corpus. Was a different `refs` corpus intended? | Brief vs directory listing; project-owner confirmation, 2026-12-20 | **RESOLVED** — owner confirms `~/Documents/GitHub/KL-old/ref/` is the correct and authorized historical reference corpus; the original `refs/` path was a typographical error. All existing source-access restrictions remain in effect. |
-| AM-62 | HTML companion `*_files/` directories and S17's `op-pref-form.gif` are absent; one precedence-form image is unrecoverable. | S17, `01` §1 | **UNDOCUMENTED** (lost evidence). |
+| AM-62 | S17's `Operator Precedence_files/op-pref-form.gif` is absent; one precedence-form image is unrecoverable. (Other `*_files/` references are Wayback playback assets, not original Haxial files.) | S17, `01` §1 | **UNDOCUMENTED** (lost evidence). |
 
 ## B. Lexical / syntax
 
@@ -22,17 +30,17 @@ decision — it must not silently adopt one reading.
 | AM-16 | Is there a reserved-keyword set distinct from command names? | No list anywhere | **UNDOCUMENTED**. |
 | AM-17 | Does the first-character rule (lowercase/`_`, no digit) apply to all names or only variables/locations? Capitalised commands/types/records coexist. | S09 vs S25/S08/S19/S03 | **AMBIGUOUS**. |
 | AM-18 | Maximum name length: documented only as "within 63 to 255". | S25 | **UNDOCUMENTED** (exact value). |
-| AM-19 | Sign-vs-operator whitespace rule (`-3` vs `- 3`, `9-1`) — precise tokenisation, and interaction with `++`/`--` and `**`. | S11, S07, S25 | **DOCUMENTED** in examples; general rule **AMBIGUOUS**. |
+| AM-19 | Sign-vs-operator whitespace rule (`-3` vs `- 3`, `9-1`) — precise tokenisation, and interaction with `++`/`--` and `**`. | S11, S07, S25 | **PARTIALLY RESOLVED** — rule documented in examples; general tokenisation **AMBIGUOUS**. |
 | AM-20 | Does `//` act as a word separator, and may it appear mid-command before `;`? | S09 | **UNDOCUMENTED**. |
 | AM-21 | Which floating-point type does a fractional/scientific literal take? | S11, S25 | **UNDOCUMENTED**. |
 | AM-22 | Grave accent U+0060: forbidden literally, but its name cell is blank in both forbidden lists and no name exists in the character-name listing. | S11, S12 | **UNDOCUMENTED** (name missing). |
 | AM-23 | Can a text configuration (`~~"…"`) be reset to the default normal form? | S12 | **UNDOCUMENTED**. |
-| AM-24 | Are command names case-sensitive? `Set`/`set`, `If`/`if`, `Null`/`null` are all used. | S09 (names case-sensitive) vs S25/S26/S02 | **AMBIGUOUS**. |
+| AM-24 | Paired full/shortcut spellings are documented (S25 `Set`/`set`, `Increment`/`incr`; S08 `If`/`if` etc. — "either the full name or the shortcut name"; S07 `True`/`true`, `Null`/`null`). Residual: are pairs distinct registered names or case-insensitive aliases? | S25, S08, S07, S09 | **PARTIALLY RESOLVED** — pairs documented; alias mechanism **UNDOCUMENTED**. |
 | AM-26 | Named-parameter `name: value` — interaction with expressions, `:` in other contexts. | S03 | **UNDOCUMENTED**. |
 | AM-27 | `@output` shortcut (`TestCommand 123, @pizzaNum;`) — TO DO in S25; available or not? | S25 | **UNDOCUMENTED** (proposed). |
 | AM-28 | Unary no-bracket function binding/chaining beyond `Not Equal[a,b]` examples. | S07 | **UNDOCUMENTED**. |
 | AM-29 | No formal grammar exists. What counts as compile-time-determinable (initial values, type expressions, `aso`)? | All | **UNDOCUMENTED** — grammar to be reconstructed in a later phase, not assumed. |
-| AM-05 | Two syntax generations: lowercase `cmd`/`prm`/`var`/`ecmd` (S03, S25, S26) vs capitalised `Command`/`Parameter`/`Variable`/`EndCommand` (S02, S18). Aliases? Revisions? Which is canonical? | S02, S03, S18, S25, S26 | **CONTRADICTORY / AMBIGUOUS**. |
+| AM-05 | Two syntax generations: lowercase `cmd`/`prm`/`var`/`ecmd` (S03, S25, S26) vs capitalised `Command`/`Parameter`/`Variable`/`EndCommand` (S02; also S18, which is mixed — lowercase `cmd Test1` on the same page). Aliases? Revisions? Which is canonical? No chronology is established (S26 is undated; capture dates are not revision dates). | S02, S03, S18, S25, S26 | **CONTRADICTORY / AMBIGUOUS**. |
 | AM-07 | Qualification: `.` (S09, S26) vs `::` (S15, S13 bodies). Module name: `MArray` (S10, S13 TOC, S26) vs `MNumArray` (S13 body). Command names: `Append`/`Set`/`Get` (S13 body) vs `AppendItem`/`SetItem`/`GetItem` (S13 TOC, S26). | S09, S13, S15, S26 | **CONTRADICTORY / AMBIGUOUS**. |
 | AM-42 | Declaration placement rules; do parameters and locals share one namespace? May `var` appear after statements (S26 implies yes)? | S25, S03, S26 | **UNDOCUMENTED** (placement); **INFERRED** (shared namespace). |
 | AM-44 | Does an unqualified name resolve to a command in the same module? | S03 (qualified), S08/S26 (bare builtins) | **UNDOCUMENTED**. |
@@ -42,17 +50,17 @@ decision — it must not silently adopt one reading.
 
 | ID | Question | Sources | Status |
 |---|---|---|---|
-| AM-31 | `TBool` size cell reads "10" in S25's table; prose says size is not precisely defined. | S25 | **CONTRADICTORY** (table vs prose) — prose recorded as governing in `05`. |
+| AM-31 | S25 table gives `TBool` size 1 (min 0, max 1); prose says size is not precisely defined (may be 8/32 bits in practice; `TBool8` is the precise form). Effective size when `TBool8` is not used? | S25 | **PARTIALLY RESOLVED** — both statements documented; effective size **AMBIGUOUS**. |
 | AM-32 | Default text format is "usually UTF8". Is it guaranteed? | S24 | **AMBIGUOUS**. |
 | AM-34 | Are storage methods enforced at compile time or only by runtime errors (e.g. Constant Size overflow)? | S24 | **UNDOCUMENTED**. |
 | AM-35 | General conversion rules (integer sizes/signedness, int↔float, text↔number, boolean); what "compatible" parameters means (S02/S03). | S07, S13, S08 | **UNDOCUMENTED**. |
-| AM-36 | Silent upgrading (S25) vs overflow checking width (S01): which width is checked at runtime for an upgraded `TUInt8`? | S25, S01 | **AMBIGUOUS**. |
+| AM-36 | Silent upgrading (S25) vs overflow checking width (S01). S25 states an upgraded `TUInt8` may be a `TUInt32` "with 32-bit overflow checking". Residual: upgrading is permitted, not guaranteed — is checking at the declared width when not upgraded, and for other widths? | S25, S01 | **PARTIALLY RESOLVED** — upgraded-width checking documented; non-upgrade case **UNDOCUMENTED**. |
 | AM-33 | `TAny` runtime-check functions (unnamed); reference comparison catalogue; `EqualNull` used but never defined. | S24, S07, S18 | **UNDOCUMENTED**. |
 | AM-25 | `enum` semantics: auto-numbering? type vs named constants? conversion? Only one example exists. | S06 | **UNDOCUMENTED** beyond example. |
-| AM-30 | S24's C++ gloss for `Mul[Add[6,3],2]` writes "(6+3)*2" — artefact of the gloss, not a KL rule (meaning 18 is stated). | S24 | **AMBIGUOUS** (gloss only; KL meaning documented). |
+| AM-30 | S24 gives `Mul[Add[6,3],2]` as prefix, KL shortcut `6+3*2`, and C++ `(6+3)*2`, all meaning 18. Are these equivalent? | S24, S07/S17 (left-to-right) | **RESOLVED** — equivalent in their respective contexts: KL evaluates `6+3*2` left-to-right as `(6+3)*2`; the C++ parentheses preserve that order under C++ precedence. No error or artefact. |
 | AM-46 | May a reference variable be initialised to a non-null constant? | S21 (old: only `null`) vs S19/S26 | **UNDOCUMENTED**. |
-| AM-54 | Record-instance creation command (TO DO, S19): how are `UnchangingSize` and unnullable-ref attributes supplied? | S19 | **UNDOCUMENTED**. |
-| AM-10 | Record-instance creation command and dot-attribute access rules — both `***** TO DO *****`. | S19 | **UNDOCUMENTED**. |
+| AM-54 | **Merged into AM-10** (retained for history): how are `UnchangingSize` and unnullable-ref attributes supplied at record-instance creation? | S19 | **UNDOCUMENTED** — counted under AM-10, not as a distinct question. |
+| AM-10 | Record-instance creation command and dot-attribute access rules — both `***** TO DO *****`. Includes AM-54's sub-question: how are `UnchangingSize` and unnullable-ref attributes supplied at creation? | S19 | **UNDOCUMENTED**. |
 
 ## D. Expressions / arithmetic
 
@@ -64,7 +72,7 @@ decision — it must not silently adopt one reading.
 | AM-38 | Functions without a symbol: determined by omission from S07's table (`InvSign`, `Clamp`, `If`, …). | S07 | **INFERRED** (by omission). |
 | AM-39 | `If[cond,t,f]` laziness; `And`/`Or` short-circuiting; operand evaluation order in prefix form. | S07 | **UNDOCUMENTED**. |
 | AM-40 | Variadic comparisons: does `Less[a,b,c]` mean `a<b`, `b<c`, or a chain? | S07 | **AMBIGUOUS**. |
-| AM-41 | `IsEmpty`/`GetSize`/`GetCount`/`GetMax*` — applicable types and units (bytes vs characters for text). | S07, S24 | **PARTLY DOCUMENTED** (text sizes = bytes, S24); applicability **UNDOCUMENTED**. |
+| AM-41 | `IsEmpty`/`GetSize`/`GetCount`/`GetMax*` — applicable types and units. S24: storage-method text sizes are bytes; S18: `GetTargetSize` is bytes ("same as `GetSize[TargetOf[p]]`"). Residual: is `GetSize` on text itself bytes or characters, and which types apply? | S07, S24, S18, S26 | **PARTIALLY RESOLVED** — byte-unit evidence for storage/`GetTargetSize`; `GetSize` on text **AMBIGUOUS**, applicability **UNDOCUMENTED**. |
 
 ## E. Commands / functions / control flow
 
@@ -75,8 +83,9 @@ decision — it must not silently adopt one reading.
 | AM-48 | Recursion? Explicit return from a command implementation? | — | **UNDOCUMENTED**. |
 | AM-43 | Are `src*`/`dst*`/`sd*` parameter-naming conventions enforced (read-only/write-only targets)? | S03 | **UNDOCUMENTED** (convention only). |
 | AM-49 | May `goto` jump into/out of `if`/`repeat` sections or over `var` declarations? | S08 | **UNDOCUMENTED**. |
-| AM-50 | `switch` semantics (fall-through? `default` required? expression values?) — S08 unwritten; multi-value/action switch are proposals. | S08, S23 | **UNDOCUMENTED / PROPOSED**. |
+| AM-50 | `switch` semantics. S08's `Switch` heading is unwritten, but its Multi-Value/Action Switch sections give syntax (`default;` no colon, nested, multi-value, stacked cases); S23 gives `default:` (colon) and range cases. Residual: fall-through vs grouping for stacked cases, `default` required?, expression values?, case exclusivity? | S08, S23 | **UNDOCUMENTED / PROPOSED** (syntax documented in two differing forms; semantics open). |
 | AM-51 | `translate`: multi-value `aso 2 5 7, 20;` vs `aso (2,5,7), 20;` — page itself undecided; page is TO DO. | S23 | **AMBIGUOUS**. |
+| AM-63 | `inc` spelling: S06's retry example uses `inc retryCount;`; S25 documents only `Increment`/`incr`. Third spelling or example error? | S06, S25 | **UNDOCUMENTED**. |
 | AM-15 | Entry point (`SetInitCmd` — S26 only), `import`/`include`/`use`/linking, top-level rules, file-extension rules. | S26, S10 | **UNDOCUMENTED**. |
 
 ## F. Memory / references / pointers
@@ -110,15 +119,21 @@ decision — it must not silently adopt one reading.
    explicitly rejects C-like rules in several places (precedence,
    overflow, uninitialised variables) — analogy is the failure mode
    this phase was instructed to avoid.
-2. **Prefer the newer generation** where two generations conflict
-   (lowercase syntax, `Ref`/`RefN`, `TText`/`TArray` variables) only as
-   a *working hypothesis for a later decision*, recorded as such — the
-   corpus never states a migration or deprecation policy. AM-03/AM-05/
-   AM-06/AM-07 remain open until a decision is authorised.
+2. **Do not prefer either generation on chronological grounds.** The
+   corpus establishes no chronology between the lowercase and
+   capitalised syntax forms, or between the two reference/text models:
+   S26 is undated and capture dates are not revision dates. AM-03/AM-05/
+   AM-06/AM-07 remain open until a decision is authorised on evidence
+   other than dating. (Self-markings in S20/S21 establish only that
+   those pages' models were superseded-intent, not a dating of the
+   syntax forms.)
 3. **Missing pages** (Function Implementations, Configurations, most
    module pages) are evidence gaps, not permissions to invent APIs.
    Later phases need either recovered primary sources or explicit
    design decisions, labelled as decisions.
-4. Entries marked **DOCUMENTED** in this register (AM-19 partially,
-   AM-38 by omission) are not open questions; they are recorded here
-   only to make their evidence status explicit.
+4. **Accounting note:** AM-19, AM-24, AM-31, AM-36 and AM-41 are
+   PARTIALLY RESOLVED (documented in part, residual open); AM-30 is
+   RESOLVED; AM-38 is an INFERRED determination by omission from S07's
+   symbol table, not documentation — it remains UNRESOLVED as a
+   historical question. AM-54 is merged into AM-10. See the accounting
+   statement at the top of this register and `remediation/02`.

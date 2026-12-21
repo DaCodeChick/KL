@@ -84,22 +84,29 @@ Two parameters: value/condition, destination name. **DOCUMENTED** (S08):
 - Whether `GotoIf*` may be used in normal (non-decompiled) programs is
   not restricted in the text. **INFERRED:** yes.
 
-## 5. `switch` — largely undocumented
+## 5. `switch` — syntax documented in two places; semantics largely undocumented
 
-- S08's `Switch` section is literally `**** MORE INFO TO BE WRITTEN ****`.
-  **DOCUMENTED as a gap.**
-- S23 gives the only switch syntax: `switch sourceVar; case 123; …
+- S08's `Switch` heading itself is literally `**** MORE INFO TO BE WRITTEN ****`.
+  **DOCUMENTED as a gap** — but the sections that follow it do give
+  switch syntax (see below), so S23 is **not** the only switch evidence.
+- S23 (self-marked unfinished) gives: `switch sourceVar; case 123; …
   case 300 .. 399; … case 2; case 5; case 7; … default: … eswitch;`
-  (note `default:` with colon in S23). **DOCUMENTED (in an unfinished
-  page)** (S23). Whether `case` falls through, whether `default` is
-  required, whether `switch` values may be expressions, and whether
-  cases are exclusive, are **UNDOCUMENTED** (AM-50).
-- "Multi-Value Switch" (`switch a, b; case 1, 60; …`) is presented as a
-  **proposed feature** ("This proposed feature allows…") and "Action
-  Switch" as a programming pattern. Neither is established behaviour.
-  **DOCUMENTED as proposal** (S08). See AM-50.
-- S08's switch examples include nested switches and if/else rewrites —
-  these are illustrations of the proposal, not evidence of implementation.
+  (note `default:` **with colon** in S23, and the range case `300 .. 399`).
+  **DOCUMENTED (in an unfinished page)** (S23).
+- S08's **Multi-Value Switch** section ("This **proposed** feature…")
+  gives complete examples: nested `switch a; case 1; switch b; case 60;
+  … eswitch; … eswitch;` rewritten as `switch a, b; case 1, 60; …`, and
+  `switch a, b, c;` with **stacked** `case` lines (`case true, false,
+  false; case true, false, true; case true, true, false;` followed by one
+  action) and `default;` (**no colon**). The **Action Switch** section
+  gives a pattern: an `if/elif/else` sequence selects an `action` value,
+  then `switch action; case 1; … eswitch;` performs it. **DOCUMENTED as
+  proposal/pattern syntax** (S08) — neither is established behaviour.
+- **Discrepancy recorded, not resolved:** S08 uses `default;` (no colon)
+  in its switch examples; S23 uses `default:` (colon). Whether stacked
+  cases fall through or group, whether `default` is required, whether
+  `switch` values may be expressions, and whether cases are exclusive,
+  are **UNDOCUMENTED** (AM-50).
 
 ## 6. `translate` / `ntranslate` (S23, unfinished page)
 

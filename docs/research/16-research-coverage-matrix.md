@@ -12,24 +12,24 @@ no file was invented.
 | ID | Source | Examined? | Completeness of source itself | Recorded in | Residual gaps |
 |---|---|---|---|---|---|
 | S01 | `Arithmetic Overflow.html` | Yes — full text | Complete as written | `06` §7, `11` §7, `02` §3 | Circular-add syntax; per-function overflow (AM-12, AM-13) |
-| S02 | `Command and Function References.html` | Yes — full text | Complete as written | `08` §6, `04` §2, `07` §7, `14` §3 | Capitalised generation (AM-05); compatibility rules (AM-35) |
-| S03 | `Command Implementations.html` | Yes — full text | Complete as written | `08` §2–§5, `07` §1–§2, `02` §2, `04` §2 | `@` shortcut TO DO (AM-27) |
+| S02 | `Command and Function References.html` | Yes — full text | Complete as written | `08` §6, `04` §2, `14` §3 | Capitalised generation (AM-05); compatibility rules (AM-35) |
+| S03 | `Command Implementations.html` | Yes — full text | Complete as written | `08` §2–§5, `07` §1–§2, `02` §2, `04` §2 | — (the `@` shortcut TO DO is in S25, AM-27) |
 | S04 | `Criticisms of Other Languages.html` | Yes — full text | Polemic; not specification | `02` §4 (rationale only) | None carried as language fact |
 | S05 | `Design Philosophy and Advantages.html` | Yes — full text | Complete as written | `02` §1–§5, `10` §1, `13` §1–§2 | Safety-check catalogue, GC algorithm (AM-14, AM-52) |
 | S06 | `Error Management.html` | Yes — full text | Complete as written | `11` (all), `07` §7, `09` §7 | `MError` constants (AM-56); `Finally` details (AM-58) |
 | S07 | `Expressions.html` | Yes — full text | Complete as written | `06` (all), `04` §5, `08` §1 | Laziness/short-circuit, variadic comparisons (AM-39, AM-40) |
-| S08 | `Flow Control.html` | Yes — full text | `switch` unwritten | `09` (all), `08` §4, `04` §3 | `switch` semantics (AM-50); `goto` into sections (AM-49) |
+| S08 | `Flow Control.html` | Yes — full text | `Switch` heading unwritten; Multi-Value/Action Switch examples present | `09` (all), `08` §4, `04` §3, `04` §7, `14` §3 | `switch` semantics (AM-50); `goto` into sections (AM-49) |
 | S09 | `General Syntax.html` | Yes — full text | Complete as written; comment TO DO | `03` §1–§4, `04` §1, `02` §2 | Comment future (AM-02); keyword list (AM-16) |
 | S10 | `Haxial Compiler Documentation.html` | Yes — full text | Index only | `01` §4, `02` §6, `12` §1, `13` §6 | Linked-but-absent pages (AM-09, AM-14) |
 | S11 | `Literal Numbers.html` | Yes — full text | Complete as written | `03` §5.1–§5.3, `04` §6 | Fractional literal type (AM-21); grave name (AM-22) |
-| S12 | `Literal_Quoted Text.html` | Yes — full text | Complete as written | `03` §5.4, `04` §6, `05` §2.4 | Config reset (AM-23); grave name (AM-22) |
-| S13 | `MArray.html` | Yes — full text | Partial: 7 detailed, ~55 TOC | `12` §3, `10` §8, `05` §4 | TOC-only commands; `MNumArray` vs `MArray` (AM-07) |
-| S14 | `Measurement Units.html` | Yes — full text | Complete; no language syntax | `03` §5 (by exclusion), `02` §5 | None — confirmed not a language feature |
-| S15 | `MText.html` | Yes — full text | Partial: 4 detailed, ~45 TOC | `12` §2, `10` §8, `14` §2 | TOC-only commands; object vs variable model (AM-06) |
-| S16 | `MURL.html` | Yes — full text | TOC only (42 signatures) | `12` §4, `14` §2.7 | URL grammar/errors (AM-60) |
+| S12 | `Literal_Quoted Text.html` | Yes — full text | Complete as written | `03` §5.4, `04` §6, `05` §2.4, `12` §2 (`MText.Set`) | Config reset (AM-23); grave name (AM-22) |
+| S13 | `MArray.html` | Yes — full text | Partial: 7 detailed, 51 TOC command entries | `12` §3, `10` §8, `05` §4 | TOC-only commands; `MNumArray` vs `MArray` (AM-07) |
+| S14 | `Measurement Units.html` | Yes — full text | Complete; no language syntax | `03` §5.6 (definitions recorded), `01` §2 | None — confirmed not a language feature |
+| S15 | `MText.html` | Yes — full text | Partial: 4 detailed in S15 body, 45 TOC command entries (46 TOC items including Description) | `12` §2, `10` §8, `14` §2 | TOC-only commands; object vs variable model (AM-06) |
+| S16 | `MURL.html` | Yes — full text | TOC only (38 signatures) | `12` §4, `14` §2.7 | URL grammar/errors (AM-60) |
 | S17 | `Operator Precedence.html` | Yes — full text | Complete; 1 image lost | `06` §2.4, `02` §3, `09` §1 | Lost image (AM-62) |
-| S18 | `Pointers.html` | Yes — full text | Complete as written | `10` §7, `06` §3/§6, `08` §4 | Pointer enforcement (AM-55); capitalised syntax (AM-05) |
-| S19 | `Records.html` | Yes — full text | Instance creation + dot access TO DO | `10` §2, §4, `07` §1, `05` §5 | Creation command, dot rules (AM-10, AM-54) |
+| S18 | `Pointers.html` | Yes — full text | Complete as written | `10` §7, `06` §3/§6, `08` §4 | Pointer enforcement (AM-55); mixed-generation examples (AM-05) |
+| S19 | `Records.html` | Yes — full text | Instance creation + dot access TO DO | `10` §2, §4, `07` §1, `05` §5 | Creation command, dot rules (AM-10, incl. merged AM-54) |
 | S20 | `Reference Subsets.html` | Yes — full text | Self-marked for replacement | `10` §6, `08` §4 | Superseded; replacement undecided (AM-04) |
 | S21 | `References.html` | Yes — full text | Self-marked obsolete | `10` §3, §5 | Obsolete model (AM-03) |
 | S22 | `Table of Content.html` | Yes — structured index analysis (588 anchors) | Index only; 588 detail pages absent | `01` §3, `12` §5 | `C*` ↔ `M*` mapping (AM-08) |
@@ -61,7 +61,7 @@ ID and evidence label in its topical document.
 | Records and data representation | `10` §2, `05` §5 | Documented except instance creation (AM-10) |
 | Control flow | `09` | Complete except `switch` (AM-50) |
 | Error management | `11` | Complete as documented |
-| Measurement units | `03` §5, `12` §1 (by exclusion) | Definitions only; no language feature |
+| Measurement units | `03` §5.6, `01` §2 | Definitions recorded; no language feature |
 | Standard modules and runtime facilities | `12` | 3 pages (2 partial, 1 TOC), rest announced/example-only |
 | Compiler-specific directives and behaviour | `13` | No directives documented; output model is intent only |
 | Historical example programs | `14` | Sole example analysed; inline examples catalogued |
@@ -71,9 +71,11 @@ ID and evidence label in its topical document.
 1. **Counts re-verified:** 26 files (`find` listing); S22 anchor analysis
    (588 non-toolbar entries, 58 top-level) recomputed by script.
 2. **Cross-references checked:** every `AM-xx` cited in topical documents
-   exists in `15`; every `Sxx` cited exists in `01`/`00`. (Verified by
-   grep after drafting — see completion report.)
-3. **Generations flagged, not merged:** S02/S18 capitalised syntax,
+   exists in `15`; every `Sxx` cited exists in `01`/`00`. Existence was
+   grep-verified; section-level pointers were re-verified during R1B
+   remediation (see `remediation/03`).
+3. **Generations flagged, not merged:** S02 capitalised syntax, S18 mixed
+   (capitalised and lowercase on one page),
    S13/S15 `::`/`R*` model, S20/S21 KRE model are recorded as
    contradictory generations in `08`, `10`, `12`, `14`, and `15`
    (AM-03/05/06/07) rather than harmonised.
@@ -88,7 +90,9 @@ ID and evidence label in its topical document.
 ## 4. Residual gaps (summary)
 
 - **Missing primary sources:** Function Implementations, Configurations,
-  21 module pages, 588 HCLibDoc detail pages, one image (AM-62).
+  21 absent module pages (16 announced "to be added" + 5 third-party),
+  588 HCLibDoc detail pages, one image (AM-62). Present module pages:
+  3 (MText, MArray, MURL; MText/MArray partial, MURL contents-only).
 - **Self-marked unfinished in the corpus:** `switch` (S08), `translate`
   (S23), record-instance creation / dot access (S19), reference subsets
   (S20), references (S21), `var` `@` shortcut (S25), MText number-format
@@ -96,4 +100,4 @@ ID and evidence label in its topical document.
 - **Never documented:** keyword list, import mechanism, general
   conversions, function-implementation definition, record creation,
   diagnostic model, GC algorithm, executable format.
-- 61 of 62 register entries (AM-02 … AM-62) remain open; AM-01 was resolved by project-owner confirmation on 2026-12-20 (`KL-old/ref/` is the authorized corpus; `refs/` was a typographical error); see `15`.
+- Register accounting after R1B remediation: 63 entries (AM-01…AM-63); 2 fully resolved (AM-01 by owner confirmation 2026-12-20; AM-30 by primary evidence), 5 partially resolved, 56 unresolved; AM-54 merged into AM-10 — 60 distinct questions with residual openness. See `15` accounting statement and `remediation/02`.

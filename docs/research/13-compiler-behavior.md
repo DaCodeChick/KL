@@ -107,9 +107,12 @@ design goal, not a specification.
 ## 7. Compiler directives
 
 **None are documented.** There is no `#`-directive, `pragma`, or
-configuration syntax in any page (grep-verified; `#` appears only in
-`<#hex>` character-by-number syntax and in C++ `#include` in S04's
-criticism). The only tokenisation-level directive-like facility is the
+configuration syntax in any page (grep-verified). `#` appears in the
+corpus in: `<#hex>` character-by-number syntax (S11/S12); pointer
+comparison symbols (`==#`, `!=#`, `<#`, `>#`, …) (S07, S18); temporary
+labels `#1` / `#2` in S17's precedence discussion; S25's TO DO suggesting
+`#` as a future replacement for the proposed `@` shortcut; and C++
+`#include` in S04's criticism. None of these is a compiler directive. The only tokenisation-level directive-like facility is the
 text-configuration `~~"…"` (S12), which is not a compiler directive in
 the usual sense and is processed before commands. The `Configurations`
 page that might have defined directives is absent. **UNDOCUMENTED**

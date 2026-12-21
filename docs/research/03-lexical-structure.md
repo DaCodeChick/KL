@@ -207,8 +207,7 @@ brackets are too valuable …`).
   (HTML4-derived, plus `br`/`crtn`/`tab`/`sp`/bracket names marked
   "Not HTML") are given in S12. The listing is reproduced by reference
   only in this research; the tables are authoritative in S12 and are
-  **not** re-typed here to avoid transcription error. Count of names:
-  ~230 entries (counted from S12 table). A name for U+0060 is absent
+  **not** re-typed here to avoid transcription error. Count of names: 265 data rows (266 rows including the header row) in the Character Name Listing table. A name for U+0060 is absent
   (AM-22).
 
 ### 5.5 Other literal forms
@@ -220,6 +219,18 @@ brackets are too valuable …`).
 - Named constants / enumeration values are operands, not literals; no
   general named-constant definition syntax is documented (only `enum`
   in S06). See `07`, AM-25.
+
+### 5.6 Measurement units (S14) — definitions only
+
+S14 defines units, not language syntax: 1 byte = 8 bits; binary data
+units are powers of two (Kilobyte = 2**10 = 1024 bytes, Megabyte =
+2**20, Gigabyte = 2**30, …); the base time unit is the second
+(1 s = 1000 milliseconds = 1,000,000 microseconds = …); data speed is
+quantity per time (e.g. "128 KB/sec"). **DOCUMENTED as definitions
+only** (S14) — no literal suffixes, types, or commands are defined
+here, and no other page uses these units as syntax (grep-verified).
+Recorded here so the brief's measurement-units topic is closed by
+exclusion with the definitions on record.
 
 ## 6. Terminators and punctuation
 
