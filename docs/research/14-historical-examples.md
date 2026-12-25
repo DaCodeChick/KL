@@ -81,7 +81,7 @@ of S02/S18. **EXAMPLE-SUPPORTED** (S26).
 - The left-to-right worked example (`a=6275*100`, `b=62`, `x=51`,
   `y=28`, answer claimed **4149**, annotated "divide and multiply are
   NOT given higher precedence") — **EXAMPLE-SUPPORTED**; see `06` §7
-  for the verification caveat.
+  for the independently recomputed verification (4149).
 - `Max[Add[a, b, x, y], 6500]` vs `Max[a + b + x + y, 6500]`; `Min[a,
   b, x, y + 1]` vs `b <? (y + 1) <? a <? x` — variadic `Max`/`Min`
   and `<?` chaining. **EXAMPLE-SUPPORTED** (rule in S07; variadic
@@ -107,8 +107,13 @@ of S02/S18. **EXAMPLE-SUPPORTED** (S26).
   else; … eif;` **EXAMPLE-SUPPORTED** (S08).
 - `PrintURL`: `repeat itemCount; … set itemOrd, itemOrd + 1; erepeat;`
   — manual index increment, relying on once-only count evaluation;
-  `if Not[isEmpty];` guards; `MText.Truncate urlText, lastSlashOffset;`
-  **EXAMPLE-SUPPORTED**. (No `break`/`continue` used anywhere in S26.)
+  `if Not[isEmpty];` guards; each iteration records
+  `MText.GetSize urlText, lastSlashOffset;` before appending `'/'`, and
+  the recorded value is later used as the offset in
+  `MText.Truncate urlText, lastSlashOffset;` (S26 lines 250–257).
+  **EXAMPLE-SUPPORTED** — module-command evidence only; it does not
+  establish a unit for the intrinsic `GetSize` function (AM-41).
+  (No `break`/`continue` used anywhere in S26.)
 
 ### 2.7 MURL and MFile
 

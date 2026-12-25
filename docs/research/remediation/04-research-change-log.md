@@ -123,8 +123,9 @@ documents and the historical corpus were not modified.
 
 ## `15-ambiguity-register.md` — F001, F005, F008, F009, F012, F013, F019, F020, SUP-01, SUP-02, SUP-05
 
-- Accounting statement added (63 entries; 2 resolved, 5 partially
-  resolved, 56 unresolved; AM-54 merged; 60 distinct open).
+- Accounting statement added (63 entries; exclusive dispositions:
+  2 fully resolved, 5 partially resolved, 55 unresolved, 1 merged
+  (AM-54); 62 distinct questions, 60 with residual openness).
 - AM-05 extended (mixed S18, no chronology); AM-19, AM-24, AM-31,
   AM-36, AM-41 → PARTIALLY RESOLVED with granular evidence;
   AM-30 → RESOLVED; AM-50 extended (switch syntax forms);

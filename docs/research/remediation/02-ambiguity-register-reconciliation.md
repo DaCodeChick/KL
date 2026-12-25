@@ -11,8 +11,12 @@
 
 ## 2. Counting methodology (R1B)
 
-Every entry is assigned exactly one disposition from the Status
-column of the updated `15`:
+Every entry is assigned exactly one of the four mutually exclusive
+resolution dispositions below. The disposition is derived from the
+Status token of the updated `15` (RESOLVED / PARTIALLY RESOLVED /
+any other token) plus the single merge rule for AM-54, whose
+Status token records its evidence class (UNDOCUMENTED) while its
+disposition is Merged:
 
 - **Fully resolved** — the question is answered by primary
   evidence or by owner authority.
@@ -39,7 +43,8 @@ not a disposition category, and no entry was closed by deferral.
 |---|---|
 | Fully resolved | **2** — AM-01 (owner authority), AM-30 (primary evidence) |
 | Partially resolved | **5** — AM-19, AM-24, AM-31, AM-36, AM-41 |
-| Unresolved | **56** — all others, including AM-38 (INFERRED by omission) and AM-54 (merged) |
+| Unresolved | **55** — all others except the merged entry, including AM-38 (INFERRED by omission) |
+| Merged | **1** — AM-54, merged into AM-10 (evidence class UNDOCUMENTED; disposition Merged) |
 | **Total entries** | **63** (AM-01…AM-63; AM-63 added for `inc`, R1A-F013) |
 
 Derived totals:
@@ -47,7 +52,7 @@ Derived totals:
 - Distinct historical questions: **62** (63 entries − 1 merged
   duplicate, AM-54 → AM-10).
 - Distinct questions with residual openness: **60**
-  (56 unresolved + 5 partially resolved − 1 merged duplicate).
+  (55 exclusive unresolved + 5 partially resolved).
 - This reconciles the audit's two figures: "60 of 62 genuinely
   open" was correct at the *distinct-question* level before AM-63
   was added; the audit's "58–59" suggestion conflated
@@ -80,8 +85,9 @@ justified.
 
 ## 5. Remaining open questions
 
-60 distinct questions retain residual openness (56 unresolved
-entries + 5 partially resolved, less the AM-54 duplicate). The
+60 distinct questions retain residual openness (55 exclusive
+unresolved entries + 5 partially resolved; AM-54 counted under
+AM-10). The
 largest groups: missing primary sources (Function Implementations,
 Configurations, 21 module pages, 588 HCLibDoc detail pages — AM-09,
 AM-14, AM-56, AM-60, AM-61, AM-08); generation contradictions

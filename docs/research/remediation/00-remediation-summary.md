@@ -56,9 +56,10 @@ defect there). The largest corrections:
   `12` §2 and `14` §2.1 corrected.
 - **AM-30 (SUP-01):** the three S24 forms are equivalent (18); the
   C++ parentheses preserve KL order. AM-30 resolved.
-- **Register accounting (SUP-02):** 63 entries; 2 fully resolved,
-  5 partially resolved, 56 unresolved; AM-54 merged into AM-10;
-  60 distinct questions with residual openness. See `02`.
+- **Register accounting (SUP-02):** 63 entries in exclusive
+  dispositions — 2 fully resolved, 5 partially resolved, 55
+  unresolved, 1 merged (AM-54 into AM-10); 62 distinct questions,
+  60 with residual openness. See `02`.
 - **Evidence classes (SUP-05):** no new class introduced; partial
   evidence is labelled at sub-claim level (`00` §3 rule).
 
@@ -71,9 +72,9 @@ dispositions: `01-finding-disposition-matrix.md`.
 |---|---|---|
 | R1A MAJOR (F001, F002) | 2 | REMEDIATED |
 | R1A MINOR (F003–F013, F019, F020) | 13 | REMEDIATED |
-| R1A INFORMATIONAL (F014–F018, F021) | 6 | REMEDIATED (5), VERIFIED — NO CHANGE REQUIRED (F017) |
+| R1A INFORMATIONAL (F014–F018, F021) | 6 | REMEDIATED (6) — F017 relabelled by R1C-F003/R1D (see `R1D/02`) |
 | Additional independent review (R1B-SUP-01…05) | 5 | REMEDIATED (3), AUDIT FINDING CORRECTED (2 — audit's own inconsistent statements; research corrected, audit preserved) |
-| **Total** | **26** | **23 REMEDIATED, 1 VERIFIED — NO CHANGE REQUIRED, 2 AUDIT FINDING CORRECTED** |
+| **Total** | **26** | **24 REMEDIATED, 0 VERIFIED — NO CHANGE REQUIRED, 2 AUDIT FINDING CORRECTED** |
 
 ## 5. Remaining limitations
 

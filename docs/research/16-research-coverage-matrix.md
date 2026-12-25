@@ -35,7 +35,7 @@ no file was invented.
 | S22 | `Table of Content.html` | Yes — structured index analysis (588 anchors) | Index only; 588 detail pages absent | `01` §3, `12` §5 | `C*` ↔ `M*` mapping (AM-08) |
 | S23 | `Translate.html` | Yes — full text | Self-marked unfinished | `09` §5–§6, `04` §3 | `aso` multi-value syntax (AM-51) |
 | S24 | `Variable_Attribute Types.html` | Yes — full text | Complete as written | `05` (all), `10` §3, `04` §5 | Conversions (AM-35); `TAny` checks (AM-33) |
-| S25 | `Variables.html` | Yes — full text | Complete as written | `07` §2–§6, `05` §2–§3, `06` §3 | Name-length exact value (AM-18); `TBool` table anomaly (AM-31) |
+| S25 | `Variables.html` | Yes — full text | Complete as written | `07` §2–§6, `05` §2–§3, `06` §3 | Name-length exact value (AM-18); `TBool` table-vs-prose tension (AM-31) |
 | S26 | `examples/ExampleProgram.kl` | Yes — full text, line by line | Single example; admitted bug note | `14` (all), `12` §7, `08` §2, `09` §3 | Entry point, number styles (AM-15, AM-61) |
 
 **Totals:** 26 / 26 discovered files examined; 26 / 26 recorded.
@@ -100,4 +100,4 @@ ID and evidence label in its topical document.
 - **Never documented:** keyword list, import mechanism, general
   conversions, function-implementation definition, record creation,
   diagnostic model, GC algorithm, executable format.
-- Register accounting after R1B remediation: 63 entries (AM-01…AM-63); 2 fully resolved (AM-01 by owner confirmation 2026-12-20; AM-30 by primary evidence), 5 partially resolved, 56 unresolved; AM-54 merged into AM-10 — 60 distinct questions with residual openness. See `15` accounting statement and `remediation/02`.
+- Register accounting (exclusive dispositions): 63 entries (AM-01…AM-63); 2 fully resolved (AM-01 by owner confirmation 2026-12-20; AM-30 by primary evidence), 5 partially resolved, 55 unresolved, 1 merged (AM-54 into AM-10) — 62 distinct questions, 60 with residual openness. See the accounting statement at the head of `15` and `remediation/02`.

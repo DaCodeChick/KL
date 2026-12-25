@@ -1,19 +1,27 @@
 # 15 — Ambiguity Register
 
-**Accounting (reproducible from the Status column below):** 63 entries
-(AM-01…AM-63). **Fully resolved: 2** (AM-01 by owner authority; AM-30 by
-primary evidence). **Partially resolved: 5** (AM-19, AM-24, AM-31, AM-36,
-AM-41 — part documented, residual question open; partial evidence is
+**Accounting (exclusive; see also `remediation/02`):** 63 entries
+(AM-01…AM-63), in four mutually exclusive resolution dispositions —
+**Fully resolved: 2** (AM-01 by owner authority; AM-30 by primary
+evidence); **Partially resolved: 5** (AM-19, AM-24, AM-31, AM-36, AM-41
+— part documented, residual question open; partial evidence is
 labelled at sub-claim level in the topical documents, per `00` §3, not
-with a separate evidence class). **Unresolved: 56.** One entry, AM-54, is
-a sub-question merged into AM-10 and is not counted as a distinct
-question. Distinct historical questions: 62; distinct questions with
-residual openness: 60 (56 unresolved + 5 partially resolved − 1 merged
-duplicate). Nothing here is resolved by inference from other languages.
-"Status" uses the evidence classes from `00` §3. A later specification
-phase must either resolve each remaining entry from new primary evidence
-or make an explicit, recorded decision — it must not silently adopt one
-reading.
+with a separate evidence class); **Unresolved: 55**; **Merged: 1**
+(AM-54, merged into AM-10 and not counted as a distinct question).
+Distinct historical questions: 62 (63 − 1 merged); distinct questions
+with residual openness: 60 (55 unresolved + 5 partially resolved).
+*Evidence classification vs disposition:* the Status column records
+the entry's historical evidence class for most entries
+(UNDOCUMENTED/AMBIGUOUS/CONTRADICTORY/INFERRED); for the seven
+RESOLVED/PARTIALLY RESOLVED entries it records the resolution
+disposition instead. AM-54's Status token is an evidence class
+(UNDOCUMENTED) while its disposition is Merged — the exclusive
+counts above are derived from the Status tokens plus this single
+merge rule, not from the Status column alone. Nothing here is
+resolved by inference from other languages. A later specification
+phase must either resolve each remaining entry from new primary
+evidence or make an explicit, recorded decision — it must not
+silently adopt one reading.
 
 ## A. Corpus / provenance
 
@@ -59,7 +67,7 @@ reading.
 | AM-25 | `enum` semantics: auto-numbering? type vs named constants? conversion? Only one example exists. | S06 | **UNDOCUMENTED** beyond example. |
 | AM-30 | S24 gives `Mul[Add[6,3],2]` as prefix, KL shortcut `6+3*2`, and C++ `(6+3)*2`, all meaning 18. Are these equivalent? | S24, S07/S17 (left-to-right) | **RESOLVED** — equivalent in their respective contexts: KL evaluates `6+3*2` left-to-right as `(6+3)*2`; the C++ parentheses preserve that order under C++ precedence. No error or artefact. |
 | AM-46 | May a reference variable be initialised to a non-null constant? | S21 (old: only `null`) vs S19/S26 | **UNDOCUMENTED**. |
-| AM-54 | **Merged into AM-10** (retained for history): how are `UnchangingSize` and unnullable-ref attributes supplied at record-instance creation? | S19 | **UNDOCUMENTED** — counted under AM-10, not as a distinct question. |
+| AM-54 | **Merged into AM-10** (retained for history): how are `UnchangingSize` and unnullable-ref attributes supplied at record-instance creation? | S19 | **UNDOCUMENTED** (evidence class) — disposition: **Merged** into AM-10; counted under AM-10, not as a distinct question. |
 | AM-10 | Record-instance creation command and dot-attribute access rules — both `***** TO DO *****`. Includes AM-54's sub-question: how are `UnchangingSize` and unnullable-ref attributes supplied at creation? | S19 | **UNDOCUMENTED**. |
 
 ## D. Expressions / arithmetic
@@ -72,7 +80,7 @@ reading.
 | AM-38 | Functions without a symbol: determined by omission from S07's table (`InvSign`, `Clamp`, `If`, …). | S07 | **INFERRED** (by omission). |
 | AM-39 | `If[cond,t,f]` laziness; `And`/`Or` short-circuiting; operand evaluation order in prefix form. | S07 | **UNDOCUMENTED**. |
 | AM-40 | Variadic comparisons: does `Less[a,b,c]` mean `a<b`, `b<c`, or a chain? | S07 | **AMBIGUOUS**. |
-| AM-41 | `IsEmpty`/`GetSize`/`GetCount`/`GetMax*` — applicable types and units. S24: storage-method text sizes are bytes; S18: `GetTargetSize` is bytes ("same as `GetSize[TargetOf[p]]`"). Residual: is `GetSize` on text itself bytes or characters, and which types apply? | S07, S24, S18, S26 | **PARTIALLY RESOLVED** — byte-unit evidence for storage/`GetTargetSize`; `GetSize` on text **AMBIGUOUS**, applicability **UNDOCUMENTED**. |
+| AM-41 | `IsEmpty`/`GetSize`/`GetCount`/`GetMax*` — applicable types and units. S24: storage-method text sizes are bytes; S18: `GetTargetSize` is bytes ("same as `GetSize[TargetOf[p]]`"). S26 (lines 250–257) uses the module command `MText.GetSize urlText, lastSlashOffset;` as the offset for `MText.Truncate urlText, lastSlashOffset;` — module-command evidence, distinct from the intrinsic `GetSize` function, and S07 states no unit for the intrinsic function. Residual: is `GetSize` on text itself bytes or characters, and which types apply? No unit is inferred for any text-size operation from these sources. | S07, S24, S18, S26 | **PARTIALLY RESOLVED** — byte-unit evidence for storage/`GetTargetSize`; `GetSize` on text **AMBIGUOUS**, applicability **UNDOCUMENTED**. |
 
 ## E. Commands / functions / control flow
 

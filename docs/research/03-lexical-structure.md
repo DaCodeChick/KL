@@ -207,7 +207,7 @@ brackets are too valuable …`).
   (HTML4-derived, plus `br`/`crtn`/`tab`/`sp`/bracket names marked
   "Not HTML") are given in S12. The listing is reproduced by reference
   only in this research; the tables are authoritative in S12 and are
-  **not** re-typed here to avoid transcription error. Count of names: 265 data rows (266 rows including the header row) in the Character Name Listing table. A name for U+0060 is absent
+  **not** re-typed here to avoid transcription error. Count of names: 265 data rows in the Character Name Listing table (1 header row + 265 data rows + 17 separator rows = 283 HTML table rows in total). A name for U+0060 is absent
   (AM-22).
 
 ### 5.5 Other literal forms

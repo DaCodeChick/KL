@@ -7,8 +7,9 @@
 ## Basis
 
 - **All 21 R1A findings dispositioned** (2 MAJOR, 13 MINOR,
-  6 INFORMATIONAL): 20 REMEDIATED, 1 VERIFIED — NO CHANGE
-  REQUIRED (F017). Both MAJOR defects (unsupported syntax
+  6 INFORMATIONAL): 21 REMEDIATED, 0 VERIFIED — NO CHANGE
+  REQUIRED (F017 relabelled by R1C-F003/R1D; `06` §7 was changed
+  by the R1B diff). Both MAJOR defects (unsupported syntax
   chronology, F001; S23-only switch claim, F002) were verified
   against primary evidence and corrected in every affected
   location, including `14` (SUP-04).

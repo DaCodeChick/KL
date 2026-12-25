@@ -67,7 +67,7 @@ a question and leaves the rest open, the sub-claims are labelled
 separately at the granular level — DOCUMENTED for the stated part,
 UNDOCUMENTED or AMBIGUOUS for the remainder — and the register entry
 carries a PARTIALLY RESOLVED *disposition* (an accounting status in
-`15`, not an evidence class). See `15` §A accounting note.
+`15`, not an evidence class). See the accounting statement at the head of `15` (preamble, before §A).
 
 Inline `**** TO DO: ****`, `***** TO BE RESOLVED *****`, `**** MORE INFO TO
 BE WRITTEN ****`, and `OLD INFO TO UPDATE` markers in the corpus are treated

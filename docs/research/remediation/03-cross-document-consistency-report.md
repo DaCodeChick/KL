@@ -19,8 +19,9 @@ after remediation (SHA-256 comparison of all 26 corpus files;
 - AM-01…AM-63 defined in `15` (63 register rows); all 63 cited
   elsewhere; no undefined AM-IDs. AM-63 added (R1A-F013);
   AM-54 retained as merged entry, not deleted.
-- Register accounting recomputed from the Status column:
-  2 resolved, 5 partially resolved, 56 unresolved (see `02`).
+- Register accounting recomputed (exclusive dispositions;
+  Status tokens plus the AM-54 merge rule): 2 fully resolved,
+  5 partially resolved, 55 unresolved, 1 merged (see `02`).
 - No AM entry was removed; the audit's R1A-NA01…NA04 were
   dispositioned as: NA01 → AM-50 extension, NA02 → new AM-63,
   NA03 → AM-05 extension, NA04 → AM-41 extension.

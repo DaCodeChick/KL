@@ -82,7 +82,7 @@ contents are ordinary invocations. Documented pairs:
 | Command impl. | `cmd` | `ecmd` | S03 |
 | If | `if` | `eif` | `elif`/`else` between; nesting ≥10 deep documented. S08 |
 | Repeat | `repeat` | `erepeat` | S08 |
-| Switch | `switch` | `eswitch` | Body **not documented** (S08 "MORE INFO"). S23 gives `switch … case … default: … eswitch;` and `case 300 .. 399;` range form. |
+| Switch | `switch` | `eswitch` | S08's `Switch` heading is unwritten ("MORE INFO TO BE WRITTEN"), but its Multi-Value Switch and Action Switch sections give examples — nested switches, `switch a, b; case 1, 60;`, stacked `case` lines, `default;` (no colon) — as proposal/pattern syntax. S23 (unfinished) gives `default:` (colon) and the `case 300 .. 399;` range form. Semantics open (AM-50). See §7. |
 | Translate | `translate` | `etranslate` | S23 |
 | Translation def. | `translation` | `etranslation` | S23 |
 | Record / tuple | `record` / `tuple` | `erecord` / `etuple` | S19 |
