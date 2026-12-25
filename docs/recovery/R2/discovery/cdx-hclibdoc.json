@@ -1,0 +1,25 @@
+{
+ "prefix": "www.haxial.com/products/compiler/HCLibDoc/*",
+ "retrieved_utc": "2026-12-25T22:43:56.722366Z",
+ "http_status": 200,
+ "header": [
+  "timestamp",
+  "original",
+  "statuscode",
+  "mimetype",
+  "digest",
+  "length",
+  "redirect"
+ ],
+ "captures": [
+  [
+   "20090105205426",
+   "http://www.haxial.com/products/compiler/HCLibDoc/",
+   "200",
+   "text/html",
+   "2SZEEP7324ZN7JN65L6VZF2S4Y3XHA34",
+   "11136",
+   null
+  ]
+ ]
+}

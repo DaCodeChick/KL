@@ -1,0 +1,250 @@
+{
+ "candidates": [
+  {
+   "candidate_id": "R2-S001",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Only known Configurations page; under /kre/ only. No compiler-path capture in CDX."
+  },
+  {
+   "candidate_id": "R2-S002",
+   "related_r1_sources": [
+    "S02"
+   ],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Only known Function Implementations page; under /kre/ only."
+  },
+  {
+   "candidate_id": "R2-S003",
+   "related_r1_sources": [
+    "S26"
+   ],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [
+    "R2-S004",
+    "R2-S005"
+   ],
+   "notes": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage."
+  },
+  {
+   "candidate_id": "R2-S004",
+   "related_r1_sources": [
+    "S26"
+   ],
+   "duplicate_classification": "ARCHIVE-INFRASTRUCTURE VARIANT",
+   "related_r2_candidates": [
+    "R2-S003",
+    "R2-S005"
+   ],
+   "notes": "Playback response wraps the text file in Wayback HTML; see id_ capture for raw text."
+  },
+  {
+   "candidate_id": "R2-S005",
+   "related_r1_sources": [
+    "S26"
+   ],
+   "duplicate_classification": "FORMATTING VARIANT",
+   "related_r2_candidates": [
+    "R2-S003",
+    "R2-S004"
+   ],
+   "notes": "Content identical to S26 after CRLF/blank-line normalisation (267 lines both)."
+  },
+  {
+   "candidate_id": "R2-S006",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [
+    "R2-S007"
+   ],
+   "notes": "Directory listing: HaxialCompiler-0-23..0-27-MSWin.zip (2008). No zip captures in CDX."
+  },
+  {
+   "candidate_id": "R2-S007",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [
+    "R2-S006"
+   ],
+   "notes": "Directory listing: HaxialCompiler_a15..a17-MSWin.zip."
+  },
+  {
+   "candidate_id": "R2-S008",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Same 0-23..0-25 listing as compiler/download."
+  },
+  {
+   "candidate_id": "R2-S009",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Lists a15..a22 MSWin zips."
+  },
+  {
+   "candidate_id": "R2-S010",
+   "related_r1_sources": [
+    "S03"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Adds 'Options for Command Implementations': Inline, Unchecked, OverloadName, Export, Import, Stub, Predefined."
+  },
+  {
+   "candidate_id": "R2-S011",
+   "related_r1_sources": [
+    "S07"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [
+    "R2-S021"
+   ],
+   "notes": "Reference-function catalogue (EqualRef/EqualTarget/IsNullRef/EqualNull/Deref...) in Expressions itself; no pointer-function symbols."
+  },
+  {
+   "candidate_id": "R2-S012",
+   "related_r1_sources": [
+    "S08"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Adds While/EndWhile and Early Return; Switch section substantively unchanged (still MORE INFO TO BE WRITTEN)."
+  },
+  {
+   "candidate_id": "R2-S013",
+   "related_r1_sources": [
+    "S05"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Expanded audience list and C/C++ criticism; no new language rules."
+  },
+  {
+   "candidate_id": "R2-S014",
+   "related_r1_sources": [
+    "S19"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Much fuller: Create command/function, dot access, UnchangingSize/unnullable rules, embedded-type reference restriction."
+  },
+  {
+   "candidate_id": "R2-S015",
+   "related_r1_sources": [
+    "S21"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "No OLD INFO banner; new reference model + reference-function catalogue (MakeRef/TargetOf/GetTargetSize/EqualNull...)."
+  },
+  {
+   "candidate_id": "R2-S016",
+   "related_r1_sources": [
+    "S25"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Capitalised forms; adds '=#' SetRef/SetPtr shortcut. Still Increment/incr only (no 'inc')."
+  },
+  {
+   "candidate_id": "R2-S017",
+   "related_r1_sources": [
+    "S24"
+   ],
+   "duplicate_classification": "EXACT DUPLICATE",
+   "related_r2_candidates": [],
+   "notes": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); CDX digest differs only in HTML boilerplate/links."
+  },
+  {
+   "candidate_id": "R2-S018",
+   "related_r1_sources": [
+    "S09"
+   ],
+   "duplicate_classification": "FORMATTING VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Extracted body differs by 1 line from R1 S09."
+  },
+  {
+   "candidate_id": "R2-S019",
+   "related_r1_sources": [
+    "S11"
+   ],
+   "duplicate_classification": "FORMATTING VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Extracted body differs by 1 line each way from R1 S11."
+  },
+  {
+   "candidate_id": "R2-S020",
+   "related_r1_sources": [
+    "S12"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Earlier capture lacks the Configured Literal Text Sequences section present in R1 S12."
+  },
+  {
+   "candidate_id": "R2-S021",
+   "related_r1_sources": [
+    "S07"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [
+    "R2-S011"
+   ],
+   "notes": "Early variant; differs from R1 S07 in function catalogue presentation."
+  },
+  {
+   "candidate_id": "R2-S022",
+   "related_r1_sources": [
+    "S10"
+   ],
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+   "related_r2_candidates": [],
+   "notes": "Lists MFile as present; to-be-added includes MImage, MWindow, MNetwork (absent from R1 S10's later index)."
+  },
+  {
+   "candidate_id": "R2-S023",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Beta status, MSWin-only, SDK requirement, invocation: HaxialCompiler.exe \"ExampleProgram.kl\" CfgFC."
+  },
+  {
+   "candidate_id": "R2-S024",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output."
+  },
+  {
+   "candidate_id": "R2-S025",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Third-party retrospective; contextual only (KRE/KDX 2, alpha releases, cessation 1 Jul-3 Aug 2009)."
+  },
+  {
+   "candidate_id": "R2-S026",
+   "related_r1_sources": [],
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+   "related_r2_candidates": [],
+   "notes": "Company unable to continue; software no longer distributed/sold; ownership transfer offered."
+  }
+ ],
+ "same_digest_compiler_kre_pages_not_fetched": [
+  "MArray.html",
+  "MText.html",
+  "MURL.html",
+  "arith-overflow.html",
+  "attrib-types.html (2009-07 digest ABJT...)",
+  "errors.html",
+  "literal-numbers.html (2009-04 digest VCX...)",
+  "literal-text.html (2009-02 digest N6B...)",
+  "oper-prec.html",
+  "refsubsets.html",
+  "translate.html"
+ ]
+}

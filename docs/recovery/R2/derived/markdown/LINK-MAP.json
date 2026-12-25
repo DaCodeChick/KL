@@ -1,0 +1,1524 @@
+{
+  "links": [
+    {
+      "anchor_fragment": "Append",
+      "historical_destination": "#Append",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Append",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Close",
+      "historical_destination": "#Close",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Close",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Create",
+      "historical_destination": "#Create",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Create",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "GetSize",
+      "historical_destination": "#GetSize",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#GetSize",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Load",
+      "historical_destination": "#Load",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Load",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Open",
+      "historical_destination": "#Open",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Open",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "OpenIfExists",
+      "historical_destination": "#OpenIfExists",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#OpenIfExists",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Preallocate",
+      "historical_destination": "#Preallocate",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Preallocate",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "SetData",
+      "historical_destination": "#SetData",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#SetData",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Store",
+      "historical_destination": "#Store",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Store",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": "Truncate",
+      "historical_destination": "#Truncate",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "#Truncate",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-MFile-20080605011122.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-attrib-types-20080605083935.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-compiler-attrib-types-20080605083935.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MArray.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MArray.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MBinDataMaker.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MBinDataMaker.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MBinDataReader.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MBinDataReader.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MCLI.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MCLI.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MChain.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MChain.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MDatabase.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MDatabase.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MEncrypt.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MEncrypt.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MExtFlatten.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MExtFlatten.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MFile.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MFile.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MFileSys.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MFileSys.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MFracFloat.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MFracFloat.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MGUI.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MGUI.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MImage.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MImage.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MImageMagick.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MImageMagick.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MIndexedArray.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MIndexedArray.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MJPEG.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MJPEG.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MJournalFile.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MJournalFile.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MMessage.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MMessage.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MMsgDigest.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MMsgDigest.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MNetwork.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MNetwork.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MPNG.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MPNG.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MRegex.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MRegex.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MText.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MText.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MTime.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MTime.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MURL.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MURL.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MWindow.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MWindow.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "MZlib.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "MZlib.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "arith-overflow.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "arith-overflow.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "cmd-impls.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "cmd-impls.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "errors.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "errors.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "flow-control.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "flow-control.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "gensyntax.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "gensyntax.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "literal-numbers.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "literal-numbers.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "literal-text.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "literal-text.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "oper-prec.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "oper-prec.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "philos-and-adv.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "philos-and-adv.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "records-tuples.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "records-tuples.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "references.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "references.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "refsubsets.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "refsubsets.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "translate.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "translate.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "variables.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "variables.html",
+      "source": "R2-compiler-docs-index-20080604082520.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080604082525/http://www.haxial.com/faq/license/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080604082525/http://www.haxial.com/faq/license/",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080604082525/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080604082525/http://www.haxial.com/products/compiler/",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080604082525/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080604082525/http://www.haxial.com/products/compiler/",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?M=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?M=A",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?N=D",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?N=D",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?S=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?S=A",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a15_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a15_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a15_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a15_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a16_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a16_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a16_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a16_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a17_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a17_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a17_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a17_MSWin.zip",
+      "source": "R2-compiler-download-20080604082525.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081011231332/http://www.haxial.com/faq/license/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081011231332/http://www.haxial.com/faq/license/",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081011231332/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081011231332/http://www.haxial.com/products/compiler/",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081011231332/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081011231332/http://www.haxial.com/products/compiler/",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=M;O=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=M;O=A",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=N;O=D",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=N;O=D",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=S;O=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=S;O=A",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-23-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-23-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-23-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-23-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-24-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-24-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-24-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-24-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-25-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-25-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-25-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-25-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-26-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-26-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-26-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-26-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-27-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-27-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-27-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-27-MSWin.zip",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "old/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "old/",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "old/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "old/",
+      "source": "R2-compiler-download-20081011231332.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-expressions-20080605083715.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "oper-prec.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "oper-prec.html",
+      "source": "R2-compiler-expressions-20080605083715.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-gensyntax-20080605083958.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081011045229/http://www.haxial.com/announcements/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081011045229/http://www.haxial.com/announcements/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081011045229/http://www.haxial.com/bribe/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081011045229/http://www.haxial.com/bribe/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "EmEditor.gif",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "EmEditor.gif",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "ExampleProgram.kl.txt",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "ExampleProgram.kl.txt",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "docs/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "docs/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "docs/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "docs/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "download/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "download/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://geany.uvena.de/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://geany.uvena.de/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://macromates.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://macromates.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://notepad-plus.sourceforge.net/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://notepad-plus.sourceforge.net/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.barebones.com/products/bbedit/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.barebones.com/products/bbedit/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.e-texteditor.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.e-texteditor.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.emeditor.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.emeditor.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.gnu.org/software/emacs/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.gnu.org/software/emacs/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.kate-editor.org/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.kate-editor.org/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.microsoft.com/downloads/details.aspx?FamilyId=F26B1AA4-741A-433A-9BE5-FA919850BDBF&displaylang=en",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.microsoft.com/downloads/details.aspx?FamilyId=F26B1AA4-741A-433A-9BE5-FA919850BDBF&displaylang=en",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.pspad.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.pspad.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.slickedit.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.slickedit.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.textpad.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.textpad.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.ultraedit.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.ultraedit.com/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.vim.org/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20081011045229/http://www.vim.org/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "kl-tcp-example-src.gif",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "kl-tcp-example-src.gif",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "vh/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "vh/",
+      "source": "R2-compiler-landing-20081011045229.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-literal-numbers-20080605084000.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "literal-text.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "literal-text.html",
+      "source": "R2-compiler-literal-numbers-20080605084000.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-compiler-literal-text-20080605084007.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-cmd-impls-20081121022402.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-kre-cmd-impls-20081121022402.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-kre-cmd-impls-20081121022402.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-configurations-20080907191614.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080725184710/http://www.haxial.com/faq/license/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080725184710/http://www.haxial.com/faq/license/",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080725184710/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080725184710/http://www.haxial.com/products/compiler/",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20080725184710/http://www.haxial.com/products/compiler/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20080725184710/http://www.haxial.com/products/compiler/",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?M=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?M=A",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?N=D",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?N=D",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?S=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?S=A",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-23-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-23-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-23-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-23-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-24-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-24-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-24-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-24-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-25-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-25-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler-0-25-MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler-0-25-MSWin.zip",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "old/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "old/",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "old/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "old/",
+      "source": "R2-kre-download-20080725184710.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081121054419/http://www.haxial.com/faq/license/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081121054419/http://www.haxial.com/faq/license/",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081121054419/http://www.haxial.com/products/compiler/download/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081121054419/http://www.haxial.com/products/compiler/download/",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20081121054419/http://www.haxial.com/products/compiler/download/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20081121054419/http://www.haxial.com/products/compiler/download/",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=M;O=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=M;O=A",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=N;O=D",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=N;O=D",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "?C=S;O=A",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "?C=S;O=A",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a15_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a15_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a15_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a15_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a16_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a16_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a16_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a16_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a17_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a17_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a17_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a17_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a18_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a18_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a18_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a18_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a19_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a19_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a19_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a19_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a20_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a20_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a20_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a20_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a21_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a21_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a21_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a21_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a22_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a22_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "HaxialCompiler_a22_MSWin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "HaxialCompiler_a22_MSWin.zip",
+      "source": "R2-kre-download-old-20081121054419.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-expressions-20080907193003.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "oper-prec.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "oper-prec.html",
+      "source": "R2-kre-expressions-20080907193003.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-flow-control-20081121055938.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-kre-flow-control-20081121055938.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "func-impls.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "func-impls.html",
+      "source": "R2-kre-flow-control-20081121055938.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "cmd-impls.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "cmd-impls.html",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "errors.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "errors.html",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-kre-func-impls-20081121040833.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/web/20071216052145/http://www.haxial.com/bribe/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/web/20071216052145/http://www.haxial.com/bribe/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "docs/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "docs/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://macromates.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20071216052145/http://macromates.com/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.gnu.org/software/emacs/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20071216052145/http://www.gnu.org/software/emacs/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.ultraedit.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20071216052145/http://www.ultraedit.com/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "kre-mswin.zip",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "kre-mswin.zip",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "vh/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "vh/",
+      "source": "R2-kre-landing-20071115181625.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-philos-and-adv-20080907191720.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-records-tuples-20081121014653.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-kre-records-tuples-20081121014653.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-references-20081121055343.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": ".",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": ".",
+      "source": "R2-kre-variables-20081121030500.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "attrib-types.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "attrib-types.html",
+      "source": "R2-kre-variables-20081121030500.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "expressions.html",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "expressions.html",
+      "source": "R2-kre-variables-20081121030500.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/contact.php",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/contact.php",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/downloads.php",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/downloads.php",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/faq.php",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/faq.php",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "/history.php",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "/history.php",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "www.haxial.com/products/kre/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "http://web.archive.org/web/20071216052145/www.haxial.com/products/kre/",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "http://www.haxial.com/",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://web.archive.org/web/20090803062008/http://www.haxial.com/",
+      "source": "R2-secondary-technowiki-history.html"
+    },
+    {
+      "anchor_fragment": null,
+      "historical_destination": "https://www.facebook.com/groups/284212627883",
+      "local_destination": null,
+      "local_resolution": "unresolved",
+      "original_hyperlink": "https://www.facebook.com/groups/284212627883",
+      "source": "R2-secondary-technowiki-history.html"
+    }
+  ]
+}

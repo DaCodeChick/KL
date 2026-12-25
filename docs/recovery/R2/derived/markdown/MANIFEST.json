@@ -1,0 +1,439 @@
+{
+  "config_version": "1",
+  "destination_directory": "/Users/schala/Documents/GitHub/KL/docs/recovery/R2/derived/markdown",
+  "files": [
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-compiler-MFile-20080605011122.md",
+      "generated_sha256": "ac614b765101bfe4121857dd8bcfd3e018565fecaa119e27927541812c44e01e",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/MFile.html",
+      "source_file": "R2-compiler-MFile-20080605011122.html",
+      "source_sha256": "afc80d04ce5893f1514e6bc6b752f8515739d631ae44b01d7a1ad6e7f2da001c",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605011111",
+      "wayback_capture_url": "https://web.archive.org/web/20080605011111/http://www.haxial.com:80/products/compiler/docs/MFile.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)",
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)"
+      ],
+      "generated_file": "R2-compiler-attrib-types-20080605083935.md",
+      "generated_sha256": "9a4db95c5085d0d1a35b1c2a9c048f9b4b3f30b757399423255371cd527bd6b2",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/attrib-types.html",
+      "source_file": "R2-compiler-attrib-types-20080605083935.html",
+      "source_sha256": "86f93ec7fe8651c23342d68783a6ba3aac4bf3a32bfae6a59176ecd50c5a6e5b",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605083935",
+      "wayback_capture_url": "https://web.archive.org/web/20080605083935/http://www.haxial.com:80/products/compiler/docs/attrib-types.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-compiler-docs-index-20080604082520.md",
+      "generated_sha256": "95d57913b59367c22645a4033415aa54b3ee0868b792f09e0a253b99dbfd4fc1",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/",
+      "source_file": "R2-compiler-docs-index-20080604082520.html",
+      "source_sha256": "6e5347264c72e26ef71bbcde28a4383f23f9b2c446b37a511070814ceb90d448",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080604082520",
+      "wayback_capture_url": "https://web.archive.org/web/20080604082520/http://www.haxial.com:80/products/compiler/docs/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/template/cd-header.jpg (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/template/download-title.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/template/diag-stripe730.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/listicons/blank.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080604082525im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-compiler-download-20080604082525.md",
+      "generated_sha256": "aa2afdf90a8585585f6619bad93e93d08e0c1ced18be25a7eab1fa00f02a7eb0",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/download/",
+      "source_file": "R2-compiler-download-20080604082525.html",
+      "source_sha256": "a949e973efb75591c4c6ea40131eb7f7ce66ba60935c89c45e31cfd069167854",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080604082525",
+      "wayback_capture_url": "https://web.archive.org/web/20080604082525/http://www.haxial.com:80/products/compiler/download/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/template/cd-header.jpg (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/template/download-title.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/template/diag-stripe730.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/blank.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081011231332im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-compiler-download-20081011231332.md",
+      "generated_sha256": "27049aadbe6b5d6577e1a84e4cf7b381556f358187f339bd9425cbe485328088",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/download/",
+      "source_file": "R2-compiler-download-20081011231332.html",
+      "source_sha256": "a9440e22c509a1ea4be7638f314592aedaa2561948168875e326db5e29cfc76a",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081011231332",
+      "wayback_capture_url": "https://web.archive.org/web/20081011231332/http://www.haxial.com:80/products/compiler/download/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)",
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)"
+      ],
+      "generated_file": "R2-compiler-expressions-20080605083715.md",
+      "generated_sha256": "02c7c0057efa1d667953e4e82d403210a86f351df3be94fede27440675624ea6",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/expressions.html",
+      "source_file": "R2-compiler-expressions-20080605083715.html",
+      "source_sha256": "ed9679605d0699d8066dea06a6439699be13eec3f5a68a35bcd4808de74e57f6",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605083715",
+      "wayback_capture_url": "https://web.archive.org/web/20080605083715/http://www.haxial.com:80/products/compiler/docs/expressions.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-compiler-gensyntax-20080605083958.md",
+      "generated_sha256": "838617ded1682bbe4f9396709788871053bd55c90535ee5d6f22d9af63c905fb",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/gensyntax.html",
+      "source_file": "R2-compiler-gensyntax-20080605083958.html",
+      "source_sha256": "1670115d962fabdea51a5f5d30c72417bd5e99ae1da1599101b1986c7323caf1",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605083958",
+      "wayback_capture_url": "https://web.archive.org/web/20080605083958/http://www.haxial.com:80/products/compiler/docs/gensyntax.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20081011045229im_/http://www.haxial.com/logo-shadowy-sml.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-compiler-landing-20081011045229.md",
+      "generated_sha256": "1e9212a4faecd2fa6d85749b985ed723a740efdf4e370fa2b84a1c3d8bfe28ff",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/",
+      "source_file": "R2-compiler-landing-20081011045229.html",
+      "source_sha256": "65fb9b6491d3a59fc9ddb8f4b6d1fce1e4953f793d28f1e655d868cbe4861ed4",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081011045229",
+      "wayback_capture_url": "https://web.archive.org/web/20081011045229/http://www.haxial.com:80/products/compiler/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-compiler-literal-numbers-20080605084000.md",
+      "generated_sha256": "e4ee001781bf3e326589de1eeae4b67d5fa7313676383a1ef7efb809e2b9d1e0",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/literal-numbers.html",
+      "source_file": "R2-compiler-literal-numbers-20080605084000.html",
+      "source_sha256": "6b2c691fcbd108ddc2f664c6f4919200a46ce09b7155d2b980f36e56ab0dabe9",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605084000",
+      "wayback_capture_url": "https://web.archive.org/web/20080605084000/http://www.haxial.com:80/products/compiler/docs/literal-numbers.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)",
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)"
+      ],
+      "generated_file": "R2-compiler-literal-text-20080605084007.md",
+      "generated_sha256": "e4077bc28d6fe1dd43fe2b406418f0161a6dc62ae368d48e448d4b7aa444030e",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/compiler/docs/literal-text.html",
+      "source_file": "R2-compiler-literal-text-20080605084007.html",
+      "source_sha256": "04e6b9a861f54afe0bcaa492df7869feba963bffc581f96fc661a38b27428874",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080605084007",
+      "wayback_capture_url": "https://web.archive.org/web/20080605084007/http://www.haxial.com:80/products/compiler/docs/literal-text.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20090803062008im_/http://www.haxial.com/email_addr.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-haxial-home-cessation-20090803062008.md",
+      "generated_sha256": "ff6528236e26fae3ad162a92ec8a2c31f9d2a82aacef35fd771ad57853e6bd8d",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/",
+      "source_file": "R2-haxial-home-cessation-20090803062008.html",
+      "source_sha256": "9618ee723bdaa1dfa6283244e2bc550ef8e95f2e8ad1d6322df188858538118a",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20090803062008",
+      "wayback_capture_url": "https://web.archive.org/web/20090803062008/http://www.haxial.com:80/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-cmd-impls-20081121022402.md",
+      "generated_sha256": "380e311093885f499807fd01fd2ceed7f01fb23e250ec722f4b156469e8df477",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/cmd-impls.html",
+      "source_file": "R2-kre-cmd-impls-20081121022402.html",
+      "source_sha256": "c74434f0862ed8259ef0f3b7787006bf3ef956c6cbf9630deea3c4781cc61037",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121022402",
+      "wayback_capture_url": "https://web.archive.org/web/20081121022402/http://www.haxial.com/products/kre/docs/cmd-impls.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-configurations-20080907191614.md",
+      "generated_sha256": "9c1cf8dd36517e476ddb194284520dbdd605d6a099b0cb81a7fe938f82736a4e",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/configurations.html",
+      "source_file": "R2-kre-configurations-20080907191614.html",
+      "source_sha256": "dd4a4f48f26bf74b5f9b5b89f6e6f1f08054c21859ea896b7907543dbdc7763f",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080907191614",
+      "wayback_capture_url": "https://web.archive.org/web/20080907191614/http://www.haxial.com/products/kre/docs/configurations.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/template/cd-header.jpg (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/template/download-title.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/template/diag-stripe730.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/blank.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20080725184710im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-kre-download-20080725184710.md",
+      "generated_sha256": "36b9b13c3edd685c13c950cb0addf526093952157924d801a1091d9073f98e41",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com/products/kre/download/",
+      "source_file": "R2-kre-download-20080725184710.html",
+      "source_sha256": "48a6fe053cbd2cae507a80e2d39baf66e77d6267bbc7b35425d8887c890ef97c",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080725184710",
+      "wayback_capture_url": "https://web.archive.org/web/20080725184710/http://www.haxial.com/products/kre/download/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/template/cd-header.jpg (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/template/download-title.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/template/diag-stripe730.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/blank.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/diricon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)",
+        "Missing local asset referenced: /web/20081121054419im_/http://www.haxial.com/listicons/fileicon.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-kre-download-old-20081121054419.md",
+      "generated_sha256": "e515cd20ef546d4f6789f0a63d9f77ce35a60ac4ec7dec2ce3ab325598ff91f9",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com/products/kre/download/old/",
+      "source_file": "R2-kre-download-old-20081121054419.html",
+      "source_sha256": "146eda49098801f725dc1c0d2b292c03bd7fb79e4f9945cb99578626308cd213",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121054419",
+      "wayback_capture_url": "https://web.archive.org/web/20081121054419/http://www.haxial.com/products/kre/download/old/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)",
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)"
+      ],
+      "generated_file": "R2-kre-expressions-20080907193003.md",
+      "generated_sha256": "3da258a1eaf93c58ceb1ed95f9f0f55f6d1d0bac9ad5a916376824754e984738",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com/products/kre/docs/expressions.html",
+      "source_file": "R2-kre-expressions-20080907193003.html",
+      "source_sha256": "67635279000f82ac15ef3f917aa8bd3200c9eb9d1f56f84945beccb62a8c39a3",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080907193003",
+      "wayback_capture_url": "https://web.archive.org/web/20080907193003/http://www.haxial.com/products/kre/docs/expressions.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-flow-control-20081121055938.md",
+      "generated_sha256": "a96e3ca645e3d17b1b8c1551e8d81d6259a16d1c4a2e29782d33c313863c214b",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/flow-control.html",
+      "source_file": "R2-kre-flow-control-20081121055938.html",
+      "source_sha256": "9b747bb817e8c9953cfa59156c3204a0db4bcd5a2c1712280c329f6d565a0351",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121055938",
+      "wayback_capture_url": "https://web.archive.org/web/20081121055938/http://www.haxial.com/products/kre/docs/flow-control.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-func-impls-20081121040833.md",
+      "generated_sha256": "c59068239f2ac3e6ac3343e20ffeb033c2a178f32152b8d05a1213e74553fe5f",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/func-impls.html",
+      "source_file": "R2-kre-func-impls-20081121040833.html",
+      "source_sha256": "15ec2375e34c8c4b519d87aa38588522efcc72da25b94cdfb8104661faab3824",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121040833",
+      "wayback_capture_url": "https://web.archive.org/web/20081121040833/http://www.haxial.com/products/kre/docs/func-impls.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /web/20071216052145im_/http://www.haxial.com/logo-shadowy-sml.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-kre-landing-20071115181625.md",
+      "generated_sha256": "46fe3c046053cbeeedd8b8a0aa7523b8be3b059569f5944ff71341c769f27dec",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com:80/products/kre/",
+      "source_file": "R2-kre-landing-20071115181625.html",
+      "source_sha256": "a43b212ed0b3fe290f947c029cfd3eb29c7c9ca063e7f5ff1df3f88599827d46",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20071216052145",
+      "wayback_capture_url": "https://web.archive.org/web/20071216052145/http://www.haxial.com:80/products/kre/"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-philos-and-adv-20080907191720.md",
+      "generated_sha256": "38eed7e9e548dc556644fd6c74ec0fbb9b472167a92afc9e6594f7066515d6bf",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/philos-and-adv.html",
+      "source_file": "R2-kre-philos-and-adv-20080907191720.html",
+      "source_sha256": "ddf0eddf0f40bc92c66b83caa57c2b03443392f7ff59ae61877d631bb13db24c",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20080907191720",
+      "wayback_capture_url": "https://web.archive.org/web/20080907191720/http://www.haxial.com/products/kre/docs/philos-and-adv.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-records-tuples-20081121014653.md",
+      "generated_sha256": "f174ab7c7357b5083779c11b8ba575e39140eeb86e13edbcc18b4037770fbe9b",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/records-tuples.html",
+      "source_file": "R2-kre-records-tuples-20081121014653.html",
+      "source_sha256": "72612c39c9d4986f6f4c241bc56446ac9bd660204684802d425f7c71e3247c6b",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121014653",
+      "wayback_capture_url": "https://web.archive.org/web/20081121014653/http://www.haxial.com/products/kre/docs/records-tuples.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Complex table preserved as embedded HTML (row/column spans or irregular row lengths)"
+      ],
+      "generated_file": "R2-kre-references-20081121055343.md",
+      "generated_sha256": "aaf5d049710945112d5f2e0729833cabeb37b8f285108ca8cec4000a556756ee",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "http://www.haxial.com/products/kre/docs/references.html",
+      "source_file": "R2-kre-references-20081121055343.html",
+      "source_sha256": "5fc54a1b65ea6590bc0a9631066951c6a27bc8d31998318c1e8bde57d6112b0e",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121055343",
+      "wayback_capture_url": "https://web.archive.org/web/20081121055343/http://www.haxial.com/products/kre/docs/references.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [],
+      "generated_file": "R2-kre-variables-20081121030500.md",
+      "generated_sha256": "900adbfb4d573416651bd0532b07b4f606750f1cd0369981dd0b84475673779c",
+      "known_representation_limitations": [],
+      "original_url": "http://www.haxial.com/products/kre/docs/variables.html",
+      "source_file": "R2-kre-variables-20081121030500.html",
+      "source_sha256": "c879c2c8eef2d9bdf5fa9ba5e7305f8535b49c644963a6169988ec1d7c1ece8c",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20081121030500",
+      "wayback_capture_url": "https://web.archive.org/web/20081121030500/http://www.haxial.com/products/kre/docs/variables.html"
+    },
+    {
+      "config_version": "1",
+      "conversion_warnings": [
+        "Missing local asset referenced: /logo.png (preserved as historical reference)",
+        "Missing local asset referenced: /facebook.gif (preserved as historical reference)"
+      ],
+      "generated_file": "R2-secondary-technowiki-history.md",
+      "generated_sha256": "8bfcec1181ff6e0207e2d5aa2b45474ac5301bfeb8f49062b218f866f4a0396e",
+      "known_representation_limitations": [
+        "Embedded HTML used for tables with spans or irregular row lengths."
+      ],
+      "original_url": "www.haxial.com/products/kre/",
+      "source_file": "R2-secondary-technowiki-history.html",
+      "source_sha256": "583ad6f38d176beb0eb0c8346294dfb9a328ca53e8d633db33e1c23321787fb8",
+      "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+      "utility_version": "1.1.0",
+      "wayback_capture_timestamp": "20071216052145",
+      "wayback_capture_url": "http://web.archive.org/web/20071216052145/www.haxial.com/products/kre/"
+    }
+  ],
+  "source_directory": "/Users/schala/Documents/GitHub/KL/docs/recovery/R2/raw/html",
+  "utility_hash": "892881e80118edaac23b30924a83c49919d94a26076309a8549b5f0ecea063f2",
+  "utility_version": "1.1.0"
+}

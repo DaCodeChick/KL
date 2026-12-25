@@ -1,0 +1,631 @@
+{
+  "generated_utc": "2026-12-25T23:21:21.550445+00:00",
+  "candidates": [
+    {
+      "candidate_id": "R2-S001",
+      "historical_title": "Configurations (KRE)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/configurations.html",
+      "retrieval_url": "https://web.archive.org/web/20080907191614/http://www.haxial.com/products/kre/docs/configurations.html",
+      "capture_timestamp": "20080907191614",
+      "retrieval_timestamp": "2026-12-25T22:46:02.538412Z",
+      "local_raw_path": "raw/html/R2-kre-configurations-20080907191614.html",
+      "local_derived_path": "derived/markdown/R2-kre-configurations-20080907191614.md",
+      "sha256": "dd4a4f48f26bf74b5f9b5b89f6e6f1f08054c21859ea896b7907543dbdc7763f",
+      "byte_size": 43104,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-14",
+        "AM-15"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Only known Configurations page; under /kre/ only. No compiler-path capture in CDX."
+    },
+    {
+      "candidate_id": "R2-S002",
+      "historical_title": "Function Implementations (KRE)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/func-impls.html",
+      "retrieval_url": "https://web.archive.org/web/20081121040833/http://www.haxial.com/products/kre/docs/func-impls.html",
+      "capture_timestamp": "20081121040833",
+      "retrieval_timestamp": "2026-12-25T22:46:03.460815Z",
+      "local_raw_path": "raw/html/R2-kre-func-impls-20081121040833.html",
+      "local_derived_path": "derived/markdown/R2-kre-func-impls-20081121040833.md",
+      "sha256": "15ec2375e34c8c4b519d87aa38588522efcc72da25b94cdfb8104661faab3824",
+      "byte_size": 21798,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S02"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-09",
+        "AM-48",
+        "AM-24",
+        "AM-05"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Only known Function Implementations page; under /kre/ only."
+    },
+    {
+      "candidate_id": "R2-S003",
+      "historical_title": "MFile Module (contents)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/MFile.html",
+      "retrieval_url": "https://web.archive.org/web/20080605011122/http://www.haxial.com:80/products/compiler/docs/MFile.html",
+      "capture_timestamp": "20080605011122",
+      "retrieval_timestamp": "2026-12-25T22:46:06.120658Z",
+      "local_raw_path": "raw/html/R2-compiler-MFile-20080605011122.html",
+      "local_derived_path": "derived/markdown/R2-compiler-MFile-20080605011122.md",
+      "sha256": "afc80d04ce5893f1514e6bc6b752f8515739d631ae44b01d7a1ad6e7f2da001c",
+      "byte_size": 11689,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S26"
+      ],
+      "related_r2_candidates": [
+        "R2-S004",
+        "R2-S005"
+      ],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage."
+    },
+    {
+      "candidate_id": "R2-S004",
+      "historical_title": "ExampleProgram.kl.txt (Wayback playback wrap)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/ExampleProgram.kl.txt",
+      "retrieval_url": "https://web.archive.org/web/20080604082514/http://www.haxial.com:80/products/compiler/ExampleProgram.kl.txt",
+      "capture_timestamp": "20080604082514",
+      "retrieval_timestamp": "2026-12-25T22:46:07.063670Z",
+      "local_raw_path": "raw/other/R2-ExampleProgram.kl.txt-20080604082514",
+      "local_derived_path": null,
+      "sha256": "6d69638a5ef897f5622bb78c969d0928a11b9c3fee92efcf48799e0e73e60431",
+      "byte_size": 9100,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S26"
+      ],
+      "related_r2_candidates": [
+        "R2-S003",
+        "R2-S005"
+      ],
+      "relevant_am_identifiers": [
+        "AM-15"
+      ],
+      "duplicate_classification": "ARCHIVE-INFRASTRUCTURE VARIANT",
+      "known_limitations": "Playback response wraps the text file in Wayback HTML; see id_ capture for raw text."
+    },
+    {
+      "candidate_id": "R2-S005",
+      "historical_title": "ExampleProgram.kl.txt (id_ raw)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/ExampleProgram.kl.txt",
+      "retrieval_url": "https://web.archive.org/web/20080604082514id_/http://www.haxial.com:80/products/compiler/ExampleProgram.kl.txt",
+      "capture_timestamp": "20080604082514",
+      "retrieval_timestamp": "2026-12-25T22:48:07.856306Z",
+      "local_raw_path": "raw/other/R2-ExampleProgram.kl.txt-20080604082514-id_.txt",
+      "local_derived_path": null,
+      "sha256": "28c9db2ad221bc5656a0e45689d9573b6a02806e7e0ccb60da578efb83d21c43",
+      "byte_size": 7550,
+      "mime_type": "text/plain",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S26"
+      ],
+      "related_r2_candidates": [
+        "R2-S003",
+        "R2-S004"
+      ],
+      "relevant_am_identifiers": [
+        "AM-15"
+      ],
+      "duplicate_classification": "FORMATTING VARIANT",
+      "known_limitations": "Content identical to S26 after CRLF/blank-line normalisation (267 lines both)."
+    },
+    {
+      "candidate_id": "R2-S006",
+      "historical_title": "Compiler download directory (2008-10-11)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/download/",
+      "retrieval_url": "https://web.archive.org/web/20081011231332/http://www.haxial.com:80/products/compiler/download/",
+      "capture_timestamp": "20081011231332",
+      "retrieval_timestamp": "2026-12-25T22:48:13.608670Z",
+      "local_raw_path": "raw/html/R2-compiler-download-20081011231332.html",
+      "local_derived_path": "derived/markdown/R2-compiler-download-20081011231332.md",
+      "sha256": "a9440e22c509a1ea4be7638f314592aedaa2561948168875e326db5e29cfc76a",
+      "byte_size": 13690,
+      "mime_type": "text/html;charset=ISO-8859-1",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [
+        "R2-S007"
+      ],
+      "relevant_am_identifiers": [
+        "AM-14"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Directory listing: HaxialCompiler-0-23..0-27-MSWin.zip (2008). No zip captures in CDX."
+    },
+    {
+      "candidate_id": "R2-S007",
+      "historical_title": "Compiler download directory (2008-06-04)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/download/",
+      "retrieval_url": "https://web.archive.org/web/20080604082525/http://www.haxial.com:80/products/compiler/download/",
+      "capture_timestamp": "20080604082525",
+      "retrieval_timestamp": "2026-12-25T22:48:18.934293Z",
+      "local_raw_path": "raw/html/R2-compiler-download-20080604082525.html",
+      "local_derived_path": "derived/markdown/R2-compiler-download-20080604082525.md",
+      "sha256": "a949e973efb75591c4c6ea40131eb7f7ce66ba60935c89c45e31cfd069167854",
+      "byte_size": 12942,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [
+        "R2-S006"
+      ],
+      "relevant_am_identifiers": [
+        "AM-14"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Directory listing: HaxialCompiler_a15..a17-MSWin.zip."
+    },
+    {
+      "candidate_id": "R2-S008",
+      "historical_title": "KRE download directory",
+      "original_historical_url": "http://www.haxial.com/products/kre/download/",
+      "retrieval_url": "https://web.archive.org/web/20080725184710/http://www.haxial.com/products/kre/download/",
+      "capture_timestamp": "20080725184710",
+      "retrieval_timestamp": "2026-12-25T22:48:24.697491Z",
+      "local_raw_path": "raw/html/R2-kre-download-20080725184710.html",
+      "local_derived_path": "derived/markdown/R2-kre-download-20080725184710.md",
+      "sha256": "48a6fe053cbd2cae507a80e2d39baf66e77d6267bbc7b35425d8887c890ef97c",
+      "byte_size": 13074,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-14"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Same 0-23..0-25 listing as compiler/download."
+    },
+    {
+      "candidate_id": "R2-S009",
+      "historical_title": "KRE download/old directory",
+      "original_historical_url": "http://www.haxial.com/products/kre/download/old/",
+      "retrieval_url": "https://web.archive.org/web/20081121054419/http://www.haxial.com/products/kre/download/old/",
+      "capture_timestamp": "20081121054419",
+      "retrieval_timestamp": "2026-12-25T22:48:30.303044Z",
+      "local_raw_path": "raw/html/R2-kre-download-old-20081121054419.html",
+      "local_derived_path": "derived/markdown/R2-kre-download-old-20081121054419.md",
+      "sha256": "146eda49098801f725dc1c0d2b292c03bd7fb79e4f9945cb99578626308cd213",
+      "byte_size": 14187,
+      "mime_type": "text/html;charset=ISO-8859-1",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-14"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Lists a15..a22 MSWin zips."
+    },
+    {
+      "candidate_id": "R2-S010",
+      "historical_title": "Command Implementations (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/cmd-impls.html",
+      "retrieval_url": "https://web.archive.org/web/20081121022402/http://www.haxial.com/products/kre/docs/cmd-impls.html",
+      "capture_timestamp": "20081121022402",
+      "retrieval_timestamp": "2026-12-25T22:53:29.419695Z",
+      "local_raw_path": "raw/html/R2-kre-cmd-impls-20081121022402.html",
+      "local_derived_path": "derived/markdown/R2-kre-cmd-impls-20081121022402.md",
+      "sha256": "c74434f0862ed8259ef0f3b7787006bf3ef956c6cbf9630deea3c4781cc61037",
+      "byte_size": 30594,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S03"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-47",
+        "AM-12"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Adds 'Options for Command Implementations': Inline, Unchecked, OverloadName, Export, Import, Stub, Predefined."
+    },
+    {
+      "candidate_id": "R2-S011",
+      "historical_title": "Expressions (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/expressions.html",
+      "retrieval_url": "https://web.archive.org/web/20080907193003/http://www.haxial.com/products/kre/docs/expressions.html",
+      "capture_timestamp": "20080907193003",
+      "retrieval_timestamp": "2026-12-25T22:53:35.048264Z",
+      "local_raw_path": "raw/html/R2-kre-expressions-20080907193003.html",
+      "local_derived_path": "derived/markdown/R2-kre-expressions-20080907193003.md",
+      "sha256": "67635279000f82ac15ef3f917aa8bd3200c9eb9d1f56f84945beccb62a8c39a3",
+      "byte_size": 38114,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S07"
+      ],
+      "related_r2_candidates": [
+        "R2-S021"
+      ],
+      "relevant_am_identifiers": [
+        "AM-33",
+        "AM-38"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Reference-function catalogue (EqualRef/EqualTarget/IsNullRef/EqualNull/Deref...) in Expressions itself; no pointer-function symbols."
+    },
+    {
+      "candidate_id": "R2-S012",
+      "historical_title": "Flow Control (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/flow-control.html",
+      "retrieval_url": "https://web.archive.org/web/20081121055938/http://www.haxial.com/products/kre/docs/flow-control.html",
+      "capture_timestamp": "20081121055938",
+      "retrieval_timestamp": "2026-12-25T22:53:40.680198Z",
+      "local_raw_path": "raw/html/R2-kre-flow-control-20081121055938.html",
+      "local_derived_path": "derived/markdown/R2-kre-flow-control-20081121055938.md",
+      "sha256": "9b747bb817e8c9953cfa59156c3204a0db4bcd5a2c1712280c329f6d565a0351",
+      "byte_size": 36147,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S08"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-50",
+        "AM-48",
+        "AM-63"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Adds While/EndWhile and Early Return; Switch section substantively unchanged (still MORE INFO TO BE WRITTEN)."
+    },
+    {
+      "candidate_id": "R2-S013",
+      "historical_title": "Design Philosophy and Advantages (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/philos-and-adv.html",
+      "retrieval_url": "https://web.archive.org/web/20080907191720/http://www.haxial.com/products/kre/docs/philos-and-adv.html",
+      "capture_timestamp": "20080907191720",
+      "retrieval_timestamp": "2026-12-25T22:53:46.720227Z",
+      "local_raw_path": "raw/html/R2-kre-philos-and-adv-20080907191720.html",
+      "local_derived_path": "derived/markdown/R2-kre-philos-and-adv-20080907191720.md",
+      "sha256": "ddf0eddf0f40bc92c66b83caa57c2b03443392f7ff59ae61877d631bb13db24c",
+      "byte_size": 34956,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S05"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Expanded audience list and C/C++ criticism; no new language rules."
+    },
+    {
+      "candidate_id": "R2-S014",
+      "historical_title": "Records and Tuples (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/records-tuples.html",
+      "retrieval_url": "https://web.archive.org/web/20081121014653/http://www.haxial.com/products/kre/docs/records-tuples.html",
+      "capture_timestamp": "20081121014653",
+      "retrieval_timestamp": "2026-12-25T22:53:52.657166Z",
+      "local_raw_path": "raw/html/R2-kre-records-tuples-20081121014653.html",
+      "local_derived_path": "derived/markdown/R2-kre-records-tuples-20081121014653.md",
+      "sha256": "72612c39c9d4986f6f4c241bc56446ac9bd660204684802d425f7c71e3247c6b",
+      "byte_size": 30674,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S19"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-10",
+        "AM-46",
+        "AM-52",
+        "AM-05",
+        "AM-24"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Much fuller: Create command/function, dot access, UnchangingSize/unnullable rules, embedded-type reference restriction."
+    },
+    {
+      "candidate_id": "R2-S015",
+      "historical_title": "References (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/references.html",
+      "retrieval_url": "https://web.archive.org/web/20081121055343/http://www.haxial.com/products/kre/docs/references.html",
+      "capture_timestamp": "20081121055343",
+      "retrieval_timestamp": "2026-12-25T22:53:58.763451Z",
+      "local_raw_path": "raw/html/R2-kre-references-20081121055343.html",
+      "local_derived_path": "derived/markdown/R2-kre-references-20081121055343.md",
+      "sha256": "5fc54a1b65ea6590bc0a9631066951c6a27bc8d31998318c1e8bde57d6112b0e",
+      "byte_size": 17884,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S21"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-03",
+        "AM-33",
+        "AM-06"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "No OLD INFO banner; new reference model + reference-function catalogue (MakeRef/TargetOf/GetTargetSize/EqualNull...)."
+    },
+    {
+      "candidate_id": "R2-S016",
+      "historical_title": "Variables (KRE variant)",
+      "original_historical_url": "http://www.haxial.com/products/kre/docs/variables.html",
+      "retrieval_url": "https://web.archive.org/web/20081121030500/http://www.haxial.com/products/kre/docs/variables.html",
+      "capture_timestamp": "20081121030500",
+      "retrieval_timestamp": "2026-12-25T22:54:04.384396Z",
+      "local_raw_path": "raw/html/R2-kre-variables-20081121030500.html",
+      "local_derived_path": "derived/markdown/R2-kre-variables-20081121030500.md",
+      "sha256": "c879c2c8eef2d9bdf5fa9ba5e7305f8535b49c644963a6169988ec1d7c1ece8c",
+      "byte_size": 35651,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S25"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-63",
+        "AM-24",
+        "AM-19"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Capitalised forms; adds '=#' SetRef/SetPtr shortcut. Still Increment/incr only (no 'inc')."
+    },
+    {
+      "candidate_id": "R2-S017",
+      "historical_title": "Variable/Attribute Types (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/attrib-types.html",
+      "retrieval_url": "https://web.archive.org/web/20080605083935/http://www.haxial.com:80/products/compiler/docs/attrib-types.html",
+      "capture_timestamp": "20080605083935",
+      "retrieval_timestamp": "2026-12-25T22:54:09.964628Z",
+      "local_raw_path": "raw/html/R2-compiler-attrib-types-20080605083935.html",
+      "local_derived_path": "derived/markdown/R2-compiler-attrib-types-20080605083935.md",
+      "sha256": "86f93ec7fe8651c23342d68783a6ba3aac4bf3a32bfae6a59176ecd50c5a6e5b",
+      "byte_size": 38268,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S24"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "EXACT DUPLICATE",
+      "known_limitations": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); CDX digest differs only in HTML boilerplate/links."
+    },
+    {
+      "candidate_id": "R2-S018",
+      "historical_title": "General Syntax (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/gensyntax.html",
+      "retrieval_url": "https://web.archive.org/web/20080605083958/http://www.haxial.com:80/products/compiler/docs/gensyntax.html",
+      "capture_timestamp": "20080605083958",
+      "retrieval_timestamp": "2026-12-25T22:54:15.904419Z",
+      "local_raw_path": "raw/html/R2-compiler-gensyntax-20080605083958.html",
+      "local_derived_path": "derived/markdown/R2-compiler-gensyntax-20080605083958.md",
+      "sha256": "1670115d962fabdea51a5f5d30c72417bd5e99ae1da1599101b1986c7323caf1",
+      "byte_size": 26587,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S09"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "FORMATTING VARIANT",
+      "known_limitations": "Extracted body differs by 1 line from R1 S09."
+    },
+    {
+      "candidate_id": "R2-S019",
+      "historical_title": "Literal Numbers (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/literal-numbers.html",
+      "retrieval_url": "https://web.archive.org/web/20080605084000/http://www.haxial.com:80/products/compiler/docs/literal-numbers.html",
+      "capture_timestamp": "20080605084000",
+      "retrieval_timestamp": "2026-12-25T22:54:21.781204Z",
+      "local_raw_path": "raw/html/R2-compiler-literal-numbers-20080605084000.html",
+      "local_derived_path": "derived/markdown/R2-compiler-literal-numbers-20080605084000.md",
+      "sha256": "6b2c691fcbd108ddc2f664c6f4919200a46ce09b7155d2b980f36e56ab0dabe9",
+      "byte_size": 26668,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S11"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "FORMATTING VARIANT",
+      "known_limitations": "Extracted body differs by 1 line each way from R1 S11."
+    },
+    {
+      "candidate_id": "R2-S020",
+      "historical_title": "Literal/Quoted Text (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/literal-text.html",
+      "retrieval_url": "https://web.archive.org/web/20080605084007/http://www.haxial.com:80/products/compiler/docs/literal-text.html",
+      "capture_timestamp": "20080605084007",
+      "retrieval_timestamp": "2026-12-25T22:54:27.634111Z",
+      "local_raw_path": "raw/html/R2-compiler-literal-text-20080605084007.html",
+      "local_derived_path": "derived/markdown/R2-compiler-literal-text-20080605084007.md",
+      "sha256": "04e6b9a861f54afe0bcaa492df7869feba963bffc581f96fc661a38b27428874",
+      "byte_size": 55619,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S12"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-23"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Earlier capture lacks the Configured Literal Text Sequences section present in R1 S12."
+    },
+    {
+      "candidate_id": "R2-S021",
+      "historical_title": "Expressions (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/expressions.html",
+      "retrieval_url": "https://web.archive.org/web/20080605083715/http://www.haxial.com:80/products/compiler/docs/expressions.html",
+      "capture_timestamp": "20080605083715",
+      "retrieval_timestamp": "2026-12-25T22:54:43.345781Z",
+      "local_raw_path": "raw/html/R2-compiler-expressions-20080605083715.html",
+      "local_derived_path": "derived/markdown/R2-compiler-expressions-20080605083715.md",
+      "sha256": "ed9679605d0699d8066dea06a6439699be13eec3f5a68a35bcd4808de74e57f6",
+      "byte_size": 39539,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S07"
+      ],
+      "related_r2_candidates": [
+        "R2-S011"
+      ],
+      "relevant_am_identifiers": [
+        "AM-33"
+      ],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Early variant; differs from R1 S07 in function catalogue presentation."
+    },
+    {
+      "candidate_id": "R2-S022",
+      "historical_title": "Compiler Documentation index (early capture)",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/",
+      "retrieval_url": "https://web.archive.org/web/20080604082520/http://www.haxial.com:80/products/compiler/docs/",
+      "capture_timestamp": "20080604082520",
+      "retrieval_timestamp": "2026-12-25T22:55:36.699031Z",
+      "local_raw_path": "raw/html/R2-compiler-docs-index-20080604082520.html",
+      "local_derived_path": "derived/markdown/R2-compiler-docs-index-20080604082520.md",
+      "sha256": "6e5347264c72e26ef71bbcde28a4383f23f9b2c446b37a511070814ceb90d448",
+      "byte_size": 14282,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [
+        "S10"
+      ],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
+      "known_limitations": "Lists MFile as present; to-be-added includes MImage, MWindow, MNetwork (absent from R1 S10's later index)."
+    },
+    {
+      "candidate_id": "R2-S023",
+      "historical_title": "Haxial Compiler landing page",
+      "original_historical_url": "http://www.haxial.com:80/products/compiler/",
+      "retrieval_url": "https://web.archive.org/web/20081011045229/http://www.haxial.com:80/products/compiler/",
+      "capture_timestamp": "20081011045229",
+      "retrieval_timestamp": "2026-12-25T22:55:40.131289Z",
+      "local_raw_path": "raw/html/R2-compiler-landing-20081011045229.html",
+      "local_derived_path": "derived/markdown/R2-compiler-landing-20081011045229.md",
+      "sha256": "65fb9b6491d3a59fc9ddb8f4b6d1fce1e4953f793d28f1e655d868cbe4861ed4",
+      "byte_size": 20071,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-14",
+        "AM-15"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Beta status, MSWin-only, SDK requirement, invocation: HaxialCompiler.exe \"ExampleProgram.kl\" CfgFC."
+    },
+    {
+      "candidate_id": "R2-S024",
+      "historical_title": "KRE landing page",
+      "original_historical_url": "http://www.haxial.com:80/products/kre/",
+      "retrieval_url": "https://web.archive.org/web/20071115181625/http://www.haxial.com:80/products/kre/",
+      "capture_timestamp": "20071115181625",
+      "retrieval_timestamp": "2026-12-25T22:55:51.233831Z",
+      "local_raw_path": "raw/html/R2-kre-landing-20071115181625.html",
+      "local_derived_path": "derived/markdown/R2-kre-landing-20071115181625.md",
+      "sha256": "a43b212ed0b3fe290f947c029cfd3eb29c7c9ca063e7f5ff1df3f88599827d46",
+      "byte_size": 16971,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [
+        "AM-03",
+        "AM-14",
+        "AM-15"
+      ],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output."
+    },
+    {
+      "candidate_id": "R2-S025",
+      "historical_title": "Haxial KDX - History (technowiki)",
+      "original_historical_url": "https://kdx.technowiki.info/history.php",
+      "retrieval_url": "https://kdx.technowiki.info/history.php",
+      "capture_timestamp": null,
+      "retrieval_timestamp": "2026-12-25T23:01:36.434063Z",
+      "local_raw_path": "raw/html/R2-secondary-technowiki-history.html",
+      "local_derived_path": "derived/markdown/R2-secondary-technowiki-history.md",
+      "sha256": "583ad6f38d176beb0eb0c8346294dfb9a328ca53e8d633db33e1c23321787fb8",
+      "byte_size": 2803,
+      "mime_type": "text/html; charset=UTF-8",
+      "source_classification": "SECONDARY - RETROSPECTIVE",
+      "provenance_confidence": "MODERATE",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Third-party retrospective; contextual only (KRE/KDX 2, alpha releases, cessation 1 Jul-3 Aug 2009)."
+    },
+    {
+      "candidate_id": "R2-S026",
+      "historical_title": "Haxial Software home page (cessation)",
+      "original_historical_url": "http://www.haxial.com:80/",
+      "retrieval_url": "https://web.archive.org/web/20090803062008/http://www.haxial.com:80/",
+      "capture_timestamp": "20090803062008",
+      "retrieval_timestamp": "2026-12-25T23:02:28.327164Z",
+      "local_raw_path": "raw/html/R2-haxial-home-cessation-20090803062008.html",
+      "local_derived_path": "derived/markdown/R2-haxial-home-cessation-20090803062008.md",
+      "sha256": "9618ee723bdaa1dfa6283244e2bc550ef8e95f2e8ad1d6322df188858538118a",
+      "byte_size": 10223,
+      "mime_type": "text/html",
+      "source_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+      "provenance_confidence": "HIGH",
+      "related_r1_sources": [],
+      "related_r2_candidates": [],
+      "relevant_am_identifiers": [],
+      "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
+      "known_limitations": "Company unable to continue; software no longer distributed/sold; ownership transfer offered."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "artifact_count": 26,
+  "candidates_assigned": [
+    "R2-S001",
+    "R2-S002",
+    "R2-S003",
+    "R2-S004",
+    "R2-S005",
+    "R2-S006",
+    "R2-S007",
+    "R2-S008",
+    "R2-S009",
+    "R2-S010",
+    "R2-S011",
+    "R2-S012",
+    "R2-S013",
+    "R2-S014",
+    "R2-S015",
+    "R2-S016",
+    "R2-S017",
+    "R2-S018",
+    "R2-S019",
+    "R2-S020",
+    "R2-S021",
+    "R2-S022",
+    "R2-S023",
+    "R2-S024",
+    "R2-S025",
+    "R2-S026"
+  ],
+  "downloaded_bytes": 622185,
+  "last_updated_utc": "2026-12-25T23:21:21.564614+00:00",
+  "limits": {
+    "max_artifacts": 150,
+    "max_bytes": 1073741824,
+    "max_concurrent": 3,
+    "max_requests": 300,
+    "max_retries": 2
+  },
+  "next_candidate_id": 27,
+  "pending_targets": [
+    "HCLibDoc html/*.htm detail pages (588): no status-200 CDX capture; 2 sampled fetches 404",
+    "HaxialCompiler-*.zip distributions: directory listings recovered, no zip captures in CDX",
+    "Module pages MGUI/MCLI/MSocket/... (21): no status-200 CDX captures found",
+    "Compiler-path configurations.html / func-impls.html: no status-200 CDX captures (KRE versions recovered)",
+    "S17 op-pref-form.gif: no CDX captures found"
+  ],
+  "request_count": 39,
+  "started_utc": "2026-12-25T22:43:12.885391Z"
+}

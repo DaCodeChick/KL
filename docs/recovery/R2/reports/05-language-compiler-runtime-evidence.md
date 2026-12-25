@@ -1,0 +1,91 @@
+# Phase R2 — Language, Compiler and Runtime Evidence Recovered
+
+All claims below are source-derived from raw captures in `../raw/`
+(cited by candidate ID); none resolves an ambiguity-register entry
+formally — see `06`.
+
+## 1. Configurations (R2-S001, previously unknown)
+
+The only Configurations page, under `/kre/` only. Documents the
+`Configuration`/`EndConfiguration` block and `Info` commands:
+
+- `Info Generate, <Portable|CPPCode|CCode|CHeader|Standalone>` —
+  output targets, including ".kex" (Portable) and C/C++ code
+  generation.
+- `Info Debug, <Off|On|Aggressive|Verbose|FastCompile>` (default
+  `FastCompile`), `Info Optimize`, `Info UserInterfaceMode`.
+- `Info SetInitCmd` (initialisation command) and file/folder
+  inclusion commands.
+
+This is the primary new evidence for compiler configuration (AM-14,
+AM-15).
+
+## 2. Function Implementations (R2-S002, previously unknown)
+
+The only Function Implementations page, under `/kre/` only:
+
+- `Function <name>, <return type>` … `EndFunction [name]`;
+  exactly one return value; `Return <value>` required at least once;
+  `Parameter <name>, <type>` declarations.
+- Function Implementations must be inside a `Module`/`EndModule`.
+- This is the principal new evidence on function implementation
+  semantics (AM-09, AM-48, AM-24, AM-05).
+
+## 3. Command implementation options (R2-S010)
+
+The KRE variant adds an "Options for Command Implementations"
+section: a second parameter to `Command` selecting `Inline`,
+`Unchecked`, `OverloadName`, `Export`, `Import`, `Stub` or
+`Predefined` — evidence on overloads and unchecked variants
+(AM-47, AM-12). The R1 S03 version has no such section.
+
+## 4. Records, tuples and references (R2-S014, R2-S015, R2-S011)
+
+- **Records/Tuples (R2-S014)**: boxed (Record) vs unboxed (Tuple);
+  definitions vs instances; `Create` command/function; dot access;
+  unnullable reference attributes requiring a value at creation;
+  `UnchangingSize` attributes fixed (default or zero) at creation;
+  a heap-allocated boxed record type cannot contain a reference to an
+  embedded/unboxed type (AM-10, AM-46, AM-52, AM-05, AM-24).
+- **References (R2-S015)**: supersedes the R1 S21 "OLD INFO" model —
+  reference-function catalogue including `MakeRef`, `TargetOf`,
+  `GetTargetSize`, `EqualNull`, `NotEqualNull` (AM-03, AM-33, AM-06).
+- **Expressions (R2-S011)**: reference-function catalogue placed in
+  Expressions itself, with single-dereference semantics for
+  `EqualTarget`/`Deref` (AM-33, AM-38).
+
+## 5. Flow control (R2-S012)
+
+Adds `While`/`EndWhile` (condition on `While` = pre-test, on
+`EndWhile` = post-test, execute-at-least-once) and Early Return
+(`Return` with no parameter in Command Implementations, one parameter
+in Function Implementations; falling off the end is an implicit
+return). The `Switch` section is unchanged — still
+`**** MORE INFO TO BE WRITTEN ****`; the multi-value and action
+switch material remains proposed/unfinished (AM-50, AM-48, AM-63).
+
+## 6. Variables (R2-S016)
+
+Capitalised command forms and the `=#` SetRef/SetPtr shortcut. No
+`inc` keyword appears (only `Increment`/`incr`) — AM-63 remains
+unsupported by all recovered evidence.
+
+## 7. Compiler and runtime distribution evidence (Priority D/E)
+
+- Compiler landing page (R2-S023): beta, MSWin-only, SDK required,
+  invocation `HaxialCompiler.exe "ExampleProgram.kl" CfgFC`.
+- KRE landing page (R2-S024): KRE = KDX Runtime Environment ("KDX 2"),
+  `KLCompiler.exe` + `KRE.exe`, `TestProgram.kl` → `.kex`.
+- Download directories (R2-S006–S009): distributions
+  `HaxialCompiler_a15`–`a22-MSWin.zip` (2007–2008) and
+  `HaxialCompiler-0-23`–`0-27-MSWin.zip` (2008). The ZIPs themselves
+  have no CDX captures (see `07`); no software was executed.
+- Cessation (R2-S026, 2009-08-03 capture): the company suspended
+  operations; software no longer distributed or sold.
+
+## 8. What was not found
+
+No recovered page documents: the safety-check catalogue (AM-14 in
+part), `inc` (AM-63), a finished `Switch` (AM-50), a Configuration
+File Format definition beyond the examples, or any module beyond
+MFile's contents list. See `07`.
