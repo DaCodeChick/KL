@@ -14,8 +14,10 @@ The only Configurations page, under `/kre/` only. Documents the
   generation.
 - `Info Debug, <Off|On|Aggressive|Verbose|FastCompile>` (default
   `FastCompile`), `Info Optimize`, `Info UserInterfaceMode`.
-- `Info SetInitCmd` (initialisation command) and file/folder
-  inclusion commands.
+- `Info InitCommand` (initialisation command; spelled
+  `Info InitCommand` in both the heading and the example in the raw
+  capture — the earlier `Info SetInitCmd` wording in this report was
+  an R2 transcription error) and file/folder inclusion commands.
 
 This is the primary new evidence for compiler configuration (AM-14,
 AM-15).
@@ -47,9 +49,12 @@ section: a second parameter to `Command` selecting `Inline`,
   `UnchangingSize` attributes fixed (default or zero) at creation;
   a heap-allocated boxed record type cannot contain a reference to an
   embedded/unboxed type (AM-10, AM-46, AM-52, AM-05, AM-24).
-- **References (R2-S015)**: supersedes the R1 S21 "OLD INFO" model —
-  reference-function catalogue including `MakeRef`, `TargetOf`,
-  `GetTargetSize`, `EqualNull`, `NotEqualNull` (AM-03, AM-33, AM-06).
+- **References (R2-S015)**: a parallel variant of the R1 S21 page
+  that carries no "OLD INFO" banner and presents a different
+  reference model — reference-function catalogue including `MakeRef`,
+  `TargetOf`, `GetTargetSize`, `EqualNull`, `NotEqualNull` (AM-03,
+  AM-33). Whether it supersedes, replaces, or merely parallels the
+  R1 S21 model is undetermined; no supersession is asserted.
 - **Expressions (R2-S011)**: reference-function catalogue placed in
   Expressions itself, with single-dereference semantics for
   `EqualTarget`/`Deref` (AM-33, AM-38).
@@ -59,16 +64,25 @@ section: a second parameter to `Command` selecting `Inline`,
 Adds `While`/`EndWhile` (condition on `While` = pre-test, on
 `EndWhile` = post-test, execute-at-least-once) and Early Return
 (`Return` with no parameter in Command Implementations, one parameter
-in Function Implementations; falling off the end is an implicit
-return). The `Switch` section is unchanged — still
+in Function Implementations). **Implicit return applies only to
+Command Implementations**: the raw capture states that reaching the
+end of a Command Implementation returns as if there were a `Return`
+command at the end. Function Implementations are the opposite: the
+`Return` command must be used at least once, and omitting it is a
+compiler error (R2-S002). Falling off the end of a Function
+Implementation is therefore not an implicit return. The `Switch` section is unchanged — still
 `**** MORE INFO TO BE WRITTEN ****`; the multi-value and action
 switch material remains proposed/unfinished (AM-50, AM-48, AM-63).
 
 ## 6. Variables (R2-S016)
 
-Capitalised command forms and the `=#` SetRef/SetPtr shortcut. No
-`inc` keyword appears (only `Increment`/`incr`) — AM-63 remains
-unsupported by all recovered evidence.
+Capitalised command forms and a SetRef/SetPtr shortcut whose form
+is contradictory within the historical source itself: the prose
+states the shortcut symbol `=#`, while the immediately following
+example uses `x #= y;` (R2A-OBS-01). Both forms are preserved as
+recovered; no canonical form is selected. No `inc` keyword appears
+(only `Increment`/`incr`) — AM-63 remains unsupported by all
+recovered evidence.
 
 ## 7. Compiler and runtime distribution evidence (Priority D/E)
 
@@ -78,8 +92,9 @@ unsupported by all recovered evidence.
   `KLCompiler.exe` + `KRE.exe`, `TestProgram.kl` → `.kex`.
 - Download directories (R2-S006–S009): distributions
   `HaxialCompiler_a15`–`a22-MSWin.zip` (2007–2008) and
-  `HaxialCompiler-0-23`–`0-27-MSWin.zip` (2008). The ZIPs themselves
-  have no CDX captures (see `07`); no software was executed.
+  `HaxialCompiler-0-23`–`0-27-MSWin.zip` (2008). No status-200 CDX
+  capture of any listed `.zip` was found in the recorded queries
+  (see `07`); no software was downloaded or executed.
 - Cessation (R2-S026, 2009-08-03 capture): the company suspended
   operations; software no longer distributed or sold.
 

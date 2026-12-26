@@ -43,23 +43,30 @@ or pushed.
 
 - 26 raw artifacts preserved (25 primary original Haxial publications
   via the Internet Archive Wayback Machine; 1 secondary retrospective).
-- 39 external HTTP requests (budget: 300); 622,185 bytes downloaded
-  (budget: 1 GiB); 26 artifacts (budget: 150). Sequential fetches only;
-  maximum 2 retries (none needed beyond first attempts except
-  documented 404/403 failures).
+- 39 HTTP attempts (35 HTTP 200, 4 errors: 2×404, 1×403, 1×500) in
+  a 65-row retrieval log (budget: 300); 622,185 stored bytes
+  (budget: 1 GiB); 26 artifacts (budget: 150). Sequential fetches
+  only; 1 retry (the R2-S012 fetch) succeeded. The 622,185-byte
+  total counts stored artifact bytes only; CDX response bytes,
+  error-body bytes, and search bytes are not in the log and are
+  excluded from the total.
 - New historical content not in the R1 corpus: 2 previously unknown
   documentation pages (Configurations, Function Implementations),
   MFile module contents, 7 substantive KRE documentation variants,
   the early compiler documentation index, 2 product landing pages,
   4 download-directory listings, and the 2009 cessation home page.
-- 1 exact-duplicate body (Variable/Attribute Types early capture),
-  3 formatting-only variants, 1 archive-infrastructure variant.
-- HCLibDoc detail pages (588): **no status-200 capture exists** in the
-  Wayback CDX index; sampled fetches returned 404. Compiler
-  distribution ZIPs and 21 module pages likewise have no retrievable
-  captures (see `07`).
-- 19 ambiguity-register entries are touched by recovered material;
-  none is formally resolved by this phase. See `06`.
+- 1 exact extracted-body duplicate (Variable/Attribute Types early
+  capture), 2 minor historical content variants (General Syntax,
+  Literal Numbers), 1 formatting-only variant (ExampleProgram.kl
+  `id_`), 1 archive-infrastructure variant.
+- HCLibDoc detail pages (588): no status-200 capture was found in
+  the recorded CDX queries; sampled fetches returned 404. Compiler
+  distribution ZIPs likewise have no status-200 capture in the
+  recorded queries, and 24 module names are absent from the union
+  inventory (see `07`).
+- 11 of 60 open ambiguity-register questions have supporting
+  recovered primary evidence; none is formally resolved by this
+  phase. See `06`.
 
 ## Report set
 

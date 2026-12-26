@@ -3,7 +3,7 @@ source_file: R2-compiler-literal-text-20080605084007.html
 original_url: http://www.haxial.com:80/products/compiler/docs/literal-text.html
 wayback_capture_url: https://web.archive.org/web/20080605084007/http://www.haxial.com:80/products/compiler/docs/literal-text.html
 wayback_capture_timestamp: 20080605084007
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+note: Mechanically converted mirror. Authoritative source is the original HTML in docs/recovery/R2/raw/html/ (R2 candidate; not the KL-old corpus).
 ---
 
 *The Haxial Programming Language*

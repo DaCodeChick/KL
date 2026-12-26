@@ -39,12 +39,13 @@
   },
   "next_candidate_id": 27,
   "pending_targets": [
-    "HCLibDoc html/*.htm detail pages (588): no status-200 CDX capture; 2 sampled fetches 404",
-    "HaxialCompiler-*.zip distributions: directory listings recovered, no zip captures in CDX",
-    "Module pages MGUI/MCLI/MSocket/... (21): no status-200 CDX captures found",
-    "Compiler-path configurations.html / func-impls.html: no status-200 CDX captures (KRE versions recovered)",
-    "S17 op-pref-form.gif: no CDX captures found"
+    "HCLibDoc html/*.htm detail pages (588): no status-200 CDX capture in the recorded queries; 2 sampled fetches returned 404. R2B: see reports/10 for qualified scope; targeted follow-up in R2C.",
+    "HaxialCompiler-*.zip distributions: directory listings recovered; no status-200 CDX captures for any listed .zip in the recorded queries (unfiltered CDX showed only 404 captures in 2011, verified by R2A). R2B: targeted follow-up in R2C.",
+    "Module pages MGUI/MCLI/MSocket/... (21 of the 24 names absent from R1 S10's captured index): no status-200 CDX captures found in the recorded queries. R2B: see reports/09 for the recomputed union inventory.",
+    "Compiler-path configurations.html / func-impls.html: no status-200 CDX captures in the recorded queries (KRE versions recovered)",
+    "S17 op-pref-form.gif: no CDX captures found in the recorded queries"
   ],
+  "r2b_remediation_note": "Corrected by R2B per R2A findings F001/F005/F008/F009/F011; see docs/recovery/R2/remediation/R2B/. Capture timestamps in SOURCE-MANIFEST.json are embedded captures; requested timestamps preserved separately.",
   "request_count": 39,
   "started_utc": "2026-12-25T22:43:12.885391Z"
 }

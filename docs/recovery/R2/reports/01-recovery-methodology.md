@@ -17,7 +17,9 @@
    queries. Raw CDX results are preserved in `../discovery/`.
 2. **Accepted R1 link map** (`docs/reference/LINK-MAP.json`: 807 links,
    773 distinct destinations) to enumerate absent targets (588 HCLibDoc
-   detail pages, 21 module pages).
+   detail pages; 24 module names absent from the union inventory —
+   21 absent from the R1 S10 captured index plus MImage, MWindow,
+   MNetwork from the R2-S022 index capture).
 3. **General web search** (discovery only) for retrospective references
    (Haxial Wiki, technowiki). Secondary results were fetched once, via
    the bounded fetcher, and classified SECONDARY — RETROSPECTIVE.
@@ -35,9 +37,12 @@ request; enforces the phase budgets: ≤300 requests, ≤150 artifacts,
 `../manifests/RECOVERY-STATE.json`). Wayback playback (`/web/<ts>/…`)
 was used by default; `id_` (raw) form was used for the
 `ExampleProgram.kl.txt` check. CDX queries were recorded as discovery
-artifacts, not counted as candidate retrievals; the 39 logged requests
-include all artifact fetches and failed attempts (2 HCLibDoc 404s,
-1 Fandom 403).
+artifacts, not counted as candidate retrievals; the 39 logged HTTP
+attempts (65 retrieval-log rows) include all artifact fetches and
+failed attempts (2 HCLibDoc 404s, 1 Fandom 403, 1 transient 500 on
+the R2-S012 fetch, retried once and succeeded). The log does not
+record CDX response sizes or the web-search operations, and the byte
+total counts stored artifact bytes only.
 
 ## 4. Preservation and derivation
 
@@ -68,11 +73,14 @@ queries for those two URLs returned zero captures.
   recorded; capture timestamp preserved).
 - **SECONDARY — RETROSPECTIVE**: third-party post-hoc pages
   (technowiki). Confidence MODERATE; contextual only.
-- Duplicates: EXACT DUPLICATE (extracted body identical), FORMATTING
-  VARIANT (extracted body differs only trivially), SUBSTANTIVE
-  HISTORICAL VARIANT (material content differences), DISTINCT
-  HISTORICAL DOCUMENT, ARCHIVE-INFRASTRUCTURE VARIANT (Wayback
-  playback wrapping).
+- Duplicates: EXACT-EXTRACTED-BODY DUPLICATE (extracted body
+  identical; raw playback bytes may differ), MINOR HISTORICAL
+  CONTENT VARIANT (small but real content differences, e.g. a
+  missing TO DO proposal or character name), FORMATTING VARIANT
+  (extracted body differs only in line endings/blank lines),
+  SUBSTANTIVE HISTORICAL VARIANT (material content differences),
+  DISTINCT HISTORICAL DOCUMENT, ARCHIVE-INFRASTRUCTURE VARIANT
+  (Wayback playback wrapping).
 - Capture date alone was never treated as authorship chronology;
   variants are recorded as variants.
 
@@ -80,12 +88,15 @@ queries for those two URLs returned zero captures.
 
 | Budget | Used |
 |---|---|
-| External HTTP requests | 39 / 300 |
+| External HTTP requests | 39 attempts / 300 (65 retrieval-log rows) |
 | Successfully retrieved artifacts | 26 / 150 |
-| Bytes downloaded | 622,185 / 1,073,741,824 |
-| Retries | 0 required (3 failed attempts: 2×404 HCLibDoc, 1×403 Fandom) |
+| Stored bytes | 622,185 / 1,073,741,824 (stored artifact bytes only; CDX/error/search bytes excluded) |
+| Retries | 1 (R2-S012, succeeded); failed attempts: 2×404 HCLibDoc, 1×403 Fandom, 1×500 |
 | Concurrency | 1 (sequential) |
 
 Recovery stopped well inside all ceilings once CDX evidence showed the
-remaining targets had no status-200 captures; further attempts would
-have been unbounded guessing.
+remaining targets had no status-200 captures in the recorded queries;
+further attempts would have been unbounded guessing. The non-Wayback
+portion of the authorized scope (private/non-Wayback archives,
+owner-supplied material) was not executed; it is handed off for
+separate authorization (R2B R2C handoff).

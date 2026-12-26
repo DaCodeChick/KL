@@ -3,7 +3,7 @@ source_file: R2-kre-philos-and-adv-20080907191720.html
 original_url: http://www.haxial.com/products/kre/docs/philos-and-adv.html
 wayback_capture_url: https://web.archive.org/web/20080907191720/http://www.haxial.com/products/kre/docs/philos-and-adv.html
 wayback_capture_timestamp: 20080907191720
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+note: Mechanically converted mirror. Authoritative source is the original HTML in docs/recovery/R2/raw/html/ (R2 candidate; not the KL-old corpus).
 ---
 
 *The Haxial Programming Language*

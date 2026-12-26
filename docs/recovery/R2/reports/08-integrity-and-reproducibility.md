@@ -23,9 +23,10 @@
 ## 3. Example-program identity
 
 `id_` raw capture (R2-S005) vs `KL-old/ref/examples/ExampleProgram.kl`:
-267 lines each; identical after CRLF/blank-line normalisation (0
-content differences). This corroborates both the capture and the R1
-example independently.
+identical after CRLF and leading/trailing blank-line normalisation
+(267 content lines; 0 content differences). This is content
+equality, not raw-byte identity. It corroborates both the capture
+and the R1 example independently.
 
 ## 4. Accepted corpus unchanged
 
@@ -41,10 +42,13 @@ example independently.
 
 ## 5. Retrieval reproducibility
 
-- `../manifests/RETRIEVAL-LOG.jsonl` records every request (39 lines:
-  STORED / HTTP_OK probes / HTTP_ERROR), with URL, status, latency,
-  hash and byte size. Failed attempts (2×404, 1×403) are preserved,
-  not deleted.
+- `../manifests/RETRIEVAL-LOG.jsonl` records the 65 retrieval-log
+  rows (39 HTTP attempts: 35 HTTP 200, 4 errors: 2×404, 1×403,
+  1×500), with URL, status, latency, hash and byte size. The single
+  retry (R2-S012) succeeded. Failed attempts are preserved, not
+  deleted. The log does not record CDX response sizes, error-body
+  sizes, or the R2 web-search operations; the 622,185-byte total is
+  stored artifact bytes only.
 - `../manifests/RECOVERY-STATE.json` records budget consumption
   (39/300 requests, 26/150 artifacts, 622,185/1 GiB bytes) and the
   pending-target list.

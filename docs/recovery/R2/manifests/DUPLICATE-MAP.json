@@ -50,7 +50,7 @@
     "R2-S003",
     "R2-S004"
    ],
-   "notes": "Content identical to S26 after CRLF/blank-line normalisation (267 lines both)."
+   "notes": "Content identical to S26 after CRLF and leading/trailing blank-line normalisation (267 content lines). Not raw-byte identity."
   },
   {
    "candidate_id": "R2-S006",
@@ -147,34 +147,34 @@
    ],
    "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
    "related_r2_candidates": [],
-   "notes": "Capitalised forms; adds '=#' SetRef/SetPtr shortcut. Still Increment/incr only (no 'inc')."
+   "notes": "Capitalised forms; SetRef/SetPtr shortcut contradictory in source: prose \"=#\", example \"x #= y;\". Still Increment/incr only (no inc)."
   },
   {
    "candidate_id": "R2-S017",
    "related_r1_sources": [
     "S24"
    ],
-   "duplicate_classification": "EXACT DUPLICATE",
+   "duplicate_classification": "EXACT-EXTRACTED-BODY DUPLICATE",
    "related_r2_candidates": [],
-   "notes": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); CDX digest differs only in HTML boilerplate/links."
+   "notes": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ."
   },
   {
    "candidate_id": "R2-S018",
    "related_r1_sources": [
     "S09"
    ],
-   "duplicate_classification": "FORMATTING VARIANT",
+   "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
    "related_r2_candidates": [],
-   "notes": "Extracted body differs by 1 line from R1 S09."
+   "notes": "Extracted body differs by 1 line from R1 S09: lacks the **** TO DO **** proposing removal of { } comments."
   },
   {
    "candidate_id": "R2-S019",
    "related_r1_sources": [
     "S11"
    ],
-   "duplicate_classification": "FORMATTING VARIANT",
+   "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
    "related_r2_candidates": [],
-   "notes": "Extracted body differs by 1 line each way from R1 S11."
+   "notes": "Extracted body differs by 1 line from R1 S11: lacks the crtn character name in one listing."
   },
   {
    "candidate_id": "R2-S020",
@@ -183,7 +183,7 @@
    ],
    "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
    "related_r2_candidates": [],
-   "notes": "Earlier capture lacks the Configured Literal Text Sequences section present in R1 S12."
+   "notes": "This captured representation lacks the Configured Literal Text Sequences section present in the R1 S12 captured representation. Authorship/revision order undetermined."
   },
   {
    "candidate_id": "R2-S021",
@@ -203,7 +203,7 @@
    ],
    "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
    "related_r2_candidates": [],
-   "notes": "Lists MFile as present; to-be-added includes MImage, MWindow, MNetwork (absent from R1 S10's later index)."
+   "notes": "Module list differs from the R1 S10 captured representation; also lacks Configurations, Function Implementations, and Pointers links present in R1 S10. No revision order established."
   },
   {
    "candidate_id": "R2-S023",
@@ -241,10 +241,13 @@
   "arith-overflow.html",
   "attrib-types.html (2009-07 digest ABJT...)",
   "errors.html",
+  "gensyntax.html",
   "literal-numbers.html (2009-04 digest VCX...)",
   "literal-text.html (2009-02 digest N6B...)",
   "oper-prec.html",
   "refsubsets.html",
-  "translate.html"
- ]
+  "translate.html",
+  "docs index (digest MACWSGTMOBEUU3NJIGHRMV7UZP53SDCY)"
+ ],
+ "same_digest_note": "13 shared basenames (12 documentation pages + docs index) share a CDX digest across the compiler and KRE trees in the preserved status-200, digest-collapsed CDX indexes. Shared digest establishes identical archived payload, not identical Wayback playback bytes."
 }

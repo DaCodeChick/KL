@@ -16,9 +16,11 @@ per-candidate in `../manifests/SOURCE-MANIFEST.json`.
 - Cross-references resolve within the same capture set (e.g.
   `func-impls.html` links to `expressions.html` and
   `attrib-types.html`; the KRE Expressions page is itself recovered).
-- The KRE and compiler trees corroborate each other: 11 pages share
-  identical CDX digests across the two trees, showing both trees were
-  live, generated from the same source material.
+- The KRE and compiler trees corroborate each other: 13 shared
+  basenames (12 documentation pages + the docs index) have identical
+  CDX digests across the two trees in the preserved status-200,
+  digest-collapsed indexes. Shared digest establishes identical
+  archived payload, not identical Wayback playback bytes.
 - Download-directory listings name distributions (`HaxialCompiler-0-23
   … 0-27-MSWin.zip`, `a15`–`a22`) that the landing pages describe, and
   the compiler landing page gives the invocation
@@ -49,10 +51,15 @@ MODERATE.
 
 ## 4. What provenance does *not* establish
 
-- Capture date ≠ authorship date. A later capture may preserve an
-  older page (e.g. R2-S020, the early Literal Text capture, lacks a
-  section present in the R1 capture). Variants are recorded as
-  variants; no chronology is asserted.
+- Capture date ≠ authorship date. Capture-date order does not
+  establish authorship or revision order: a capture may preserve a
+  page in any revision state. R2-S020, for example, lacks a section
+  present in the R1 S12 captured representation, but whether that
+  section was added or removed (or whether the two captures
+  represent parallel branches) is undetermined. Variants are recorded
+  as variants; no chronology is asserted. (R2B correction: earlier
+  wording in this phase implied an "early capture" / "added later"
+  chronology; that inference is withdrawn.)
 - No candidate proves a compiler behaviour — only what the published
   documentation said. Distributions themselves were not recovered
   (see `07`), so no binary behaviour was observed.

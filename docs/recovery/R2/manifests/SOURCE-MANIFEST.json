@@ -56,7 +56,7 @@
       "historical_title": "MFile Module (contents)",
       "original_historical_url": "http://www.haxial.com:80/products/compiler/docs/MFile.html",
       "retrieval_url": "https://web.archive.org/web/20080605011122/http://www.haxial.com:80/products/compiler/docs/MFile.html",
-      "capture_timestamp": "20080605011122",
+      "capture_timestamp": "20080605011111",
       "retrieval_timestamp": "2026-12-25T22:46:06.120658Z",
       "local_raw_path": "raw/html/R2-compiler-MFile-20080605011122.html",
       "local_derived_path": "derived/markdown/R2-compiler-MFile-20080605011122.md",
@@ -74,7 +74,9 @@
       ],
       "relevant_am_identifiers": [],
       "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
-      "known_limitations": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage."
+      "known_limitations": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage. R2B: capture_timestamp corrected to the embedded/CDX capture (20080605011111); retrieval_url records the requested timestamp (20080605011122). Raw filename is the legacy retrieval filename.",
+      "requested_capture_timestamp": "20080605011122",
+      "embedded_capture_timestamp": "20080605011111"
     },
     {
       "candidate_id": "R2-S004",
@@ -128,7 +130,7 @@
         "AM-15"
       ],
       "duplicate_classification": "FORMATTING VARIANT",
-      "known_limitations": "Content identical to S26 after CRLF/blank-line normalisation (267 lines both)."
+      "known_limitations": "Content identical to S26 after CRLF and leading/trailing blank-line normalisation (267 content lines). Not raw-byte identity."
     },
     {
       "candidate_id": "R2-S006",
@@ -241,7 +243,6 @@
       ],
       "related_r2_candidates": [],
       "relevant_am_identifiers": [
-        "AM-47",
         "AM-12"
       ],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
@@ -268,8 +269,7 @@
         "R2-S021"
       ],
       "relevant_am_identifiers": [
-        "AM-33",
-        "AM-38"
+        "AM-33"
       ],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
       "known_limitations": "Reference-function catalogue (EqualRef/EqualTarget/IsNullRef/EqualNull/Deref...) in Expressions itself; no pointer-function symbols."
@@ -343,7 +343,6 @@
       "relevant_am_identifiers": [
         "AM-10",
         "AM-46",
-        "AM-52",
         "AM-05",
         "AM-24"
       ],
@@ -370,8 +369,7 @@
       "related_r2_candidates": [],
       "relevant_am_identifiers": [
         "AM-03",
-        "AM-33",
-        "AM-06"
+        "AM-33"
       ],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
       "known_limitations": "No OLD INFO banner; new reference model + reference-function catalogue (MakeRef/TargetOf/GetTargetSize/EqualNull...)."
@@ -396,11 +394,10 @@
       "related_r2_candidates": [],
       "relevant_am_identifiers": [
         "AM-63",
-        "AM-24",
-        "AM-19"
+        "AM-24"
       ],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
-      "known_limitations": "Capitalised forms; adds '=#' SetRef/SetPtr shortcut. Still Increment/incr only (no 'inc')."
+      "known_limitations": "Capitalised forms; SetRef/SetPtr shortcut is contradictory in the historical source itself: prose uses \"=#\" while the following example uses \"x #= y;\" (R2A-OBS-01). Still Increment/incr only (no inc)."
     },
     {
       "candidate_id": "R2-S017",
@@ -421,8 +418,8 @@
       ],
       "related_r2_candidates": [],
       "relevant_am_identifiers": [],
-      "duplicate_classification": "EXACT DUPLICATE",
-      "known_limitations": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); CDX digest differs only in HTML boilerplate/links."
+      "duplicate_classification": "EXACT-EXTRACTED-BODY DUPLICATE",
+      "known_limitations": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ. CDX digest differs from the R1 capture."
     },
     {
       "candidate_id": "R2-S018",
@@ -442,9 +439,11 @@
         "S09"
       ],
       "related_r2_candidates": [],
-      "relevant_am_identifiers": [],
-      "duplicate_classification": "FORMATTING VARIANT",
-      "known_limitations": "Extracted body differs by 1 line from R1 S09."
+      "relevant_am_identifiers": [
+        "AM-02"
+      ],
+      "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
+      "known_limitations": "Extracted body differs by 1 line from R1 S09: this capture lacks the **** TO DO **** proposing removal of { } comments. Content difference, not formatting only."
     },
     {
       "candidate_id": "R2-S019",
@@ -465,8 +464,8 @@
       ],
       "related_r2_candidates": [],
       "relevant_am_identifiers": [],
-      "duplicate_classification": "FORMATTING VARIANT",
-      "known_limitations": "Extracted body differs by 1 line each way from R1 S11."
+      "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
+      "known_limitations": "Extracted body differs by 1 line from R1 S11: this capture lacks the crtn character name in one listing. Content difference, not formatting only."
     },
     {
       "candidate_id": "R2-S020",
@@ -490,7 +489,7 @@
         "AM-23"
       ],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
-      "known_limitations": "Earlier capture lacks the Configured Literal Text Sequences section present in R1 S12."
+      "known_limitations": "This captured representation lacks the Configured Literal Text Sequences section present in the R1 S12 captured representation. Authorship/revision order is undetermined; capture date is not authorship date."
     },
     {
       "candidate_id": "R2-S021",
@@ -538,7 +537,7 @@
       "related_r2_candidates": [],
       "relevant_am_identifiers": [],
       "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
-      "known_limitations": "Lists MFile as present; to-be-added includes MImage, MWindow, MNetwork (absent from R1 S10's later index)."
+      "known_limitations": "Module list differs from the R1 S10 captured representation (MFile present; MImage, MWindow, MNetwork to-be-added). This index capture also lacks Configurations, Function Implementations, and Pointers links present in the R1 S10 capture. No revision order is established."
     },
     {
       "candidate_id": "R2-S023",
@@ -568,7 +567,7 @@
       "historical_title": "KRE landing page",
       "original_historical_url": "http://www.haxial.com:80/products/kre/",
       "retrieval_url": "https://web.archive.org/web/20071115181625/http://www.haxial.com:80/products/kre/",
-      "capture_timestamp": "20071115181625",
+      "capture_timestamp": "20071216052145",
       "retrieval_timestamp": "2026-12-25T22:55:51.233831Z",
       "local_raw_path": "raw/html/R2-kre-landing-20071115181625.html",
       "local_derived_path": "derived/markdown/R2-kre-landing-20071115181625.md",
@@ -585,7 +584,9 @@
         "AM-15"
       ],
       "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
-      "known_limitations": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output."
+      "known_limitations": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output. R2B: capture_timestamp corrected to the embedded/CDX capture (20071216052145); retrieval_url records the requested timestamp (20071115181625). Raw filename is the legacy retrieval filename.",
+      "requested_capture_timestamp": "20071115181625",
+      "embedded_capture_timestamp": "20071216052145"
     },
     {
       "candidate_id": "R2-S025",

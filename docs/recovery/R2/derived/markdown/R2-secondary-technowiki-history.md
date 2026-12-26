@@ -1,9 +1,10 @@
 ---
 source_file: R2-secondary-technowiki-history.html
-original_url: www.haxial.com/products/kre/
-wayback_capture_url: http://web.archive.org/web/20071216052145/www.haxial.com/products/kre/
-wayback_capture_timestamp: 20071216052145
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+original_url: https://kdx.technowiki.info/history.php
+wayback_capture_url:
+wayback_capture_timestamp:
+retrieval_source: live third-party retrospective (fetched 2026-12-25; not a Wayback capture)
+provenance_correction: R2B corrected converter fallback provenance (F013)
 ---
 
 | [![KDX Logo](/logo.png)](/) Haxial KDX BBS-Style Communicator [Home](/) [History](/history.php) [Downloads](/downloads.php) [FAQ](/faq.php) [Contact](/contact.php) |

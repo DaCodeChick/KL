@@ -3,7 +3,7 @@ source_file: R2-compiler-landing-20081011045229.html
 original_url: http://www.haxial.com:80/products/compiler/
 wayback_capture_url: https://web.archive.org/web/20081011045229/http://www.haxial.com:80/products/compiler/
 wayback_capture_timestamp: 20081011045229
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+note: Mechanically converted mirror. Authoritative source is the original HTML in docs/recovery/R2/raw/html/ (R2 candidate; not the KL-old corpus).
 ---
 
 ![HAXIAL](/web/20081011045229im_/http://www.haxial.com/logo-shadowy-sml.gif)

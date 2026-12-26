@@ -3,7 +3,7 @@ source_file: R2-compiler-literal-numbers-20080605084000.html
 original_url: http://www.haxial.com:80/products/compiler/docs/literal-numbers.html
 wayback_capture_url: https://web.archive.org/web/20080605084000/http://www.haxial.com:80/products/compiler/docs/literal-numbers.html
 wayback_capture_timestamp: 20080605084000
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+note: Mechanically converted mirror. Authoritative source is the original HTML in docs/recovery/R2/raw/html/ (R2 candidate; not the KL-old corpus).
 ---
 
 *The Haxial Programming Language*

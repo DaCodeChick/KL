@@ -3,7 +3,7 @@ source_file: R2-haxial-home-cessation-20090803062008.html
 original_url: http://www.haxial.com:80/
 wayback_capture_url: https://web.archive.org/web/20090803062008/http://www.haxial.com:80/
 wayback_capture_timestamp: 20090803062008
-note: Mechanically converted mirror. Authoritative source is the original HTML in KL-old/ref/.
+note: Mechanically converted mirror. Authoritative source is the original HTML in docs/recovery/R2/raw/html/ (R2 candidate; not the KL-old corpus).
 ---
 
 ### Haxial Software

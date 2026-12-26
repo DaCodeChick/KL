@@ -1,10 +1,11 @@
 # Historical KL Documentation — Markdown Mirror
 
-Persistent, mechanically converted Markdown mirror of the salvaged
-Haxial KL documentation. **The original HTML in `/Users/schala/Documents/GitHub/KL/docs/recovery/R2/raw/html/`
-(KL-old) is the authoritative historical source.** This mirror is a
-derived representation for reading, searching, and navigation; it is
-not independent historical evidence.
+Persistent, mechanically converted Markdown mirror of the R2 recovered
+Haxial KL documentation candidates. **The original HTML in
+`docs/recovery/R2/raw/html/` is the authoritative source for these
+candidates.** This mirror is a derived representation for reading,
+searching, and navigation; it is not independent historical evidence,
+and these candidates are not admitted historical sources.
 
 ## Rules
 
@@ -43,29 +44,23 @@ Python 3 (standard library only). No packages, no network.
 
 ## Commands
 
-Initial conversion (from any directory):
+Initial conversion / incremental regeneration (regenerates only
+invalidated documents; unchanged documents are skipped):
 
 ```sh
-python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py
-```
-
-Incremental regeneration (regenerates only invalidated documents;
-unchanged documents are skipped):
-
-```sh
-python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py
+python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py --source ~/Documents/GitHub/KL/docs/recovery/R2/raw/html --dest ~/Documents/GitHub/KL/docs/recovery/R2/derived/markdown
 ```
 
 Full regeneration:
 
 ```sh
-python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py --full
+python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py --source ~/Documents/GitHub/KL/docs/recovery/R2/raw/html --dest ~/Documents/GitHub/KL/docs/recovery/R2/derived/markdown --full
 ```
 
 Verification only (writes nothing; nonzero exit on any mismatch):
 
 ```sh
-python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py --verify
+python3 ~/Documents/GitHub/KL/docs/reference/tools/convert_ref.py --source ~/Documents/GitHub/KL/docs/recovery/R2/raw/html --dest ~/Documents/GitHub/KL/docs/recovery/R2/derived/markdown --verify
 ```
 
 Custom source/destination (destination must not be inside the
