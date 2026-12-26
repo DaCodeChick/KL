@@ -29,11 +29,11 @@ sizes, URLs, classifications verified in `08`). 26 candidates:
 | ID | Title | Capture | Variant |
 |---|---|---|---|
 | R2-S017 | Variable/Attribute Types | 20080605083935 | EXACT-EXTRACTED-BODY DUPLICATE of R1 S24 |
-| R2-S018 | General Syntax | 20080605083958 | MINOR HISTORICAL CONTENT VARIANT of R1 S09 (lacks the `**** TO DO ****` comment-removal proposal) |
-| R2-S019 | Literal Numbers | 20080605084000 | MINOR HISTORICAL CONTENT VARIANT of R1 S11 (lacks the `crtn` character name) |
+| R2-S018 | General Syntax | 20080605083958 | SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE) of R1 S09 (lacks the `**** TO DO ****` comment-removal proposal) |
+| R2-S019 | Literal Numbers | 20080605084000 | SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE) of R1 S11 (lacks the `crtn` character name, 0x000D Carriage return) |
 | R2-S020 | Literal/Quoted Text | 20080605084007 | SUBSTANTIVE (this captured representation lacks the Configured Literal Text Sequences section present in R1 S12; revision order undetermined) |
-| R2-S021 | Expressions | 20080605083715 | SUBSTANTIVE variant of R1 S07 |
-| R2-S022 | Compiler Documentation index | 20080604082520 | SUBSTANTIVE (module list differs from R1 S10 capture: MFile present; MImage/MWindow/MNetwork to-be-added; also lacks Configurations, Function Implementations, Pointers links present in R1 S10) |
+| R2-S021 | Expressions | 20080605083715 | SUBSTANTIVE variant of R1 S07: pointer-symbol table and pointer-related wording present in R1 S07 are absent here; reference-function catalogue and 'Defining Your Own Functions' section present here are absent in R1 S07; setting examples use lowercase `set` |
+| R2-S022 | Compiler Documentation index | 20080604082520 | SUBSTANTIVE (module list differs from R1 S10 capture: MFile present; MImage/MWindow/MNetwork to-be-added; MSocket present in R1 S10 and absent here; also lacks Configurations, Function Implementations, Pointers, Command and Function References, Measurement Units, Criticisms of Other Languages, and Standard Library Reference links present in R1 S10; MURL/MGUI/MCLI/MJPEG/MRegex descriptions differ in wording) |
 
 ## D. Product pages and downloads (Priority D/E)
 

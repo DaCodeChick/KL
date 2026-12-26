@@ -26,9 +26,10 @@
 - **No contamination**: the accepted R1 corpus, mirror and research
   records are unchanged; KL-old untouched; no software executed;
   no ambiguity resolved or canonical syntax selected.
-- **Ambiguity impact assessed without disposition**: 11 of 60 open
-  questions have supporting recovered primary evidence, 0 resolved
-  (see `06`).
+- **Ambiguity impact assessed without disposition**: 12 of 60 open
+  questions are PARTIALLY CLARIFYING, 3 CORROBORATING and 5
+  CONTEXTUAL ONLY in the complete 60-row matrix in `06`; 0 are
+  formally resolved, and none is POTENTIALLY RESOLVING.
 
 **R2B remediation note.** After independent audit (R2A verdict:
 CONDITIONAL PASS — RECOVERY REMEDIATION REQUIRED), Phase R2B
@@ -42,17 +43,22 @@ non-Wayback recovery scope is handed off for separate authorization.
 
 ## Recommended next steps (require separate authorization)
 
-1. Independent source-recovery audit of `docs/recovery/R2/`
-   (integrity, provenance, duplicate classification).
-2. Phase R3 specification reconciliation (after R2 acceptance):
-   integrate the recovered KRE/compiler variants into the research
-   baseline, with explicit handling of tree divergence (AM-09,
-   AM-10/46, AM-14/15, AM-33, AM-48 first).
-3. Phase R4 owner decisions on the 4 new ambiguities surfaced in
-   `06` §3 and on the remaining 60 open questions.
-4. Targeted recovery (Phase R2C, separately authorized): exact
-   distribution filenames, HCLibDoc/module documentation via
-   distribution-bundled or owner-supplied material, and any
-   non-Wayback sources — bounded by the R2B R2C handoff.
+The authorized sequence, after R2B.1 targeted residual remediation,
+is: (1) Phase R2C — bounded additional historical recovery (exact
+distribution filenames, HCLibDoc/module documentation via
+distribution-bundled or owner-supplied material, and non-Wayback
+sources — bounded by the R2B R2C handoff); (2) Phase R2D —
+independent closure verification of the remediation and the
+additional recovery; (3) formal R2 acceptance and corpus admission
+review (project-owner decision); (4) Phase R3 — historical
+specification reconciliation, with explicit handling of tree
+divergence (AM-09, AM-10, AM-14/15, AM-33, AM-48 first); (5) Phase
+R4 — owner reconstruction decisions; (6) Phase R5 — requirements
+baseline freeze; (7) D1 — TypeScript compiler architecture;
+(8) M1 — compiler implementation. F014 (the non-Wayback recovery
+scope) remains deferred until R2C has been executed and
+independently assessed; a written handoff is not execution of the
+omitted recovery work. Formal R2 acceptance must not precede R2C
+and R2D.
 
 Formal acceptance of Phase R2 remains a project-owner decision.

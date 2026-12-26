@@ -43,10 +43,10 @@ or pushed.
 
 - 26 raw artifacts preserved (25 primary original Haxial publications
   via the Internet Archive Wayback Machine; 1 secondary retrospective).
-- 39 HTTP attempts (35 HTTP 200, 4 errors: 2×404, 1×403, 1×500) in
+- 39 HTTP attempts (35 HTTP_OK, 4 errors: 2×404, 1×403, 1×503) in
   a 65-row retrieval log (budget: 300); 622,185 stored bytes
   (budget: 1 GiB); 26 artifacts (budget: 150). Sequential fetches
-  only; 1 retry (the R2-S012 fetch) succeeded. The 622,185-byte
+  only; 1 retry (the R2-S021 Expressions fetch, 503→200) succeeded. The 622,185-byte
   total counts stored artifact bytes only; CDX response bytes,
   error-body bytes, and search bytes are not in the log and are
   excluded from the total.
@@ -56,17 +56,22 @@ or pushed.
   the early compiler documentation index, 2 product landing pages,
   4 download-directory listings, and the 2009 cessation home page.
 - 1 exact extracted-body duplicate (Variable/Attribute Types early
-  capture), 2 minor historical content variants (General Syntax,
-  Literal Numbers), 1 formatting-only variant (ExampleProgram.kl
-  `id_`), 1 archive-infrastructure variant.
+  capture), 2 one-line substantive historical content variants
+  (General Syntax, Literal Numbers), 1 formatting-only variant
+  (ExampleProgram.kl `id_`), 1 archive-infrastructure variant.
+  Substantive content variants in total: 12 (10 multi-difference
+  variants — 7 KRE variants plus R2-S020, R2-S021, R2-S022 — plus
+  the 2 one-line variants).
 - HCLibDoc detail pages (588): no status-200 capture was found in
   the recorded CDX queries; sampled fetches returned 404. Compiler
   distribution ZIPs likewise have no status-200 capture in the
   recorded queries, and 24 module names are absent from the union
   inventory (see `07`).
-- 11 of 60 open ambiguity-register questions have supporting
-  recovered primary evidence; none is formally resolved by this
-  phase. See `06`.
+- Ambiguity impact: 12 of 60 open questions are PARTIALLY CLARIFYING,
+  3 CORROBORATING, 5 CONTEXTUAL ONLY, 40 NO NEW EVIDENCE (see `06`
+  for the complete 60-row matrix); none is formally resolved, and
+  none is POTENTIALLY RESOLVING or CONTRADICTORY as a primary
+  classification. See `06`.
 
 ## Report set
 

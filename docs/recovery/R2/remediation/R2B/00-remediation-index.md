@@ -45,7 +45,7 @@ the start of R2B.
 | `03-duplicate-variant-and-accounting-corrections.md` | F005, F006, F008, F010 |
 | `04-ambiguity-and-module-reconciliation.md` | F007, F008 recomputations |
 | `05-provenance-and-derived-metadata-corrections.md` | F011, F012, F013 |
-| `06-r2c-handoff.md` | F009, F014, F016 bounded R2C handoff |
+| `06-r2c-handoff.md` | F009, F014 bounded R2C handoff; F016 variant descriptions (completed in R2B.1) |
 | `07-remediation-verdict.md` | Final verification and verdict |
 | `immutable-inputs-sha256.txt` | Pre-remediation hashes of 46 immutable inputs |
 

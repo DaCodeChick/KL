@@ -38,8 +38,11 @@ The only Function Implementations page, under `/kre/` only:
 The KRE variant adds an "Options for Command Implementations"
 section: a second parameter to `Command` selecting `Inline`,
 `Unchecked`, `OverloadName`, `Export`, `Import`, `Stub` or
-`Predefined` — evidence on overloads and unchecked variants
-(AM-47, AM-12). The R1 S03 version has no such section.
+`Predefined` — evidence on the `Unchecked` option (AM-12). The
+`OverloadName` option is contextual only for AM-47 (variadic
+commands / minimum-maximum parameter counts): no passage on
+variadic commands or parameter-count bounds was recovered. The R1
+S03 version has no such section.
 
 ## 4. Records, tuples and references (R2-S014, R2-S015, R2-S011)
 
@@ -48,7 +51,11 @@ section: a second parameter to `Command` selecting `Inline`,
   unnullable reference attributes requiring a value at creation;
   `UnchangingSize` attributes fixed (default or zero) at creation;
   a heap-allocated boxed record type cannot contain a reference to an
-  embedded/unboxed type (AM-10, AM-46, AM-52, AM-05, AM-24).
+  embedded/unboxed type (AM-10; AM-05 and AM-24 via capitalised
+  paired forms). The unnullable-attribute creation rule does not
+  answer AM-46 (initialising a reference variable to a non-null
+  constant) or AM-52 (automatic memory-management algorithm) — see
+  `06`.
 - **References (R2-S015)**: a parallel variant of the R1 S21 page
   that carries no "OLD INFO" banner and presents a different
   reference model — reference-function catalogue including `MakeRef`,
@@ -81,8 +88,8 @@ is contradictory within the historical source itself: the prose
 states the shortcut symbol `=#`, while the immediately following
 example uses `x #= y;` (R2A-OBS-01). Both forms are preserved as
 recovered; no canonical form is selected. No `inc` keyword appears
-(only `Increment`/`incr`) — AM-63 remains unsupported by all
-recovered evidence.
+in any recovered candidate (only `Increment`/`incr`) — a negative
+search that corroborates, but does not resolve, AM-63.
 
 ## 7. Compiler and runtime distribution evidence (Priority D/E)
 

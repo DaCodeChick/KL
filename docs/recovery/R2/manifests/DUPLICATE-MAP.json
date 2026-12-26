@@ -120,7 +120,7 @@
    ],
    "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
    "related_r2_candidates": [],
-   "notes": "Expanded audience list and C/C++ criticism; no new language rules."
+   "notes": "Audience wording and C/C++ criticism differ from R1 S05 (the R1-only 'Educational institutions' line is absent in this capture); no new language rules."
   },
   {
    "candidate_id": "R2-S014",
@@ -163,18 +163,18 @@
    "related_r1_sources": [
     "S09"
    ],
-   "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)",
    "related_r2_candidates": [],
-   "notes": "Extracted body differs by 1 line from R1 S09: lacks the **** TO DO **** proposing removal of { } comments."
+   "notes": "Extracted body differs by 1 line from R1 S09: lacks the **** TO DO **** proposing removal of { } comments. One-line substantive content variant (not formatting)."
   },
   {
    "candidate_id": "R2-S019",
    "related_r1_sources": [
     "S11"
    ],
-   "duplicate_classification": "MINOR HISTORICAL CONTENT VARIANT",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)",
    "related_r2_candidates": [],
-   "notes": "Extracted body differs by 1 line from R1 S11: lacks the crtn character name in one listing."
+   "notes": "Extracted body differs by 1 line from R1 S11: lacks the crtn character name (0x000D Carriage return) in one listing. One-line substantive content variant (not formatting)."
   },
   {
    "candidate_id": "R2-S020",
@@ -194,7 +194,7 @@
    "related_r2_candidates": [
     "R2-S011"
    ],
-   "notes": "Early variant; differs from R1 S07 in function catalogue presentation."
+   "notes": "This captured representation differs from R1 S07: pointer-symbol table entries (LessPtr <# etc.) and pointer-related Equal wording and closing References/Pointers sentences are present in R1 S07 and absent here; a reference-function catalogue (EqualRef, EqualTarget, IsNullRef, Deref, Deref2, ...) and a 'Defining Your Own Functions' section (undecided whether user functions would be implemented) are present here and absent in R1 S07; setting examples use lowercase 'set' here vs 'Set'/'set' in R1 S07. No revision order established."
   },
   {
    "candidate_id": "R2-S022",
@@ -203,7 +203,7 @@
    ],
    "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT",
    "related_r2_candidates": [],
-   "notes": "Module list differs from the R1 S10 captured representation; also lacks Configurations, Function Implementations, and Pointers links present in R1 S10. No revision order established."
+   "notes": "Module list differs from the R1 S10 captured representation: MFile is listed as present here; MImage, MWindow and MNetwork are to-be-added here (absent from R1 S10); MSocket is present in R1 S10 and absent here. This index capture also lacks links present in R1 S10 for Configurations, Function Implementations, Pointers, Command and Function References, Measurement Units, Criticisms of Other Languages, and the Standard Library Reference (Table of Content). Descriptions of MURL, MGUI, MCLI, MJPEG and MRegex differ in wording. No revision order established."
   },
   {
    "candidate_id": "R2-S023",
@@ -249,5 +249,5 @@
   "translate.html",
   "docs index (digest MACWSGTMOBEUU3NJIGHRMV7UZP53SDCY)"
  ],
- "same_digest_note": "13 shared basenames (12 documentation pages + docs index) share a CDX digest across the compiler and KRE trees in the preserved status-200, digest-collapsed CDX indexes. Shared digest establishes identical archived payload, not identical Wayback playback bytes."
+ "same_digest_note": "13 shared basenames (12 documentation pages + docs index) share a CDX digest across the compiler and KRE trees in the preserved status-200, digest-collapsed CDX indexes. Shared digest establishes identical archived payload, not identical Wayback playback bytes. The shared digest is a property of a specific capture in each tree: for attrib-types, literal-numbers and literal-text the shared digest is the later capture in each tree (ABJT..., VCX..., N6B...), not the R2-S017/R2-S019/R2-S020 candidate captures; gensyntax shares the early JX4J... digest."
 }

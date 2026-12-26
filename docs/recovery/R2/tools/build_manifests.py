@@ -24,7 +24,7 @@ ASSESS = {
    "Only known Configurations page; under /kre/ only. No compiler-path capture in CDX."),
  "raw/html/R2-kre-func-impls-20081121040833.html": ("Function Implementations (KRE)",
    "http://www.haxial.com/products/kre/docs/func-impls.html", "20081121040833",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S02"], ["AM-09", "AM-48", "AM-24", "AM-05"],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S02"], ["AM-09", "AM-48", "AM-24", "AM-05", "AM-17"],
    "DISTINCT HISTORICAL DOCUMENT",
    "Only known Function Implementations page; under /kre/ only."),
  "raw/html/R2-compiler-MFile-20080605011122.html": ("MFile Module (contents)",
@@ -77,12 +77,12 @@ ASSESS = {
    "Adds While/EndWhile and Early Return; Switch section substantively unchanged (still MORE INFO TO BE WRITTEN)."),
  "raw/html/R2-kre-philos-and-adv-20080907191720.html": ("Design Philosophy and Advantages (KRE variant)",
    "http://www.haxial.com/products/kre/docs/philos-and-adv.html", "20080907191720",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S05"], [],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S05"], ["AM-11"],
    "SUBSTANTIVE HISTORICAL VARIANT",
-   "Expanded audience list and C/C++ criticism; no new language rules."),
+   "Audience wording and C/C++ criticism differ from R1 S05 (the R1-only 'Educational institutions' line is absent in this capture); no new language rules."),
  "raw/html/R2-kre-records-tuples-20081121014653.html": ("Records and Tuples (KRE variant)",
    "http://www.haxial.com/products/kre/docs/records-tuples.html", "20081121014653",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S19"], ["AM-10", "AM-46", "AM-05", "AM-24"],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S19"], ["AM-10", "AM-05", "AM-24"],
    "SUBSTANTIVE HISTORICAL VARIANT",
    "Much fuller: Create command/function, dot access, UnchangingSize/unnullable rules, embedded-type reference restriction."),
  "raw/html/R2-kre-references-20081121055343.html": ("References (KRE variant)",
@@ -92,7 +92,7 @@ ASSESS = {
    "No OLD INFO banner; new reference model + reference-function catalogue (MakeRef/TargetOf/GetTargetSize/EqualNull...)."),
  "raw/html/R2-kre-variables-20081121030500.html": ("Variables (KRE variant)",
    "http://www.haxial.com/products/kre/docs/variables.html", "20081121030500",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S25"], ["AM-63", "AM-24"],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S25"], ["AM-63", "AM-24", "AM-17"],
    "SUBSTANTIVE HISTORICAL VARIANT",
    "Capitalised forms; SetRef/SetPtr shortcut is contradictory in the historical source itself: prose uses \"=#\" while the following example uses \"x #= y;\" (R2A-OBS-01). Still Increment/incr only (no 'inc')."),
  "raw/html/R2-compiler-attrib-types-20080605083935.html": ("Variable/Attribute Types (early capture)",
@@ -103,25 +103,25 @@ ASSESS = {
  "raw/html/R2-compiler-gensyntax-20080605083958.html": ("General Syntax (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/gensyntax.html", "20080605083958",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S09"], [],
-   "MINOR HISTORICAL CONTENT VARIANT", "Extracted body differs by 1 line from R1 S09: this capture lacks the **** TO DO **** proposing removal of { } comments."),
+   "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)", "Extracted body differs by 1 line from R1 S09: this capture lacks the **** TO DO **** proposing removal of { } comments. One-line substantive content variant (not formatting)."),
  "raw/html/R2-compiler-literal-numbers-20080605084000.html": ("Literal Numbers (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/literal-numbers.html", "20080605084000",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S11"], [],
-   "MINOR HISTORICAL CONTENT VARIANT", "Extracted body differs by 1 line from R1 S11: this capture lacks the crtn character name in one listing."),
+   "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)", "Extracted body differs by 1 line from R1 S11: this capture lacks the crtn character name (0x000D Carriage return) in one listing. One-line substantive content variant (not formatting)."),
  "raw/html/R2-compiler-literal-text-20080605084007.html": ("Literal/Quoted Text (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/literal-text.html", "20080605084007",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S12"], ["AM-23"],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S12"], [],
    "SUBSTANTIVE HISTORICAL VARIANT",
    "This captured representation lacks the Configured Literal Text Sequences section present in the R1 S12 captured representation. Authorship/revision order is undetermined."),
  "raw/html/R2-compiler-expressions-20080605083715.html": ("Expressions (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/expressions.html", "20080605083715",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S07"], ["AM-33"],
-   "SUBSTANTIVE HISTORICAL VARIANT", "Early variant; differs from R1 S07 in function catalogue presentation."),
+   "SUBSTANTIVE HISTORICAL VARIANT", "This captured representation differs from R1 S07: pointer-symbol table entries (LessPtr <# etc.) and pointer-related Equal wording and closing References/Pointers sentences are present in R1 S07 and absent here; a reference-function catalogue (EqualRef, EqualTarget, IsNullRef, Deref, Deref2, ...) and a 'Defining Your Own Functions' section (undecided whether user functions would be implemented) are present here and absent in R1 S07; setting examples use lowercase 'set' here vs 'Set'/'set' in R1 S07. No revision order established."),
  "raw/html/R2-compiler-docs-index-20080604082520.html": ("Compiler Documentation index (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/", "20080604082520",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S10"], [],
    "SUBSTANTIVE HISTORICAL VARIANT",
-   "Lists MFile as present; to-be-added includes MImage, MWindow, MNetwork (absent from the R1 S10 captured representation). This index capture also lacks Configurations, Function Implementations, and Pointers links present in R1 S10."),
+   "Module list differs from the R1 S10 captured representation: MFile is listed as present here; MImage, MWindow and MNetwork are to-be-added here (absent from R1 S10); MSocket is present in R1 S10 and absent here. This index capture also lacks links present in R1 S10 for Configurations, Function Implementations, Pointers, Command and Function References, Measurement Units, Criticisms of Other Languages, and the Standard Library Reference (Table of Content). Descriptions of MURL, MGUI, MCLI, MJPEG and MRegex differ in wording. No revision order established."),
  "raw/html/R2-compiler-landing-20081011045229.html": ("Haxial Compiler landing page",
    "http://www.haxial.com:80/products/compiler/", "20081011045229",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", [], ["AM-14", "AM-15"],
@@ -232,13 +232,28 @@ def main():
             caps.setdefault(key, {"timestamp": cap[0], "original": cap[1],
                                   "statuscode": cap[2], "mimetype": cap[3],
                                   "digest": cap[4], "length": cap[5]})
-    cand_by_url = {c["original_historical_url"]: c["candidate_id"] for c in candidates}
+    # R2B.1 (F011): associate a candidate with a CDX capture only when BOTH
+    # the original URL and the embedded (effective) capture timestamp match.
+    # Associating by URL alone assigned every capture of a URL to one
+    # candidate (overwriting e.g. R2-S004 with R2-S005 and R2-S006 with
+    # R2-S007, and assigning all four kre/ captures to R2-S024). The
+    # ExampleProgram capture is shared by two raw artifacts (playback
+    # wrap R2-S004 and id_ raw R2-S005), so candidate_ids lists all
+    # matches; candidate_id retains the first match for compatibility.
+    cand_by_capture = {}
+    for c in candidates:
+        cand_by_capture.setdefault(
+            (c["original_historical_url"], c["capture_timestamp"]), []).append(c["candidate_id"])
     for v in caps.values():
-        v["candidate_id"] = cand_by_url.get(v["original"])
+        ids = cand_by_capture.get((v["original"], v["timestamp"]), [])
+        v["candidate_ids"] = ids
+        v["candidate_id"] = ids[0] if ids else None
     (MAN / "CAPTURE-INVENTORY.json").write_text(json.dumps(
         {"distinct_digest_captures_in_main_indexes": len(caps),
          "note": "Built from CDX queries with collapse=digest, statuscode:200; "
-                 "same-digest captures under /compiler/ and /kre/ are one content.",
+                 "same-digest captures under /compiler/ and /kre/ are one content. "
+                 "candidate_ids is assigned only when original URL AND embedded capture "
+                 "timestamp both match a candidate (R2B.1); unassigned captures have null. No final response URL is recorded by the fetcher.",
          "captures": sorted(caps.values(), key=lambda x: (x["original"], x["timestamp"]))},
         indent=1) + "\n")
     # DUPLICATE-MAP.json
@@ -255,7 +270,7 @@ def main():
             "literal-numbers.html (2009-04 digest VCX...)", "literal-text.html (2009-02 digest N6B...)",
             "oper-prec.html", "refsubsets.html", "translate.html",
             "docs index (digest MACWSGTMOBEUU3NJIGHRMV7UZP53SDCY)"],
-         "same_digest_note": "13 shared basenames (12 documentation pages + docs index) share a CDX digest across the compiler and KRE trees in the preserved status-200, digest-collapsed CDX indexes. Shared digest establishes identical archived payload, not identical Wayback playback bytes."},
+         "same_digest_note": "13 shared basenames (12 documentation pages + docs index) share a CDX digest across the compiler and KRE trees in the preserved status-200, digest-collapsed CDX indexes. Shared digest establishes identical archived payload, not identical Wayback playback bytes. The shared digest is a property of a specific capture in each tree: for attrib-types, literal-numbers and literal-text the shared digest is the later capture in each tree (ABJT..., VCX..., N6B...), not the R2-S017/R2-S019/R2-S020 candidate captures; gensyntax shares the early JX4J... digest."},
         indent=1) + "\n")
     # RECOVERY-STATE.json (budget from fetch tool state, candidate allocation added)
     state = json.loads((MAN / "RECOVERY-STATE.json").read_text())
@@ -263,11 +278,11 @@ def main():
                   "candidates_assigned": [c["candidate_id"] for c in candidates],
                   "last_updated_utc": datetime.now(timezone.utc).isoformat(),
                   "pending_targets": [
-                      "HCLibDoc html/*.htm detail pages (588): no status-200 CDX capture; 2 sampled fetches 404",
-                      "HaxialCompiler-*.zip distributions: directory listings recovered, no zip captures in CDX",
-                      "Module pages MGUI/MCLI/MSocket/... (21): no status-200 CDX captures found",
-                      "Compiler-path configurations.html / func-impls.html: no status-200 CDX captures (KRE versions recovered)",
-                      "S17 op-pref-form.gif: no CDX captures found"]})
+                      "HCLibDoc html/*.htm detail pages (588): no status-200 CDX capture in the recorded queries; 2 sampled fetches returned 404. Targeted follow-up in R2C only.",
+                      "HaxialCompiler-*.zip distributions: directory listings recovered; no status-200 CDX captures for any listed .zip in the recorded queries. Targeted follow-up in R2C only.",
+                      "Module pages: 24 absent in the union inventory (28 names, 4 held): no status-200 CDX captures found in the recorded queries. Targeted follow-up in R2C only.",
+                      "Compiler-path configurations.html / func-impls.html: no status-200 CDX captures in the recorded queries (KRE versions recovered)",
+                      "S17 op-pref-form.gif: no CDX captures found in the recorded queries"]})
     (MAN / "RECOVERY-STATE.json").write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
     print(f"{len(candidates)} candidates; {len(dlines)} derived files")
 

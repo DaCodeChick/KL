@@ -18,7 +18,7 @@
 
 | Risk | Assessment |
 |---|---|
-| KRE vs compiler tree authority | The two trees diverge substantively (e.g. References model, Records completeness). Future research must treat them as parallel variants; choosing one silently would be a provenance error. |
+| KRE vs compiler tree authority | The two trees contain overlapping and substantively divergent historical representations (e.g. References model, Records completeness). Their authorship chronology, development relationship, version association, and relative authority remain undetermined. Future research must keep them as separate captured representations; choosing one silently would be a provenance error. |
 | Undated authorship | Capture dates do not establish which version was current at compiler release, nor authorship/revision order between captures. R2-S020 lacks a section present in the R1 S12 captured representation; whether that section was added or removed is undetermined. |
 | HCLibDoc/module absence | 588 HCLibDoc pages and 24 module names (union inventory) remain undocumented; any future specification work inherits these gaps. |
 | Distribution provenance | ZIPs are unarchived; any future acquisition would need separate licensing/ownership review (company ceased 2009). |
@@ -48,5 +48,5 @@ in the 26 stored raw artifacts themselves, but 16 findings
 (R2A-F001–F016) in reports, manifests, derived metadata and
 methodology. R2B remediated the report/manifest/derived-metadata
 defects without modifying any raw artifact. The four failed
-retrieval attempts (2×404, 1×403, 1×500) are recorded as
+retrieval attempts (2×404, 1×403, 1×503) are recorded as
 access/capture absence in the recorded attempts, not defects.

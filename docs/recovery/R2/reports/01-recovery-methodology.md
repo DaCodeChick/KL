@@ -39,8 +39,8 @@ was used by default; `id_` (raw) form was used for the
 `ExampleProgram.kl.txt` check. CDX queries were recorded as discovery
 artifacts, not counted as candidate retrievals; the 39 logged HTTP
 attempts (65 retrieval-log rows) include all artifact fetches and
-failed attempts (2 HCLibDoc 404s, 1 Fandom 403, 1 transient 500 on
-the R2-S012 fetch, retried once and succeeded). The log does not
+failed attempts (2 HCLibDoc 404s, 1 Fandom 403, 1 transient 503 on
+the R2-S021 Expressions fetch, retried once and succeeded). The log does not
 record CDX response sizes or the web-search operations, and the byte
 total counts stored artifact bytes only.
 
@@ -60,8 +60,8 @@ against the raw HTML.
 The Wayback index contains a second documentation tree,
 `http://www.haxial.com/products/kre/docs/`, parallel to the
 `/products/compiler/docs/` tree held in the R1 corpus. Many KRE pages
-are byte-identical (same CDX digest) to compiler-tree captures and
-were **not** re-fetched. Seven KRE pages have distinct digests and are
+share a CDX digest with compiler-tree captures (identical archived
+payload, not identical playback bytes) and were **not** re-fetched. Seven KRE pages have distinct digests and are
 substantive variants; two pages (Configurations, Function
 Implementations) exist **only** under `/kre/`. The compiler-path CDX
 queries for those two URLs returned zero captures.
@@ -74,9 +74,10 @@ queries for those two URLs returned zero captures.
 - **SECONDARY — RETROSPECTIVE**: third-party post-hoc pages
   (technowiki). Confidence MODERATE; contextual only.
 - Duplicates: EXACT-EXTRACTED-BODY DUPLICATE (extracted body
-  identical; raw playback bytes may differ), MINOR HISTORICAL
-  CONTENT VARIANT (small but real content differences, e.g. a
-  missing TO DO proposal or character name), FORMATTING VARIANT
+  identical; raw playback bytes may differ), SUBSTANTIVE HISTORICAL
+  VARIANT (ONE-LINE CONTENT DIFFERENCE) (a single-line real content
+  difference, e.g. a missing TO DO proposal or character name — not
+  formatting), FORMATTING VARIANT
   (extracted body differs only in line endings/blank lines),
   SUBSTANTIVE HISTORICAL VARIANT (material content differences),
   DISTINCT HISTORICAL DOCUMENT, ARCHIVE-INFRASTRUCTURE VARIANT
@@ -91,7 +92,7 @@ queries for those two URLs returned zero captures.
 | External HTTP requests | 39 attempts / 300 (65 retrieval-log rows) |
 | Successfully retrieved artifacts | 26 / 150 |
 | Stored bytes | 622,185 / 1,073,741,824 (stored artifact bytes only; CDX/error/search bytes excluded) |
-| Retries | 1 (R2-S012, succeeded); failed attempts: 2×404 HCLibDoc, 1×403 Fandom, 1×500 |
+| Retries | 1 (R2-S021 Expressions, 503→200, succeeded); failed attempts: 2×404 HCLibDoc, 1×403 Fandom, 1×503 |
 | Concurrency | 1 (sequential) |
 
 Recovery stopped well inside all ceilings once CDX evidence showed the

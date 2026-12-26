@@ -43,15 +43,20 @@ and the R1 example independently.
 ## 5. Retrieval reproducibility
 
 - `../manifests/RETRIEVAL-LOG.jsonl` records the 65 retrieval-log
-  rows (39 HTTP attempts: 35 HTTP 200, 4 errors: 2×404, 1×403,
-  1×500), with URL, status, latency, hash and byte size. The single
-  retry (R2-S012) succeeded. Failed attempts are preserved, not
+  rows (39 HTTP attempts: 35 HTTP_OK, 4 errors: 2×404, 1×403,
+  1×503), with URL, status, latency, hash and byte size. The single
+  retry (R2-S021 Expressions, 503→200) succeeded. The 35 HTTP_OK
+  rows comprise 9 CDX discovery responses and 26 stored-artifact
+  fetches (including the retried fetch); the 26 STORED annotation
+  rows are not additional HTTP requests. Failed attempts are preserved, not
   deleted. The log does not record CDX response sizes, error-body
   sizes, or the R2 web-search operations; the 622,185-byte total is
   stored artifact bytes only.
 - `../manifests/RECOVERY-STATE.json` records budget consumption
   (39/300 requests, 26/150 artifacts, 622,185/1 GiB bytes) and the
-  pending-target list.
+  pending-target list. These are fetcher-log figures, not complete
+  external network accounting: CDX and error-body bytes and
+  unlogged web-search operations are excluded (see `01` §7).
 - All fetches used `../tools/r2_fetch.py` (sequential, budget-capped).
   CDX discovery inputs are preserved in `../discovery/`.
 
@@ -61,3 +66,10 @@ Integrity is established for the R2 baseline forward (from the R1D
 corpus baseline, as in R1E). Raw Wayback responses were preserved as
 received, including playback chrome; content claims were checked
 against the raw HTML, not only the derived Markdown.
+
+**Playback reproducibility (R2A-F012).** A preserved raw SHA-256
+verifies the specific 2026-12-25 playback response stored; it does
+not guarantee that a subsequent Wayback playback retrieval will
+reproduce identical bytes (R2A re-downloaded R2-S001 and received
+different bytes/hash). CDX digests, not re-fetch hashes, are the
+stable cross-check. Raw files are preserved as received.

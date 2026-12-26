@@ -15,28 +15,42 @@ AM-38, AM-47, AM-52) or misattributed (AM-19, AM-24 in part).
 the recovered raw candidates. "Supported" requires a recovered
 primary source bearing directly on the question.
 
-**Corrected result — 11 supported, 49 not supported, 0 resolved:**
+**R2B.1 correction notice.** The R2B binary result above
+(11 supported / 49 not supported) is superseded. It included
+AM-05 for the wrong reason (records/embedding — that is AM-10)
+and AM-46 as "as AM-10"; it omitted AM-03, AM-11, AM-17, AM-50
+and AM-63 from the affected set; it mislabelled AM-40 as
+operator precedence; and it did not produce the required
+one-row-per-question matrix.
 
-Supported: AM-05, AM-09, AM-10, AM-12, AM-14, AM-15, AM-24, AM-33,
-AM-46, AM-48, AM-50 (AM-50 and AM-63 confirm negative evidence
-only; AM-63 is in the not-supported set).
+**Corrected result (R2B.1, report `06` §2–§4) — exclusive primary
+impact classifications, 0 resolved:**
 
-Not supported (49): AM-02, AM-03, AM-04, AM-06, AM-07, AM-08,
-AM-11, AM-13, AM-16, AM-17, AM-18, AM-19, AM-20, AM-21, AM-22,
-AM-23, AM-25, AM-26, AM-27, AM-28, AM-29, AM-31, AM-32, AM-34,
-AM-35, AM-36, AM-37, AM-38, AM-39, AM-40, AM-41, AM-42, AM-43,
-AM-44, AM-45, AM-47, AM-49, AM-51, AM-52, AM-53, AM-55, AM-56,
-AM-57, AM-58, AM-59, AM-60, AM-61, AM-62, AM-63.
+- PARTIALLY CLARIFYING (12): AM-02, AM-03, AM-05, AM-09, AM-10,
+  AM-12, AM-14, AM-15, AM-17, AM-24, AM-33, AM-48.
+- CORROBORATING (3): AM-11, AM-50, AM-63.
+- CONTEXTUAL ONLY (5): AM-06, AM-38, AM-46, AM-47, AM-61.
+- NO NEW EVIDENCE (40); POTENTIALLY RESOLVING 0; CONTRADICTORY 0;
+  NOT INVESTIGATED 0. Total 60.
 
-**Correction.** Report 06 §1–§4 rewritten with the corrected
-accounting and per-entry notes; `SOURCE-MANIFEST.json` and
-`build_manifests.py` relevant AM lists trimmed to supported
-entries only (e.g. R2-S001 → AM-14, AM-15; R2-S010 → AM-12;
-R2-S015 → AM-03, AM-33; R2-S016 → AM-63, AM-24). No AM identifier
-was assigned, merged, or formally resolved; `docs/research/
-15-ambiguity-register.md` is unchanged.
+AM-05 is partially clarifying on syntax-generation evidence
+(capitalised forms), not on definitions/embedding. AM-46 is
+CONTEXTUAL ONLY: the `Create[TPerson]` example is not a
+non-null-constant initialisation, and the unnullable-attribute
+rule is a different question. AM-40 is variadic comparisons, not
+operator precedence. AM-02 (R2-S018) is PARTIALLY CLARIFYING on
+presence/absence of the `{ }` TO DO across captured
+representations, without establishing legality or removal.
 
-**Disposition: REMEDIATED.**
+**Correction.** Report 06 replaced by the complete 60-row primary
+matrix (one row per distinct question with residual openness);
+`SOURCE-MANIFEST.json` / `build_manifests.py` relevant AM lists
+corrected (AM-46 removed from R2-S014, AM-23 removed from
+R2-S020, AM-17 added for R2-S002/R2-S016, AM-11 added for
+R2-S013). No AM identifier was assigned, merged, or formally
+resolved; `docs/research/15-ambiguity-register.md` is unchanged.
+
+**Disposition: REMEDIATED (completed in R2B.1).**
 
 ## 2. F008 — Module inventory reconciliation (MINOR)
 

@@ -5,8 +5,14 @@
 **Basis.** All are Wayback Machine captures of `haxial.com` /
 `www.haxial.com` URLs, obtained from CDX-listed, status-200 captures
 whose digests are recorded in `../manifests/CAPTURE-INVENTORY.json`.
-Original URLs, capture timestamps and retrieval URLs are preserved
-per-candidate in `../manifests/SOURCE-MANIFEST.json`.
+Original URLs, embedded capture timestamps, requested capture
+timestamps (where they differ) and retrieval URLs are preserved
+per-candidate in `../manifests/SOURCE-MANIFEST.json`. The fetcher
+logs no final response URL, so none is recorded; candidate
+association in `CAPTURE-INVENTORY.json` is by original URL **and**
+embedded capture timestamp, not by URL alone (R2-S003 embedded
+`20080605011111`, requested `20080605011122`; R2-S024 embedded
+`20071216052145`, requested `20071115181625`).
 
 **Authenticity indicators (consistent across the set):**
 
@@ -48,6 +54,9 @@ MODERATE.
 - CDX digests identify the archived response body, not the original
   server response; equal digests across the two trees therefore
   establish identical archived content, which is the claim used here.
+- Playback re-fetch is not reproducible byte-for-byte (R2A-F012):
+  a preserved raw SHA-256 attests to the stored 2026-12-25 response
+  only; CDX digests are the stable cross-check.
 
 ## 4. What provenance does *not* establish
 

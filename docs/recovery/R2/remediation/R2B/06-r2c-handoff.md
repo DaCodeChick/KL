@@ -67,16 +67,26 @@ no execution.
   absolute "never archived" claims.
 - All R2C work products in KL only; KL-old strictly read-only.
 
-## 3. F016 — Informational findings
+## 3. F016 — Variant descriptions incomplete (MINOR)
 
-The remaining informational items (scope boundaries, search-logging
-gap, playback byte non-determinism) are recorded here and in
-`03` §3: R2's web-search operations were not logged; Wayback
-playback bytes are non-deterministic (R2A re-download of R2-S001
-differed in bytes/hash), so raw-artifact hashes attest to the
-preserved responses, not to a reproducible re-download. R2C must
-log all search operations and preserve discovery responses
-verbatim.
+**R2B.1 correction notice.** Committed R2B mislabelled this
+section as "Informational findings" (scope boundaries, search
+logging, playback non-determinism — none of which is F016) and
+treated F016 as an R2C handoff item. F016 is the incomplete
+R2-S021 and R2-S022 variant descriptions in report `04`.
+R2B.1 completed both descriptions (report `04` §6; manifests;
+`build_manifests.py`): R2-S021's pointer-symbol table absence,
+reference-function catalogue, "Defining Your Own Functions"
+section and `set`/`Set` wording; R2-S022's full link, module and
+description differences (including Command and Function
+References, Measurement Units, Criticisms of Other Languages,
+Standard Library Reference, MSocket, MURL/MGUI/MCLI/MJPEG/MRegex
+wording). F016 closure depends on those descriptions, not on an
+R2C recovery plan.
 
-**Disposition: REMEDIATED** (documented; constraints carried into
-R2C).
+**Disposition: REMEDIATED (completed in R2B.1).**
+
+The informational items formerly recorded here — unlogged
+web-search operations, playback byte non-determinism (see F012),
+and the R2C search-logging constraint — remain recorded in
+`05` §2 and §3 of this handoff; they are not F016.

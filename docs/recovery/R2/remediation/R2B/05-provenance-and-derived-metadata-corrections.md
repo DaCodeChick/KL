@@ -2,6 +2,14 @@
 
 ## 1. F011 — Capture-timestamp provenance (MINOR)
 
+**R2B.1 completion note.** R2B corrected the manifest/catalogue
+timestamps below but did not modify
+`CAPTURE-INVENTORY.json`. R2B.1 corrected candidate association
+in that inventory by original URL **and** embedded capture
+timestamp (24 assigned captures; R2-S025 correctly unassigned;
+the ExampleProgram capture shared by R2-S004 and R2-S005) and
+fixed `build_manifests.py` accordingly.
+
 **Defect.** `SOURCE-MANIFEST.json` recorded the *requested*
 timestamp as `capture_timestamp` for two candidates, differing
 from the embedded/CDX capture:
@@ -25,16 +33,28 @@ R2B did not rename any raw file.
 
 **Disposition: REMEDIATED.**
 
-## 2. F012 — ExampleProgram.kl equivalence (INFORMATIONAL)
+## 2. F012 — Playback re-fetch non-reproducibility (INFORMATIONAL)
 
-Verified: R2-S005 `id_` capture equals R1 S26 after CRLF and
-leading/trailing blank-line normalisation (267 content lines, 0
-content differences). This is **content equality, not raw-byte
-identity** (raw bytes differ in line endings and blank lines).
-Wording corrected in reports 04 and 08 and in manifests. No
-evidence changed.
+**R2B.1 correction notice.** Committed R2B mislabelled this
+section as "ExampleProgram.kl equivalence" and recorded a
+VERIFIED disposition. F012 is playback re-fetch
+non-reproducibility: R2A re-downloaded R2-S001 and received
+different bytes/hash. A preserved raw SHA-256 verifies the
+stored 2026-12-25 response; it does not guarantee that a
+subsequent Wayback playback retrieval will reproduce identical
+bytes. CDX digests, not re-fetch hashes, are the stable
+cross-check. Reports 03 and 08 were corrected in R2B.1 to state
+this explicitly.
 
-**Disposition: VERIFIED — NO CHANGE REQUIRED** (wording only).
+ExampleProgram.kl content equality (R2-S005 `id_` capture equals
+R1 S26 after CRLF and leading/trailing blank-line normalisation;
+267 content lines, 0 content differences; content equality, not
+raw-byte identity) is a separately verified result recorded in
+reports 04 and 08 and the manifests — it is not an F012
+disposition.
+
+**Disposition: REMEDIATED** (wording/qualification; completed in
+R2B.1).
 
 ## 3. F013 — Derived provenance metadata (MINOR)
 
