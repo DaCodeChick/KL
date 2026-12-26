@@ -1,0 +1,131 @@
+{
+ "phase": "R2C",
+ "note": "Recovery target matrix. Statuses use the R2C vocabulary; no absolute nonexistence claims.",
+ "targets": [
+  {
+   "target_id": "R2C-T01",
+   "priority": "A",
+   "historical_source": "R2-S006/S007/S008 listings",
+   "exact_target_name": "HaxialCompiler_a15..a22_MSWin.zip (8 files)",
+   "search_channels": [
+    "web search exact/stem",
+    "IA advancedsearch",
+    "WinWorld",
+    "GitHub",
+    "catalogs"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Owner-supplied material; unindexed disc-image collections."
+  },
+  {
+   "target_id": "R2C-T02",
+   "priority": "A",
+   "historical_source": "R2-S006/S008 listings",
+   "exact_target_name": "HaxialCompiler-0-23..0-27-MSWin.zip (5 files)",
+   "search_channels": [
+    "web search exact/stem",
+    "IA advancedsearch",
+    "WinWorld",
+    "GitHub",
+    "catalogs"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Owner-supplied material; unindexed disc-image collections."
+  },
+  {
+   "target_id": "R2C-T03",
+   "priority": "B",
+   "historical_source": "R2-S024 landing page href",
+   "exact_target_name": "kre-mswin.zip",
+   "search_channels": [
+    "targeted Wayback CDX",
+    "web search"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Owner-supplied material."
+  },
+  {
+   "target_id": "R2C-T04",
+   "priority": "B",
+   "historical_source": "R2-S023/S024 product pages",
+   "exact_target_name": "KLCompiler.exe / KRE.exe / HaxialCompiler.exe standalone",
+   "search_channels": [
+    "web search exact executable names"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Distribution ZIPs (T01/T02)."
+  },
+  {
+   "target_id": "R2C-T05",
+   "priority": "C",
+   "historical_source": "F014 scope",
+   "exact_target_name": "Historical software archives (IA, WinWorld, Macintosh Garden/Repository, Simtel, Tucows, Fossies, preterhuman, technowiki)",
+   "search_channels": [
+    "archive metadata search",
+    "site search",
+    "page inspection"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Macintosh Garden/Fandom 403-blocked (not circumvented); large disc-image sets not individually searched."
+  },
+  {
+   "target_id": "R2C-T06",
+   "priority": "D",
+   "historical_source": "R2 report 07 union inventory",
+   "exact_target_name": "24 absent module documentation pages (28-name union, 4 held)",
+   "search_channels": [
+    "web search distinctive module names"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Distribution-bundled documentation only (T01/T02)."
+  },
+  {
+   "target_id": "R2C-T07",
+   "priority": "E",
+   "historical_source": "R1 S22 index (588 targets)",
+   "exact_target_name": "HCLibDoc detail pages (588) / complete HCLibDoc collections",
+   "search_channels": [
+    "web search HCLibDoc/KLStdLib",
+    "IA advancedsearch"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Distribution-bundled HCLibDoc only (T01/T02)."
+  },
+  {
+   "target_id": "R2C-T08",
+   "priority": "F",
+   "historical_source": "F014 scope",
+   "exact_target_name": "Contemporary developer discussions (Usenet, mailing lists, forums)",
+   "search_channels": [
+    "web search",
+    "mail-archive.com"
+   ],
+   "status": "PARTIALLY RECOVERED",
+   "remaining_leads": "Haxial Fandom wiki KL section (403-blocked); Usenet archives not exhaustively searched."
+  },
+  {
+   "target_id": "R2C-T09",
+   "priority": "D",
+   "historical_source": "R2-S024",
+   "exact_target_name": "TestProgram.kl / additional KL example programs",
+   "search_channels": [
+    "web search exact names"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Distribution ZIPs (T01/T02)."
+  },
+  {
+   "target_id": "R2C-T10",
+   "priority": "B",
+   "historical_source": "F014 scope",
+   "exact_target_name": "KRE SDK / KDX 2 development tools",
+   "search_channels": [
+    "web search",
+    "GitHub",
+    "IA"
+   ],
+   "status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "remaining_leads": "Distribution ZIPs (T01/T02)."
+  }
+ ]
+}

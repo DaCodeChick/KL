@@ -1,0 +1,50 @@
+{
+ "phase": "R2C",
+ "starting_revision": "999cdad0d7e6c4e9bab74f1ba5a95b40e0a8b5c4",
+ "candidate_sequence_next": "R2C-S002",
+ "candidates_assigned": [
+  "R2C-S001"
+ ],
+ "budget_limits": {
+  "http_attempts": 300,
+  "candidate_artifacts": 150,
+  "transferred_bytes": "2 GiB",
+  "max_individual_artifact": "512 MiB",
+  "max_concurrent": 3,
+  "max_retries_per_request": 2
+ },
+ "budget_consumption": {
+  "external_operations": 48,
+  "http_attempts_estimate": 48,
+  "search_operations": 36,
+  "archive_search_operations": 4,
+  "cdx_operations": 1,
+  "retries": 0,
+  "stored_bytes": 8206,
+  "transferred_bytes": null,
+  "extracted_bytes": 0
+ },
+ "accounting_limitations": "Search-engine and fetch-tool responses do not expose raw transferred byte counts; transferred_bytes is null, not zero. Operation counts are log records, not independently metered network traffic.",
+ "completed_targets": [
+  "R2C-T01",
+  "R2C-T02",
+  "R2C-T03",
+  "R2C-T04",
+  "R2C-T05",
+  "R2C-T06",
+  "R2C-T07",
+  "R2C-T08",
+  "R2C-T09",
+  "R2C-T10"
+ ],
+ "pending_targets": [],
+ "outstanding_provenance_questions": [
+  "R2C-S001 author attribution is the mailing-list poster name only.",
+  "Distribution authenticity cannot be assessed: no distribution was located."
+ ],
+ "outstanding_licensing_questions": [
+  "Haxial Software License Agreement text not located for any distribution.",
+  "Redistribution status of R2C-S001 unestablished."
+ ],
+ "extraction_status": "No archive extracted; no quarantine artifacts."
+}

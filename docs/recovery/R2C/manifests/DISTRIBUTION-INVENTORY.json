@@ -1,0 +1,536 @@
+{
+ "phase": "R2C",
+ "generated_from": [
+  "R2-S006",
+  "R2-S007",
+  "R2-S008",
+  "R2-S009"
+ ],
+ "note": "Exact filenames extracted deterministically from preserved R2 directory-listing raw HTML. R2B handoff (06) wrote the a-series with a hyphen (HaxialCompiler_a15-MSWin.zip); the listings use underscores (HaxialCompiler_a15_MSWin.zip). Recorded as an R2D observation; searches use the exact listing form.",
+ "distributions": [
+  {
+   "filename": "HaxialCompiler-0-23-MSWin.zip",
+   "listed_version": "0-23",
+   "listed_size": "839K",
+   "listed_date": "02-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S006",
+     "file": "R2-compiler-download-20081011231332.html",
+     "listed_date": "02-Jul-2008",
+     "listed_time": "16:40",
+     "listed_size": "839K"
+    },
+    {
+     "source_id": "R2-S008",
+     "file": "R2-kre-download-20080725184710.html",
+     "listed_date": "02-Jul-2008",
+     "listed_time": "16:40",
+     "listed_size": "839k"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler-0-23-MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler-0-24-MSWin.zip",
+   "listed_version": "0-24",
+   "listed_size": "831K",
+   "listed_date": "13-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S006",
+     "file": "R2-compiler-download-20081011231332.html",
+     "listed_date": "13-Jul-2008",
+     "listed_time": "04:15",
+     "listed_size": "831K"
+    },
+    {
+     "source_id": "R2-S008",
+     "file": "R2-kre-download-20080725184710.html",
+     "listed_date": "13-Jul-2008",
+     "listed_time": "04:15",
+     "listed_size": "831k"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler-0-24-MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler-0-25-MSWin.zip",
+   "listed_version": "0-25",
+   "listed_size": "1.0M",
+   "listed_date": "21-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S006",
+     "file": "R2-compiler-download-20081011231332.html",
+     "listed_date": "21-Jul-2008",
+     "listed_time": "05:35",
+     "listed_size": "1.0M"
+    },
+    {
+     "source_id": "R2-S008",
+     "file": "R2-kre-download-20080725184710.html",
+     "listed_date": "21-Jul-2008",
+     "listed_time": "05:35",
+     "listed_size": "1.0M"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler-0-25-MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler-0-26-MSWin.zip",
+   "listed_version": "0-26",
+   "listed_size": "1.4M",
+   "listed_date": "16-Aug-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S006",
+     "file": "R2-compiler-download-20081011231332.html",
+     "listed_date": "16-Aug-2008",
+     "listed_time": "02:50",
+     "listed_size": "1.4M"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler-0-26-MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler-0-27-MSWin.zip",
+   "listed_version": "0-27",
+   "listed_size": "1.4M",
+   "listed_date": "03-Sep-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S006",
+     "file": "R2-compiler-download-20081011231332.html",
+     "listed_date": "03-Sep-2008",
+     "listed_time": "20:28",
+     "listed_size": "1.4M"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler-0-27-MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a15_MSWin.zip",
+   "listed_version": "a15",
+   "listed_size": "453k",
+   "listed_date": "18-May-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S007",
+     "file": "R2-compiler-download-20080604082525.html",
+     "listed_date": "18-May-2008",
+     "listed_time": "11:40",
+     "listed_size": "453k"
+    },
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:55",
+     "listed_size": "453K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a15_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a16_MSWin.zip",
+   "listed_version": "a16",
+   "listed_size": "484k",
+   "listed_date": "28-May-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S007",
+     "file": "R2-compiler-download-20080604082525.html",
+     "listed_date": "28-May-2008",
+     "listed_time": "06:01",
+     "listed_size": "484k"
+    },
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:53",
+     "listed_size": "484K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a16_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a17_MSWin.zip",
+   "listed_version": "a17",
+   "listed_size": "490k",
+   "listed_date": "01-Jun-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S007",
+     "file": "R2-compiler-download-20080604082525.html",
+     "listed_date": "01-Jun-2008",
+     "listed_time": "01:57",
+     "listed_size": "490k"
+    },
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:53",
+     "listed_size": "490K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a17_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a18_MSWin.zip",
+   "listed_version": "a18",
+   "listed_size": "515K",
+   "listed_date": "04-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:53",
+     "listed_size": "515K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a18_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a19_MSWin.zip",
+   "listed_version": "a19",
+   "listed_size": "534K",
+   "listed_date": "04-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:54",
+     "listed_size": "534K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a19_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a20_MSWin.zip",
+   "listed_version": "a20",
+   "listed_size": "577K",
+   "listed_date": "04-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:54",
+     "listed_size": "577K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a20_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a21_MSWin.zip",
+   "listed_version": "a21",
+   "listed_size": "623K",
+   "listed_date": "04-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:55",
+     "listed_size": "623K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a21_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  },
+  {
+   "filename": "HaxialCompiler_a22_MSWin.zip",
+   "listed_version": "a22",
+   "listed_size": "688K",
+   "listed_date": "04-Jul-2008",
+   "listing_sources": [
+    {
+     "source_id": "R2-S009",
+     "file": "R2-kre-download-old-20081121054419.html",
+     "listed_date": "04-Jul-2008",
+     "listed_time": "21:55",
+     "listed_size": "688K"
+    }
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "historical_original_url": "http://www.haxial.com/products/compiler/download/HaxialCompiler_a22_MSWin.zip",
+   "download_directory_sources": [],
+   "archive_captures": "No status-200 capture in recorded R2/R2A CDX queries; R2A unfiltered CDX: only 404 captures (2011) for listed ZIP URLs.",
+   "known_locations": [],
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "search_channels": [
+    "exact quoted filename (web search)",
+    "filename stem",
+    "Internet Archive advancedsearch",
+    "Wayback CDX (R2/R2A recorded queries)",
+    "WinWorld site search",
+    "GitHub search",
+    "download catalogs (Softpile, FileForum, Fossies)"
+   ],
+   "remaining_leads": [
+    "Owner-supplied material",
+    "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
+    "Haxial Fandom wiki KL section (403-blocked)"
+   ]
+  }
+ ],
+ "kre_targets": [
+  {
+   "filename": "kre-mswin.zip",
+   "listed_version": null,
+   "historical_original_url": "http://www.haxial.com/products/kre/kre-mswin.zip",
+   "listing_sources": [
+    "R2-S024 (landing page href)"
+   ],
+   "recovery_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "licensing_classification": "LICENSING STATUS UNDETERMINED",
+   "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+   "cdx_result": "Only capture 20111017011157, status 404 (targeted R2C CDX query)."
+  }
+ ]
+}

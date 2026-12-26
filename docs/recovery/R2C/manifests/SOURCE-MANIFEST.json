@@ -1,0 +1,37 @@
+{
+ "phase": "R2C",
+ "generated_utc": "2026-12-27T00:00:00Z",
+ "note": "Only actual preserved candidate artifacts are listed. No distribution, documentation, or example artifact was recovered in R2C.",
+ "candidates": [
+  {
+   "candidate_id": "R2C-S001",
+   "historical_title": "WINE and Haxial programs (wine-devel@winehq.com mailing-list post)",
+   "artifact_type": "contemporary mailing-list discussion (HTML as archived by mail-archive.com)",
+   "claimed_original_publisher": "Haxial (author 'haxial', company produces Windows/MacOS programs)",
+   "original_historical_url": "https://www.mail-archive.com/wine-devel@winehq.com/msg05887.html",
+   "discovery_url": "web search: \"Haxial software mailing list archive\"",
+   "retrieval_url": "https://www.mail-archive.com/wine-devel@winehq.com/msg05887.html",
+   "final_response_url": "https://www.mail-archive.com/wine-devel@winehq.com/msg05887.html",
+   "retrieval_timestamp": "2026-12-26T23:09:44Z (HTTP HEAD observed); download recorded in RETRIEVAL-LOG.jsonl",
+   "http_status": 200,
+   "reported_content_type": "text/html; charset=utf-8",
+   "actual_identified_file_type": "HTML document (mail-archive.com rendering of a mailing-list message)",
+   "stored_file_size": 8206,
+   "sha256": "2f3c797688917cbb631153d75d0f38852447a04efebc50285989d7a132f7cc05",
+   "historical_publication_date": "2001-10-27 (message date; pre-KL era)",
+   "historical_version": null,
+   "licensing_classification": "PUBLIC DOWNLOAD PERMITTED; REDISTRIBUTION UNESTABLISHED",
+   "storage_location": "raw/other/R2C-S001-wine-devel-msg05887-20011027.html",
+   "derived_location": "derived/text/R2C-S001-wine-devel-msg05887-20011027.txt",
+   "provenance_classification": "SECONDARY \u2014 CONTEMPORARY",
+   "provenance_confidence": "MODERATE",
+   "related_historical_source_identifiers": [],
+   "related_ambiguity_identifiers": [],
+   "known_limitations": [
+    "Preserved form is the mail-archive.com rendering, not the original 2001 message bytes.",
+    "Content concerns KDX under Wine only; predates KL/KRE (2008). No language evidence.",
+    "Author attribution is the mailing-list poster name 'haxial'; not independently authenticated."
+   ]
+  }
+ ]
+}

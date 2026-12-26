@@ -1,0 +1,26 @@
+{
+ "phase": "R2C",
+ "note": "Licensing assessments. No definitive legal conclusions; evidence insufficient for most items.",
+ "assessments": [
+  {
+   "item": "R2C-S001 (wine-devel post, mail-archive.com)",
+   "classification": "PUBLIC DOWNLOAD PERMITTED; REDISTRIBUTION UNESTABLISHED",
+   "basis": "Publicly accessible mailing-list archive; original message author and terms not independently verified. Retained as research candidate only."
+  },
+  {
+   "item": "13 HaxialCompiler distribution ZIPs (T01/T02)",
+   "classification": "LICENSING STATUS UNDETERMINED",
+   "basis": "Directory listings state 'You must read Haxial's Software License Agreement before using' software, but no license text was located. Company ceased operations 2009. No download attempted."
+  },
+  {
+   "item": "kre-mswin.zip (T03)",
+   "classification": "LICENSING STATUS UNDETERMINED",
+   "basis": "No license evidence located; no successful capture exists."
+  },
+  {
+   "item": "KDX client/server/tracker downloads (technowiki, preterhuman, ProfDrLuigi)",
+   "classification": "LICENSING STATUS UNDETERMINED",
+   "basis": "Technowiki states programs are 'entirely unsupported by Haxial'; KDX was shareware (FileForum: $30). Adjacent product; not downloaded in R2C."
+  }
+ ]
+}

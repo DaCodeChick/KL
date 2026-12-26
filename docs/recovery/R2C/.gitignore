@@ -1,0 +1,8 @@
+# R2C quarantine — never stage historical software or unreviewed binaries.
+quarantine/distributions/*
+quarantine/extracted/*
+!quarantine/distributions/.gitkeep
+!quarantine/extracted/.gitkeep
+# Temporary working files (state is kept in manifests/RECOVERY-STATE.json)
+work/*
+!work/.gitkeep

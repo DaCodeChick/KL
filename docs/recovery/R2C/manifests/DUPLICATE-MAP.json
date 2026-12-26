@@ -1,0 +1,24 @@
+{
+ "phase": "R2C",
+ "note": "Relationships between R1, R2 and R2C artifacts.",
+ "relationships": [
+  {
+   "r2c_id": "R2C-S001",
+   "compared_with": "R2-S025 (technowiki Haxial KDX History)",
+   "classification": "DISTINCT HISTORICAL DOCUMENT",
+   "explanation": "Different author, date (2001-10-27 vs retrospective), subject (KDX under Wine vs KDX history). No content overlap."
+  },
+  {
+   "r2c_id": "R2C-S001",
+   "compared_with": "R1 corpus (all 26)",
+   "classification": "DISTINCT HISTORICAL DOCUMENT",
+   "explanation": "Mailing-list discussion; no R1 source is a mailing-list post."
+  },
+  {
+   "r2c_id": "R2C-S001",
+   "compared_with": "R2 candidates (all 26)",
+   "classification": "DISTINCT HISTORICAL DOCUMENT",
+   "explanation": "No R2 candidate is a mailing-list post."
+  }
+ ]
+}
