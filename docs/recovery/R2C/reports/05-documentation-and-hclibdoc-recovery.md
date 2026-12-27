@@ -27,9 +27,7 @@ found no status-200 capture of any detail page in the recorded
 queries. R2C searched `HCLibDoc`, `haxial.com` + `HCLibDoc`,
 and `KLStdLib` on the public web and Internet Archive metadata:
 **no detail page, complete collection, or documentation bundle
-was located. Recovery: 0 of 588.** Collection-level recovery
-remains possible only via a compiler distribution or
-owner-supplied material; no 588 repetitive searches were
+was located. Recovery: 0 of 588.** Collection-level recovery remains possible; distribution-bundled and owner-supplied material are currently the most promising identified remaining recovery avenues; no 588 repetitive searches were
 performed (collection-level strategy used, as specified).
 
 ## 4. Historical examples

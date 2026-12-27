@@ -61,7 +61,9 @@ No license text was located.
 | preterhuman.net | wiki page inspection | KDX 1.6/1.110 client/server/tracker links only. |
 | kdx.technowiki.info | downloads page inspection | KDX 1.6 client/server/tracker zips only. |
 | GitHub | repository search + ProfDrLuigi/Haxial-KDX inventory | KDX client/server/tracker binaries and KDX Documentation.pdf only. No KL compiler/KRE/SDK. |
-| Softpile / FileForum / Applefritter | catalog search | Haxial catalogue is KDX-era (KDX 1.080 shareware $30, Calculator, TextEdit, etc.). |
+| Softpile / FileForum / Applefritter | external search-engine query only (R2C); direct archive inspection in R2E (see note below) | Haxial catalogue is KDX-era (KDX 1.080 shareware $30, Calculator, TextEdit, etc.). |
+
+> **R2E retrospective correction (R2D-F001/R2D-F005):** in R2C, WinWorld, Macintosh Repository, Simtel/Tucows, Fossies, Softpile/FileForum and Applefritter were investigated only through combined external search-engine queries; no direct archive inspection was recorded for them in the R2C retrieval log. Direct inspection was subsequently performed in R2E: Softpile publisher page inspected (KDX-era utilities only; R2E-OP-011), FileForum search executed directly ("No results found"; R2E-OP-012), Macintosh Repository — home page reachable but no fetchable catalogue search was achieved (R2E-OP-013); external site-specific indexing shows only the KDX & Haxial Bundle (R2E-OP-014). These R2E results are recorded in `docs/recovery/R2E/` and are not attributed to R2C.
 
 Adjacent KDX material was **not downloaded**: a KDX
 client/server package is not a KL compiler distribution, and

@@ -1,0 +1,217 @@
+{
+ "phase": "R2E",
+ "search_provider": "Exa (web_search tool)",
+ "note": "Provider returned 5 results per query; no explicit total-result count was supplied, so result_count is null (not zero). Result counts of 5 are the number of results displayed/recorded. No result snippet mentioned the exact queried filename.",
+ "exact_filename_searches": [
+  {
+   "operation_id": "R2E-OP-001",
+   "filename": "HaxialCompiler_a16_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a16_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59qlt56w4jom",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "kdx.technowiki.info/downloads.php",
+    "softpile.com/publisher/haxial-software-pty-ltd",
+    "exmortis.narod.ru/src_compilers_eng.html"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-002",
+   "filename": "HaxialCompiler_a17_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a17_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59qlt0nrnlqn",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "kdx.technowiki.info/downloads.php",
+    "softpile.com/publisher/haxial-software-pty-ltd",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "github.com/Alano6678/hwaoi-recomp/releases"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-003",
+   "filename": "HaxialCompiler_a18_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a18_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59qxu3h05isd",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "kdx.technowiki.info/downloads.php",
+    "softpile.com/publisher/haxial-software-pty-ltd",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "retrotechnology.com/memship/a18.html"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-004",
+   "filename": "HaxialCompiler_a19_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a19_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59qxtnyjukg7",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "haxial.fandom.com/wiki/Haxial_Wiki",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "softpile.com/publisher/haxial-software-pty-ltd",
+    "github.com/Alano6678/hwaoi-recomp/releases"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-005",
+   "filename": "HaxialCompiler_a20_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a20_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59r6ahmmqbvp",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "haxial.fandom.com/wiki/Haxial_Wiki",
+    "kdx.technowiki.info/downloads.php",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "softpile.com/publisher/haxial-software-pty-ltd"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-006",
+   "filename": "HaxialCompiler_a21_MSWin.zip",
+   "literal_query": "\"HaxialCompiler_a21_MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59r6axggglzh",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "file-extension.net/seeker/program_extension_haxial",
+    "haxial.fandom.com/wiki/Haxial_Wiki",
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "github.com/Alano6678/hwaoi-recomp/releases",
+    "cnblogs.com/delphixx/p/16683076.html"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-007",
+   "filename": "HaxialCompiler-0-23-MSWin.zip",
+   "literal_query": "\"HaxialCompiler-0-23-MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59rf4sifcrsz",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "development-lib.haxe.org/p/hlc-compiler",
+    "sourceforge.net/projects/hacadacompiler/",
+    "jsdelivr.com/package/npm/@hxmc/win32-x64",
+    "github.com/HaxeFoundation/haxe/releases/tag/4.2.3"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-008",
+   "filename": "HaxialCompiler-0-24-MSWin.zip",
+   "literal_query": "\"HaxialCompiler-0-24-MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59rf5ak2r1m8",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "sourceforge.net/projects/hacadacompiler/",
+    "github.com/hetalang/heta-compiler/releases",
+    "jsdelivr.com/package/npm/@hxmc/win32-x64",
+    "archive.org/download/tinyccompiler"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-009",
+   "filename": "HaxialCompiler-0-25-MSWin.zip",
+   "literal_query": "\"HaxialCompiler-0-25-MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59rojvcjy5q5",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "github.com/ProfDrLuigi/Haxial-KDX",
+    "repo.huaweicloud.cn/harmonyos/compiler/Taihe/0.25/",
+    "archive.org/download/tinyccompiler",
+    "jsdelivr.com/package/npm/@hxmc/win32-x64",
+    "rakudo.org/downloads/rakudo"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "operation_id": "R2E-OP-010",
+   "filename": "HaxialCompiler-0-26-MSWin.zip",
+   "literal_query": "\"HaxialCompiler-0-26-MSWin.zip\"",
+   "date": "2026-12-27",
+   "provider_response_id": "my59ropfryp9sm",
+   "result_count": null,
+   "results_displayed": 5,
+   "result_urls": [
+    "mirrors.huaweicloud.com/harmonyos/compiler/Taihe/0.26.2/",
+    "github.com/Alano6678/hwaoi-recomp/releases",
+    "jsdelivr.com/package/npm/@hxmc/win32-x64",
+    "development-lib.haxe.org/p/hlc-compiler/0.1.0/",
+    "build.haxe.org/builds/haxe/windows/"
+   ],
+   "exact_filename_mentioned": false,
+   "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  }
+ ],
+ "archive_service_assessments": [
+  {
+   "operation_id": "R2E-OP-011",
+   "service": "Softpile",
+   "method": "DIRECT_INSPECTION",
+   "query_or_url": "https://www.softpile.com/publisher/haxial-software-pty-ltd",
+   "observable_result": "Publisher page lists KDX-era utilities only (Tracker Server, Disk Catalog, AppearanceEdit, Calculator, Sound List Edit, Organizer, remote control); no HaxialCompiler, KL, or KRE entries. KDX-era only."
+  },
+  {
+   "operation_id": "R2E-OP-012",
+   "service": "FileForum",
+   "method": "DIRECT_INSPECTION",
+   "query_or_url": "https://www.fileforum.com/search?query=HaxialCompiler",
+   "observable_result": "Search page rendered and returned the explicit message 'No results found' for query HaxialCompiler."
+  },
+  {
+   "operation_id": "R2E-OP-013",
+   "service": "Macintosh Repository",
+   "method": "DIRECT_INSPECTION_LIMITED",
+   "query_or_url": "https://www.macintoshrepository.org/ (home) and /search?search=Haxial (HTTP 404); /software_search.php?search=Haxial rendered home page",
+   "observable_result": "Home page reachable. Guessed search URLs did not execute a catalogue search (404 / home-page fallback; search is not exposed via a fetchable GET form). No direct catalogue search was achieved."
+  },
+  {
+   "operation_id": "R2E-OP-014",
+   "service": "Macintosh Repository",
+   "method": "EXTERNAL_SITE_SPECIFIC_SEARCH",
+   "query_or_url": "site:macintoshrepository.org Haxial",
+   "observable_result": "5 results, all concerning the single entry 'KDX & Haxial Bundle (MacOS 9 and Mac OSX PPC)' (2001, KDX client/server). No HaxialCompiler/KL/KRE entry."
+  }
+ ]
+}

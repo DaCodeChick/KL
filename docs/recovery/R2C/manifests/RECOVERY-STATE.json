@@ -16,6 +16,7 @@
  "budget_consumption": {
   "external_operations": 48,
   "http_attempts_estimate": 48,
+  "http_attempts_note": "Estimate only: log-record count. Not metered HTTP transactions; underlying provider transactions, redirects and transferred bytes are unmeasured (null). The '16% of HTTP ceiling' framing in earlier reports is an operation-count estimate, not verified budget compliance.",
   "search_operations": 36,
   "archive_search_operations": 4,
   "cdx_operations": 1,

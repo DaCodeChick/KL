@@ -1,0 +1,18 @@
+{
+ "phase": "R2E",
+ "starting_revision": "91c5e066b0d82dc506770ae1c1d64d0f0df8a220",
+ "external_tool_invocations": 16,
+ "invocation_ceiling": 60,
+ "meterable_http_attempts": null,
+ "transferred_response_body_bytes": null,
+ "stored_artifact_bytes": 0,
+ "retries": 0,
+ "new_candidates": 0,
+ "new_artifacts_recovered": 0,
+ "accounting_limitations": "Search/fetch providers concealed underlying HTTP transactions, redirects, transferred bytes and duration; recorded as null, not zero. Tool invocations (16) are not HTTP transactions.",
+ "finding_dispositions": {
+  "REMEDIATED": 7,
+  "DEFERRED \u2014 OWNER RETENTION DECISION REQUIRED": 1
+ },
+ "verdict": "PASS \u2014 TARGETED RECOVERY AND CORRECTIONS COMPLETE; READY FOR R2F"
+}

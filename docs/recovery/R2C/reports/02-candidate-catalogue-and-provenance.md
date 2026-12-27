@@ -30,6 +30,16 @@ Limitations: preserved form is the mail-archive.com rendering,
 not the original 2001 message bytes; author attribution is the
 mailing-list poster name, not independently authenticated.
 
+Claim-relative evidentiary scope (R2E correction, R2D-F008):
+firsthand-asserted for the poster's KDX design claims (own GUI,
+own graphics routines, single `.exe`); secondhand for reported
+user experiences and Wine compatibility ("I'm told");
+historical context for the 2001 KDX product line only. No
+direct KL language evidence, no direct KRE implementation
+evidence, no direct historical KL compiler behaviour evidence.
+The overall admission recommendation (SECONDARY CONTEXT ONLY)
+and provenance confidence (MODERATE) are unchanged.
+
 ## 2. Totals
 
 | Classification | Count |

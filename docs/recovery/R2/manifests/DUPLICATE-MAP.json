@@ -26,7 +26,7 @@
     "R2-S004",
     "R2-S005"
    ],
-   "notes": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage."
+   "notes": "Contents list only (11 commands); not in R1 corpus. Supports S26 MFile usage. R2B: capture_timestamp corrected to the embedded/CDX capture (20080605011111); retrieval_url records the requested timestamp (20080605011122). Raw filename is the legacy retrieval filename."
   },
   {
    "candidate_id": "R2-S004",
@@ -68,7 +68,7 @@
    "related_r2_candidates": [
     "R2-S006"
    ],
-   "notes": "Directory listing: HaxialCompiler_a15..a17-MSWin.zip."
+   "notes": "Directory listing: HaxialCompiler_a{15\u201317}_MSWin.zip (range notation)."
   },
   {
    "candidate_id": "R2-S008",
@@ -82,7 +82,7 @@
    "related_r1_sources": [],
    "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
    "related_r2_candidates": [],
-   "notes": "Lists a15..a22 MSWin zips."
+   "notes": "Lists HaxialCompiler_a{15\u201322}_MSWin.zip (range notation)."
   },
   {
    "candidate_id": "R2-S010",
@@ -156,7 +156,7 @@
    ],
    "duplicate_classification": "EXACT-EXTRACTED-BODY DUPLICATE",
    "related_r2_candidates": [],
-   "notes": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ."
+   "notes": "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ. CDX digest differs from the R1 capture."
   },
   {
    "candidate_id": "R2-S018",
@@ -217,7 +217,7 @@
    "related_r1_sources": [],
    "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
    "related_r2_candidates": [],
-   "notes": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output."
+   "notes": "KRE = KDX Runtime Environment / KDX 2; KLCompiler.exe + KRE.exe, TestProgram.kl, .kex output. R2B: capture_timestamp corrected to the embedded/CDX capture (20071216052145); retrieval_url records the requested timestamp (20071115181625). Raw filename is the legacy retrieval filename."
   },
   {
    "candidate_id": "R2-S025",

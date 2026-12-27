@@ -31,7 +31,19 @@
     "Preserved form is the mail-archive.com rendering, not the original 2001 message bytes.",
     "Content concerns KDX under Wine only; predates KL/KRE (2008). No language evidence.",
     "Author attribution is the mailing-list poster name 'haxial'; not independently authenticated."
-   ]
+   ],
+   "claim_relative_evidence_scope": {
+    "firsthand_asserted": "KDX design/development claims by poster 'haxial' (own GUI and graphics routines, no obscure DLLs, single .exe, no registry/MFC): author-asserted, not independently verified.",
+    "secondhand": "Reported Wine compatibility and user experiences: poster reports what users said ('I'm told'); not verified behaviour.",
+    "historical_context": "Contemporary (2001) context for Haxial's KDX product line and Wine compatibility discussion.",
+    "no_evidence_for": [
+     "KL language semantics",
+     "KRE implementation",
+     "historical KL compiler behaviour"
+    ],
+    "authorship": "Claimed Haxial affiliation only; poster identity is the mailing-list name 'haxial', not independently authenticated.",
+    "admission_recommendation": "SECONDARY CONTEXT ONLY (unchanged)"
+   }
   }
  ]
 }

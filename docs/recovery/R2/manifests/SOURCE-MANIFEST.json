@@ -179,7 +179,7 @@
         "AM-14"
       ],
       "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
-      "known_limitations": "Directory listing: HaxialCompiler_a15..a17-MSWin.zip."
+      "known_limitations": "Directory listing: HaxialCompiler_a{15–17}_MSWin.zip (range notation)."
     },
     {
       "candidate_id": "R2-S008",
@@ -223,7 +223,7 @@
         "AM-14"
       ],
       "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT",
-      "known_limitations": "Lists a15..a22 MSWin zips."
+      "known_limitations": "Lists HaxialCompiler_a{15–22}_MSWin.zip (range notation)."
     },
     {
       "candidate_id": "R2-S010",

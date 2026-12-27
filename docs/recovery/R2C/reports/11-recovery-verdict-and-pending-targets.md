@@ -24,8 +24,9 @@
 # PASS — TARGETED RECOVERY COMPLETE; READY FOR R2D
 
 The previously omitted recovery scope was meaningfully
-investigated within authorized limits (48 operations; 16% of
-the HTTP ceiling). Recovered material was preserved and
+investigated within recorded operation limits (48 log records;
+16% of the operation ceiling by record count only — HTTP-transaction
+compliance is not verified, see report 09 §4). Recovered material was preserved and
 documented. Remaining limitations are explicit. This verdict
 is permitted despite zero primary discoveries. **F014 is not
 declared independently closed** — R2D determines closure.
@@ -34,8 +35,7 @@ declared independently closed** — R2D determines closure.
 
 1. 13 HaxialCompiler distribution ZIPs + `kre-mswin.zip`
    (owner-supplied material; unindexed disc-image collections).
-2. HCLibDoc (588) and 24 absent module pages — via
-   distribution-bundled or owner-supplied material only.
+2. HCLibDoc (588) and 24 absent module pages — distribution-bundled and owner-supplied material are currently the most promising identified remaining recovery avenues.
 3. Haxial Fandom wiki KL section (403-blocked; legitimate
    access only).
 4. `TestProgram.kl` and other KL examples.

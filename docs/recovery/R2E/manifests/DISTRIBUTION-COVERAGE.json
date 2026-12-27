@@ -1,0 +1,84 @@
+{
+ "phase": "R2E",
+ "note": "Combined R2C+R2E exact-filename coverage. R2C exact searches individually logged for a15, a22, 0-27 only; R2E searched the remaining 10 individually (R2E-OP-001..010). All 13: NO RELEVANT RESULT WITHIN SEARCHED SCOPE; no distribution located or recovered. Negative results are not proof of permanent loss.",
+ "filenames": [
+  {
+   "filename": "HaxialCompiler-0-23-MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-007",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler-0-24-MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-008",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler-0-25-MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-009",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler-0-26-MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-010",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler-0-27-MSWin.zip",
+   "r2c_exact_search": "exact quoted filename (individually logged)",
+   "r2e_operation": null,
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a15_MSWin.zip",
+   "r2c_exact_search": "exact quoted filename (individually logged)",
+   "r2e_operation": null,
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a16_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-001",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a17_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-002",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a18_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-003",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a19_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-004",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a20_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-005",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a21_MSWin.zip",
+   "r2c_exact_search": "not individually searched (stem/generic only)",
+   "r2e_operation": "R2E-OP-006",
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  },
+  {
+   "filename": "HaxialCompiler_a22_MSWin.zip",
+   "r2c_exact_search": "exact quoted filename (individually logged)",
+   "r2e_operation": null,
+   "combined_outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE"
+  }
+ ]
+}

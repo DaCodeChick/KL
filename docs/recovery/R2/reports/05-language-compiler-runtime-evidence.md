@@ -98,7 +98,7 @@ search that corroborates, but does not resolve, AM-63.
 - KRE landing page (R2-S024): KRE = KDX Runtime Environment ("KDX 2"),
   `KLCompiler.exe` + `KRE.exe`, `TestProgram.kl` → `.kex`.
 - Download directories (R2-S006–S009): distributions
-  `HaxialCompiler_a15`–`a22-MSWin.zip` (2007–2008) and
+  `HaxialCompiler_a{15–22}_MSWin.zip` (range notation, not a literal filename) (2007–2008) and
   `HaxialCompiler-0-23`–`0-27-MSWin.zip` (2008). No status-200 CDX
   capture of any listed `.zip` was found in the recorded queries
   (see `07`); no software was downloaded or executed.

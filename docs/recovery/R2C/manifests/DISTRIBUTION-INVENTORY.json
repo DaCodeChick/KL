@@ -37,19 +37,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-007",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler-0-24-MSWin.zip",
@@ -80,19 +85,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-008",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler-0-25-MSWin.zip",
@@ -123,19 +133,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-009",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler-0-26-MSWin.zip",
@@ -159,19 +174,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-010",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler-0-27-MSWin.zip",
@@ -195,19 +215,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "exact quoted filename (web search, R2C)",
+    "filename stem (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": null,
+    "method": "Not re-searched in R2E; exact search already individually logged in R2C (no new lead).",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE (R2C)",
+    "evidence": "docs/recovery/R2C/manifests/RETRIEVAL-LOG.jsonl"
+   }
   },
   {
    "filename": "HaxialCompiler_a15_MSWin.zip",
@@ -238,19 +263,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "exact quoted filename (web search, R2C)",
+    "filename stem (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": null,
+    "method": "Not re-searched in R2E; exact search already individually logged in R2C (no new lead).",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE (R2C)",
+    "evidence": "docs/recovery/R2C/manifests/RETRIEVAL-LOG.jsonl"
+   }
   },
   {
    "filename": "HaxialCompiler_a16_MSWin.zip",
@@ -281,19 +311,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-001",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a17_MSWin.zip",
@@ -324,19 +359,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-002",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a18_MSWin.zip",
@@ -360,19 +400,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-003",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a19_MSWin.zip",
@@ -396,19 +441,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-004",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a20_MSWin.zip",
@@ -432,19 +482,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-005",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a21_MSWin.zip",
@@ -468,19 +523,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "filename stem (R2C)",
+    "generic web search (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": "R2E-OP-006",
+    "method": "individual exact quoted-filename web search (Exa)",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
+    "evidence": "docs/recovery/R2E/manifests/SEARCH-EVIDENCE.json"
+   }
   },
   {
    "filename": "HaxialCompiler_a22_MSWin.zip",
@@ -504,19 +564,24 @@
    "known_locations": [],
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "search_channels": [
-    "exact quoted filename (web search)",
-    "filename stem",
-    "Internet Archive advancedsearch",
+    "exact quoted filename (web search, R2C)",
+    "filename stem (R2C)",
+    "Internet Archive advancedsearch (R2C)",
     "Wayback CDX (R2/R2A recorded queries)",
-    "WinWorld site search",
-    "GitHub search",
-    "download catalogs (Softpile, FileForum, Fossies)"
+    "external site-specific searches only (R2C: WinWorld/GitHub/catalogues; no direct archive inspection recorded)"
    ],
    "remaining_leads": [
     "Owner-supplied material",
     "Unindexed preservation collections (e.g. large disc-image sets) not individually searched",
     "Haxial Fandom wiki KL section (403-blocked)"
-   ]
+   ],
+   "r2e_follow_up": {
+    "phase": "R2E",
+    "operation_id": null,
+    "method": "Not re-searched in R2E; exact search already individually logged in R2C (no new lead).",
+    "outcome": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE (R2C)",
+    "evidence": "docs/recovery/R2C/manifests/RETRIEVAL-LOG.jsonl"
+   }
   }
  ],
  "kre_targets": [
@@ -532,5 +597,6 @@
    "search_status": "NO RELEVANT RESULT WITHIN SEARCHED SCOPE",
    "cdx_result": "Only capture 20111017011157, status 404 (targeted R2C CDX query)."
   }
- ]
+ ],
+ "r2e_correction_note": "R2E correction (R2D-F001): R2C search_channels previously asserted an exact quoted-filename web search for all 13 files; only 3 (a15, a22, 0-27) had individually logged exact searches in R2C. The remaining 10 were individually searched in R2E (R2E-OP-001..010); no relevant result for any of the 10. R2C investigation is distinguished from R2E follow-up per entry; the original R2C retrieval log is unchanged."
 }

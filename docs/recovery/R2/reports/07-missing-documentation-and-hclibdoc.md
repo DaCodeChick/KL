@@ -47,7 +47,7 @@ documentation beyond MFile's contents list was recovered in R2.
 ## 3. Compiler distribution archives (Priority E) — listings only
 
 Download directories (R2-S006–S009) list
-`HaxialCompiler_a15`–`a22-MSWin.zip` and
+`HaxialCompiler_a{15–22}_MSWin.zip` (range notation, not a literal filename) and
 `HaxialCompiler-0-23`–`0-27-MSWin.zip`. CDX queries found **no
 status-200 capture** of any listed `.zip`; unfiltered CDX (R2A
 verification) shows only 404 captures (2011) for these URLs. The

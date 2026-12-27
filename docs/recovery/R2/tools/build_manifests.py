@@ -51,7 +51,7 @@ ASSESS = {
    "http://www.haxial.com:80/products/compiler/download/", "20080604082525",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", [], ["AM-14"],
    "DISTINCT HISTORICAL DOCUMENT",
-   "Directory listing: HaxialCompiler_a15..a17-MSWin.zip."),
+   "Directory listing: HaxialCompiler_a{15–17}_MSWin.zip (range notation)."),
  "raw/html/R2-kre-download-20080725184710.html": ("KRE download directory",
    "http://www.haxial.com/products/kre/download/", "20080725184710",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", [], ["AM-14"],
@@ -59,7 +59,7 @@ ASSESS = {
  "raw/html/R2-kre-download-old-20081121054419.html": ("KRE download/old directory",
    "http://www.haxial.com/products/kre/download/old/", "20081121054419",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", [], ["AM-14"],
-   "DISTINCT HISTORICAL DOCUMENT", "Lists a15..a22 MSWin zips."),
+   "DISTINCT HISTORICAL DOCUMENT", "Lists HaxialCompiler_a{15–22}_MSWin.zip (range notation)."),
  "raw/html/R2-kre-cmd-impls-20081121022402.html": ("Command Implementations (KRE variant)",
    "http://www.haxial.com/products/kre/docs/cmd-impls.html", "20081121022402",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S03"], ["AM-12"],
@@ -94,15 +94,15 @@ ASSESS = {
    "http://www.haxial.com/products/kre/docs/variables.html", "20081121030500",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S25"], ["AM-63", "AM-24", "AM-17"],
    "SUBSTANTIVE HISTORICAL VARIANT",
-   "Capitalised forms; SetRef/SetPtr shortcut is contradictory in the historical source itself: prose uses \"=#\" while the following example uses \"x #= y;\" (R2A-OBS-01). Still Increment/incr only (no 'inc')."),
+   "Capitalised forms; SetRef/SetPtr shortcut is contradictory in the historical source itself: prose uses \"=#\" while the following example uses \"x #= y;\" (R2A-OBS-01). Still Increment/incr only (no inc)."),
  "raw/html/R2-compiler-attrib-types-20080605083935.html": ("Variable/Attribute Types (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/attrib-types.html", "20080605083935",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S24"], [],
    "EXACT-EXTRACTED-BODY DUPLICATE",
-   "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ."),
+   "Extracted body identical to R1 S24 (205 lines, ratio 1.000); raw playback bytes differ. CDX digest differs from the R1 capture."),
  "raw/html/R2-compiler-gensyntax-20080605083958.html": ("General Syntax (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/gensyntax.html", "20080605083958",
-   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S09"], [],
+   "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S09"], ["AM-02"],
    "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)", "Extracted body differs by 1 line from R1 S09: this capture lacks the **** TO DO **** proposing removal of { } comments. One-line substantive content variant (not formatting)."),
  "raw/html/R2-compiler-literal-numbers-20080605084000.html": ("Literal Numbers (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/literal-numbers.html", "20080605084000",
@@ -112,7 +112,7 @@ ASSESS = {
    "http://www.haxial.com:80/products/compiler/docs/literal-text.html", "20080605084007",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S12"], [],
    "SUBSTANTIVE HISTORICAL VARIANT",
-   "This captured representation lacks the Configured Literal Text Sequences section present in the R1 S12 captured representation. Authorship/revision order is undetermined."),
+   "This captured representation lacks the Configured Literal Text Sequences section present in the R1 S12 captured representation. Authorship/revision order is undetermined; capture date is not authorship date."),
  "raw/html/R2-compiler-expressions-20080605083715.html": ("Expressions (early capture)",
    "http://www.haxial.com:80/products/compiler/docs/expressions.html", "20080605083715",
    "PRIMARY - ORIGINAL HAXIAL PUBLICATION", "HIGH", ["S07"], ["AM-33"],
@@ -191,6 +191,11 @@ def main():
         if effective_cap != cap:
             entry["requested_capture_timestamp"] = cap
             entry["embedded_capture_timestamp"] = effective_cap
+            # R2B correction (F011): preserve the hand-applied note in
+            # known_limitations so regeneration does not drop it.
+            entry["known_limitations"] = (
+                notes + f" R2B: capture_timestamp corrected to the embedded/CDX capture ({effective_cap}); "
+                f"retrieval_url records the requested timestamp ({cap}). Raw filename is the legacy retrieval filename.")
         candidates.append(entry)
     # cross-reference related candidates sharing an original URL / R1 source
     for c in candidates:
