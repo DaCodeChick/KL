@@ -1,0 +1,2731 @@
+{
+ "phase": "R3",
+ "rules": [
+  {
+   "id": "LEX-001",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S11",
+    "S26",
+    "S44"
+   ]
+  },
+  {
+   "id": "LEX-002",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09",
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-003",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S08",
+    "S27"
+   ]
+  },
+  {
+   "id": "LEX-004",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S01",
+    "S45"
+   ]
+  },
+  {
+   "id": "LEX-005",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "LEX-006",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S08",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "id": "LEX-007",
+   "section": "02",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S02",
+    "S18"
+   ]
+  },
+  {
+   "id": "LEX-008",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "id": "LEX-009",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26",
+    "S34",
+    "S39",
+    "S40"
+   ]
+  },
+  {
+   "id": "LEX-010",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "id": "LEX-011",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S31",
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-012",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S31"
+   ]
+  },
+  {
+   "id": "LEX-013",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LEX-014",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S31",
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-015",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09",
+    "S11"
+   ]
+  },
+  {
+   "id": "LEX-016",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "id": "LEX-017",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "id": "LEX-018",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "id": "LEX-019",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LEX-020",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-021",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S11",
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-022",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S11",
+    "S12"
+   ]
+  },
+  {
+   "id": "LEX-023",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "id": "LEX-024",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09",
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-025",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LEX-026",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "id": "LEX-027",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LEX-028",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S07",
+    "S17"
+   ]
+  },
+  {
+   "id": "LEX-029",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09"
+   ]
+  },
+  {
+   "id": "LEX-030",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S34"
+   ]
+  },
+  {
+   "id": "LEX-031",
+   "section": "02",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S23"
+   ]
+  },
+  {
+   "id": "LEX-032",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "LEX-033",
+   "section": "02",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "id": "LEX-034",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S17"
+   ]
+  },
+  {
+   "id": "LEX-035",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": []
+  },
+  {
+   "id": "LEX-036",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "TYP-001",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "id": "TYP-002",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "id": "TYP-003",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "id": "TYP-010",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S26",
+    "S34",
+    "S39",
+    "S40"
+   ]
+  },
+  {
+   "id": "TYP-011",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15",
+    "S26"
+   ]
+  },
+  {
+   "id": "TYP-012",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S40",
+    "S07"
+   ]
+  },
+  {
+   "id": "TYP-013",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S34",
+    "S40"
+   ]
+  },
+  {
+   "id": "TYP-014",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S26",
+    "S34",
+    "S15"
+   ]
+  },
+  {
+   "id": "TYP-020",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13",
+    "S26"
+   ]
+  },
+  {
+   "id": "TYP-021",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "id": "TYP-022",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "id": "TYP-023",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "PARTIALLY CLARIFIED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "TYP-024",
+   "section": "04",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "TYP-030",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S34",
+    "S39",
+    "S41"
+   ]
+  },
+  {
+   "id": "TYP-031",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "id": "TYP-032",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "id": "TYP-033",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "id": "TYP-034",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "id": "TYP-035",
+   "section": "04",
+   "evidence_class": "INFERRED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "id": "TYP-040",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "TYP-041",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "TYP-042",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S03",
+    "S19"
+   ]
+  },
+  {
+   "id": "TYP-043",
+   "section": "04",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": []
+  },
+  {
+   "id": "TYP-050",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "TYP-051",
+   "section": "04",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "EXP-001",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-002",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-003",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-004",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S07",
+    "S41",
+    "S42"
+   ]
+  },
+  {
+   "id": "EXP-005",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-006",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-010",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-011",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-012",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-013",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-014",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-015",
+   "section": "05",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "id": "EXP-020",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-021",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-022",
+   "section": "05",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-023",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "EXP-030",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S17",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-031",
+   "section": "05",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "CONTRADICTORY",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-032",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "EXP-033",
+   "section": "05",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-040",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-041",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09",
+    "S25"
+   ]
+  },
+  {
+   "id": "EXP-042",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S26"
+   ]
+  },
+  {
+   "id": "EXP-043",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "CONTRADICTORY",
+   "sources": [
+    "S39",
+    "S09"
+   ]
+  },
+  {
+   "id": "EXP-044",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S39"
+   ]
+  },
+  {
+   "id": "EXP-050",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "id": "EXP-051",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "id": "EXP-052",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "EXP-053",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "DEC-001",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "id": "DEC-002",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "id": "DEC-003",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "id": "DEC-004",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "id": "DEC-005",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "DEC-010",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S09",
+    "S34"
+   ]
+  },
+  {
+   "id": "DEC-011",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-012",
+   "section": "06",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26",
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-013",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-014",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "DEC-015",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-020",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S28",
+    "S34"
+   ]
+  },
+  {
+   "id": "DEC-021",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S12",
+    "S26"
+   ]
+  },
+  {
+   "id": "DEC-022",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "id": "DEC-023",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-024",
+   "section": "06",
+   "evidence_class": "AMBIGUOUS",
+   "feature_status": "DEFERRED",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "id": "DEC-025",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "DEC-026",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "id": "DEC-030",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-031",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-032",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-040",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "DEC-041",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "DEC-042",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-043",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-044",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "DEC-050",
+   "section": "06",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "DEC-060",
+   "section": "06",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": []
+  },
+  {
+   "id": "DEC-061",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "DEC-062",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CAL-001",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S09"
+   ]
+  },
+  {
+   "id": "CAL-002",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28",
+    "S34"
+   ]
+  },
+  {
+   "id": "CAL-003",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "id": "CAL-004",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28",
+    "S33"
+   ]
+  },
+  {
+   "id": "CAL-010",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28",
+    "S26"
+   ]
+  },
+  {
+   "id": "CAL-011",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "id": "CAL-012",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "id": "CAL-013",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "id": "CAL-020",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "id": "CAL-021",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "id": "CAL-022",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "id": "CAL-023",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CAL-030",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26",
+    "S03"
+   ]
+  },
+  {
+   "id": "CAL-031",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "id": "CAL-032",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S26",
+    "S03"
+   ]
+  },
+  {
+   "id": "CAL-033",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CAL-040",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "id": "CAL-041",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S28",
+    "S33"
+   ]
+  },
+  {
+   "id": "CAL-042",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CAL-050",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "CAL-051",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "CONTRADICTORY",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CAL-052",
+   "section": "07",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S26",
+    "S27"
+   ]
+  },
+  {
+   "id": "CAL-060",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S02",
+    "S18"
+   ]
+  },
+  {
+   "id": "CTL-001",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-002",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-003",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-010",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-011",
+   "section": "08",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-012",
+   "section": "08",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-013",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-020",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-021",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-022",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33",
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-023",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-030",
+   "section": "08",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S08",
+    "S23"
+   ]
+  },
+  {
+   "id": "CTL-031",
+   "section": "08",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-032",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S23"
+   ]
+  },
+  {
+   "id": "CTL-033",
+   "section": "08",
+   "evidence_class": "AMBIGUOUS",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S08",
+    "S23"
+   ]
+  },
+  {
+   "id": "CTL-040",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-041",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "id": "CTL-042",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-043",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-050",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-051",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "id": "CTL-052",
+   "section": "08",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CTL-060",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33",
+    "S28"
+   ]
+  },
+  {
+   "id": "CTL-061",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-062",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "CTL-063",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "id": "MEM-001",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-002",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-003",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-004",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-005",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-006",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-007",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-008",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-009",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-010",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37",
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-020",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-021",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-022",
+   "section": "09",
+   "evidence_class": "INFERRED",
+   "feature_status": "PARTIALLY CLARIFIED",
+   "sources": [
+    "S37",
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-023",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "id": "MEM-030",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S34",
+    "S39",
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-031",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-032",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-033",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-034",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-035",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-036",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37",
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-037",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S39",
+    "S09"
+   ]
+  },
+  {
+   "id": "MEM-038",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "id": "MEM-040",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-041",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "id": "MEM-042",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "PARTIALLY CLARIFIED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-043",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "MEM-044",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "id": "MEM-050",
+   "section": "09",
+   "evidence_class": "INFERRED",
+   "feature_status": "AMBIGUOUS",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-051",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-100",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "MEM-101",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "MEM-102",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "MEM-110",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "MEM-111",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "MEM-112",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "MEM-120",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37",
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-121",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "MEM-122",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "MEM-123",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "id": "MEM-130",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "id": "MEM-131",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "MEM-140",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "id": "MEM-141",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-001",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-002",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-003",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-004",
+   "section": "11",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-005",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-010",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-011",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-012",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S10",
+    "S06"
+   ]
+  },
+  {
+   "id": "ERR-020",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "id": "ERR-021",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-030",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "id": "ERR-031",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "id": "ERR-032",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "id": "ERR-033",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "ERR-034",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "ERR-035",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-040",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "ERR-041",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "ERR-042",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "id": "CFG-001",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-002",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-003",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-004",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-005",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-006",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "CONTRADICTORY",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-007",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-008",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CFG-009",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CFG-010",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "CFG-011",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "CFG-012",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "CFG-013",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S44"
+   ]
+  },
+  {
+   "id": "CFG-014",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S43"
+   ]
+  },
+  {
+   "id": "CFG-020",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S24",
+    "S19",
+    "S23",
+    "S08"
+   ]
+  },
+  {
+   "id": "CFG-021",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "CFG-030",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S25",
+    "S19",
+    "S07",
+    "S23"
+   ]
+  },
+  {
+   "id": "CFG-031",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S33",
+    "S08"
+   ]
+  },
+  {
+   "id": "CFG-040",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S03",
+    "S28",
+    "S12",
+    "S25",
+    "S27"
+   ]
+  },
+  {
+   "id": "CFG-041",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LIB-001",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-002",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26",
+    "S12"
+   ]
+  },
+  {
+   "id": "LIB-003",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "id": "LIB-004",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-005",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-006",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-007",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "CONTRADICTORY",
+   "sources": [
+    "S42",
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-010",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-011",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-012",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S13",
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-013",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-014",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-015",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-020",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-021",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-030",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S42"
+   ]
+  },
+  {
+   "id": "LIB-031",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "id": "LIB-040",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S16"
+   ]
+  },
+  {
+   "id": "LIB-041",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-042",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LIB-043",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LIB-100",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "id": "LIB-101",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "id": "LIB-102",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "PROPOSED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "id": "LIB-103",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "id": "LIB-110",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-111",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S15",
+    "S12"
+   ]
+  },
+  {
+   "id": "LIB-112",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-113",
+   "section": "14",
+   "evidence_class": "UNFINISHED",
+   "feature_status": "UNFINISHED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "id": "LIB-120",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-121",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-122",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-123",
+   "section": "14",
+   "evidence_class": "CONTRADICTORY",
+   "feature_status": "VARIANT PROFILE",
+   "sources": [
+    "S26",
+    "S13"
+   ]
+  },
+  {
+   "id": "LIB-130",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S16"
+   ]
+  },
+  {
+   "id": "LIB-131",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-132",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "id": "LIB-140",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "id": "LIB-150",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-151",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "feature_status": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-160",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "DOCUMENTED FEATURE",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "id": "LIB-161",
+   "section": "14",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "id": "LIB-162",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "id": "LIB-163",
+   "section": "14",
+   "evidence_class": "INFERRED",
+   "feature_status": "INFERRED",
+   "sources": [
+    "S22",
+    "S26"
+   ]
+  },
+  {
+   "id": "LIB-170",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "id": "LIB-171",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "feature_status": "UNDOCUMENTED",
+   "sources": [
+    "S05",
+    "S18"
+   ]
+  }
+ ]
+}

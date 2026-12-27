@@ -1,0 +1,324 @@
+{
+ "phase": "R3",
+ "register": "docs/research/15-ambiguity-register.md (unmodified)",
+ "entries": [
+  {
+   "id": "AM-01",
+   "original_status": "FULLY RESOLVED",
+   "r3_disposition": "PRESERVED \u2014 RESOLVED",
+   "note": "Preserved; not re-dispositioned."
+  },
+  {
+   "id": "AM-02",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-03",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-04",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-05",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "OWNER RECONSTRUCTION DECISION REQUIRED"
+  },
+  {
+   "id": "AM-06",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "OWNER RECONSTRUCTION DECISION REQUIRED"
+  },
+  {
+   "id": "AM-07",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "OWNER RECONSTRUCTION DECISION REQUIRED"
+  },
+  {
+   "id": "AM-08",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-09",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-10",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-11",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 HISTORICAL CONTRADICTION"
+  },
+  {
+   "id": "AM-12",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-13",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-14",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-15",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-16",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-17",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-18",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-19",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-20",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-21",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-22",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-23",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "DEFERRED \u2014 ARCHITECTURE OR IMPLEMENTATION DECISION"
+  },
+  {
+   "id": "AM-24",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-25",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-26",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-27",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-28",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-29",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-30",
+   "original_status": "FULLY RESOLVED",
+   "r3_disposition": "PRESERVED \u2014 RESOLVED",
+   "note": "Preserved; not re-dispositioned."
+  },
+  {
+   "id": "AM-31",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-32",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-33",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-34",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-35",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-36",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-37",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-38",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-39",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-40",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-41",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-42",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-43",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-44",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-45",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-46",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-47",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-48",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-49",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-50",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-51",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "EVIDENCE-RESOLVED"
+  },
+  {
+   "id": "AM-52",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-53",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-54",
+   "original_status": "MERGED",
+   "r3_disposition": "PRESERVED \u2014 MERGED INTO AM-10",
+   "note": "Disposition follows AM-10."
+  },
+  {
+   "id": "AM-55",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-56",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-57",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-58",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-59",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-60",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-61",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  },
+  {
+   "id": "AM-62",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "PARTIALLY CLARIFIED"
+  },
+  {
+   "id": "AM-63",
+   "original_status": "OPEN (residual openness)",
+   "r3_disposition": "UNRESOLVED \u2014 INSUFFICIENT EVIDENCE"
+  }
+ ]
+}

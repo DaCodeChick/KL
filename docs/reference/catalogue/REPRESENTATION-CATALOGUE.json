@@ -454,20 +454,22 @@
   {
    "representation_id": "S26-RAW",
    "source_id": "S26",
-   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "kind": "ORIGINAL HISTORICAL KL SOURCE FILE (KL-old, read-only)",
    "path": "KL-old/ref/examples/ExampleProgram.kl",
    "sha256": "8c2bc1284d488e4ff12a8d4fac71eee4d1655a0f393e0e4fc82d2d32bf16a2bb",
    "availability": "READ-ONLY ORIGINAL CORPUS",
-   "temporary_alias": null
+   "temporary_alias": null,
+   "representation_class": "verbatim preserved KL source"
   },
   {
    "representation_id": "S26-MD",
    "source_id": "S26",
-   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "kind": "VERBATIM PRESERVED KL SOURCE (docs/reference)",
    "path": "docs/reference/examples/ExampleProgram.kl",
    "sha256": "8c2bc1284d488e4ff12a8d4fac71eee4d1655a0f393e0e4fc82d2d32bf16a2bb",
    "availability": "TRACKED",
-   "temporary_alias": null
+   "temporary_alias": null,
+   "representation_class": "verbatim preserved KL source"
   },
   {
    "representation_id": "R2-S001",

@@ -1,0 +1,125 @@
+{
+ "phase": "R3",
+ "contradictions": [
+  {
+   "id": "CR-01",
+   "construct": "Reference/pointer rebinding assignment",
+   "reading_a": "=# (S09)",
+   "reading_b": "#= (S39); S39 equates the two",
+   "r3_posture": "Canonical #=; =# variant",
+   "owner_decision": "OD-R3-01"
+  },
+  {
+   "id": "CR-02",
+   "construct": "Keyword generation",
+   "reading_a": "Capitalised Module/Command (S02, S18)",
+   "reading_b": "Lowercase module/cmd (S03, S26)",
+   "r3_posture": "Canonical lowercase; capitalised variant",
+   "owner_decision": "OD-R3-01"
+  },
+  {
+   "id": "CR-03",
+   "construct": "Qualification",
+   "reading_a": ":: (S15, S13 bodies)",
+   "reading_b": ". (S26, S34)",
+   "r3_posture": "Canonical dot; :: variant",
+   "owner_decision": "OD-R3-01"
+  },
+  {
+   "id": "CR-04",
+   "construct": "Text/array object model",
+   "reading_a": "RText/RNumArray via MText::Create/MNumArray::Create (S15, S13)",
+   "reading_b": "TText/TArray variables (S26, S34)",
+   "r3_posture": "Canonical variable model; object model variant",
+   "owner_decision": "OD-R3-02"
+  },
+  {
+   "id": "CR-05",
+   "construct": "MText/MArray command names",
+   "reading_a": "Body names Append/Set/Get (S13)",
+   "reading_b": "TOC/S26 names AppendItem/SetItem/GetItem",
+   "r3_posture": "Canonical TOC/S26 names; body names variant",
+   "owner_decision": "OD-R3-02"
+  },
+  {
+   "id": "CR-06",
+   "construct": "* / precedence",
+   "reading_a": "Equal precedence left-to-right (S17, S26 4149)",
+   "reading_b": "Conventional higher precedence implied by S07",
+   "r3_posture": "Canonical equal precedence",
+   "owner_decision": "OD-R3-04"
+  },
+  {
+   "id": "CR-07",
+   "construct": "Entry point",
+   "reading_a": "SetInitCmd (S26 only)",
+   "reading_b": "Info InitCommand (S27)",
+   "r3_posture": "Both preserved; precedence undetermined",
+   "owner_decision": "OD-R3-08"
+  },
+  {
+   "id": "CR-08",
+   "construct": "GetSize units",
+   "reading_a": "Byte-oriented (S42)",
+   "reading_b": "Character offset for MText.Truncate (S26)",
+   "r3_posture": "Preserved; unit undecided",
+   "owner_decision": "OD-R3-11"
+  },
+  {
+   "id": "CR-09",
+   "construct": "Record instance creation",
+   "reading_a": "TO DO (S19)",
+   "reading_b": "Create command/function (S37)",
+   "r3_posture": "Resolved by evidence (AM-51)",
+   "owner_decision": "\u2014"
+  },
+  {
+   "id": "CR-10",
+   "construct": "Type naming",
+   "reading_a": "TUInt32, RText (compiler tree)",
+   "reading_b": "uint32, TText (KRE tree)",
+   "r3_posture": "Canonical KRE-tree names",
+   "owner_decision": "OD-R3-01"
+  },
+  {
+   "id": "CR-11",
+   "construct": "Command return value",
+   "reading_a": "Commands have no return value (S28, S34)",
+   "reading_b": "S02-era examples imply results",
+   "r3_posture": "Resolved by evidence (AM-03)",
+   "owner_decision": "\u2014"
+  },
+  {
+   "id": "CR-12",
+   "construct": "switch syntax",
+   "reading_a": "default; no colon (S08)",
+   "reading_b": "default: with colon, range case (S23)",
+   "r3_posture": "Both preserved; switch PROPOSED",
+   "owner_decision": "OD-R3-05"
+  },
+  {
+   "id": "CR-13",
+   "construct": "Documentation-tree authority",
+   "reading_a": "Compiler tree S01-S26",
+   "reading_b": "KRE tree S27-S45",
+   "r3_posture": "Historically undetermined; canonical profile is proposal",
+   "owner_decision": "OD-R3-01"
+  },
+  {
+   "id": "CR-14",
+   "construct": "MURL constants",
+   "reading_a": "Used in S26 (kFolder, kGoParent)",
+   "reading_b": "Defined nowhere",
+   "r3_posture": "UNDOCUMENTED (AM-60)",
+   "owner_decision": "OD-R3-12"
+  },
+  {
+   "id": "CR-15",
+   "construct": "Safety checks vs Unchecked",
+   "reading_a": "Global safety-check configuration (S05, S18)",
+   "reading_b": "Per-implementation Unchecked option (S32)",
+   "r3_posture": "Both preserved",
+   "owner_decision": "OD-R3-07"
+  }
+ ]
+}

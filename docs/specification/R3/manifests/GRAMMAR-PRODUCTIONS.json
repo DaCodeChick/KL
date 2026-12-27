@@ -1,0 +1,425 @@
+{
+ "phase": "R3",
+ "notation": "EBNF",
+ "productions": [
+  {
+   "name": "program",
+   "rhs": "{ configuration | module }",
+   "sources": [
+    "S03",
+    "S27"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "configuration",
+   "rhs": "Configuration identifier ; { info-command } EndConfiguration [ identifier ] ;",
+   "sources": [
+    "S27"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "info-command",
+   "rhs": "Info identifier { , expression } ;",
+   "sources": [
+    "S27"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "module",
+   "rhs": "module identifier ; { module-member } emodule [ identifier ] ;",
+   "sources": [
+    "S03",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "module-member",
+   "rhs": "command-impl | function-impl | type-declaration | enum-declaration | command-invocation",
+   "sources": [
+    "S03"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "command-impl",
+   "rhs": "cmd identifier [ , command-option { , command-option } ] ; { declaration | command-invocation | control } ecmd [ identifier ] ;",
+   "sources": [
+    "S28",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "function-impl",
+   "rhs": "func identifier , type-expression [ , command-option { , command-option } ] ; { declaration | command-invocation | control } efunc [ identifier ] ;",
+   "sources": [
+    "S28"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "command-option",
+   "rhs": "Inline | Unchecked | OverloadName | Export | Import | Stub | Predefined",
+   "sources": [
+    "S32"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "declaration",
+   "rhs": "variable-decl | parameter-decl | attribute-decl",
+   "sources": [
+    "S25",
+    "S34"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "variable-decl",
+   "rhs": "var identifier , type-expression [ , expression ] ;",
+   "sources": [
+    "S25",
+    "S09",
+    "S34"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "parameter-decl",
+   "rhs": "prm identifier , type-expression [ , expression ] ;",
+   "sources": [
+    "S03",
+    "S28"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "attribute-decl",
+   "rhs": "atr identifier , type-expression [ , expression ] ;",
+   "sources": [
+    "S19",
+    "S37"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "enum-declaration",
+   "rhs": "enum identifier ; { identifier { , identifier } ; } eenum ;",
+   "sources": [
+    "S06"
+   ],
+   "evidence_class": "EXAMPLE-SUPPORTED"
+  },
+  {
+   "name": "type-expression",
+   "rhs": "primitive-type | composite-type | reference-type | pointer-type | identifier",
+   "sources": [
+    "S24",
+    "S34"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "primitive-type",
+   "rhs": "uint | uint8 | uint16 | uint32 | uint64 | int | int8 | int16 | int32 | int64 | char | bool | float | double | TBool | TText | TURL | TFile",
+   "sources": [
+    "S26",
+    "S34",
+    "S40"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "composite-type",
+   "rhs": "TArray [ type-expression ] | TMatrix [ type-expression , expression ] | Record identifier | Tuple identifier",
+   "sources": [
+    "S24",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "reference-type",
+   "rhs": "Ref [ type-expression ] | Ref type-expression",
+   "sources": [
+    "S34",
+    "S39",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "pointer-type",
+   "rhs": "Ptr [ type-expression ] | Ptr type-expression",
+   "sources": [
+    "S18",
+    "S41"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "expression",
+   "rhs": "assignment-expr | logical-expr",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "assignment-expr",
+   "rhs": "lvalue assign-op expression",
+   "sources": [
+    "S39",
+    "S09"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "assign-op",
+   "rhs": "#= | =#",
+   "sources": [
+    "S39",
+    "S09"
+   ],
+   "evidence_class": "CONTRADICTORY"
+  },
+  {
+   "name": "logical-expr",
+   "rhs": "comparison-expr { ( && | || | And | Or ) comparison-expr }",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "comparison-expr",
+   "rhs": "additive-expr { comparison-op additive-expr }",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "comparison-op",
+   "rhs": "== | != | < | > | <= | >= | <? | >?",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "additive-expr",
+   "rhs": "term { ( + | - ) term }",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "term",
+   "rhs": "factor { ( * | / | % | AddProd ) factor }",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "factor",
+   "rhs": "unary-op factor | primary",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "INFERRED"
+  },
+  {
+   "name": "primary",
+   "rhs": "literal | identifier | qualified-name | ( expression ) | function-call | type-expression",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "function-call",
+   "rhs": "identifier [ expression { , expression } ]",
+   "sources": [
+    "S07"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "qualified-name",
+   "rhs": "identifier { . identifier }",
+   "sources": [
+    "S26",
+    "S34"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "command-invocation",
+   "rhs": "qualified-name [ parameter-list ] ;",
+   "sources": [
+    "S03",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "parameter-list",
+   "rhs": "expression { , expression }",
+   "sources": [
+    "S03"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "control",
+   "rhs": "if-block | repeat-block | while-block | switch-block | goto-stmt | label | break-stmt | continue-stmt | return-stmt | set-stmt",
+   "sources": [
+    "S08",
+    "S33"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "set-stmt",
+   "rhs": "set lvalue , expression ;",
+   "sources": [
+    "S25",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "if-block",
+   "rhs": "if expression ; { statement } { elif expression ; { statement } } [ else ; { statement } ] eif ;",
+   "sources": [
+    "S08",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "repeat-block",
+   "rhs": "repeat expression ; { statement } erepeat ;",
+   "sources": [
+    "S08",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "while-block",
+   "rhs": "while [ expression ] ; { statement } ewhile [ expression ] ;",
+   "sources": [
+    "S33"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "switch-block",
+   "rhs": "switch expression { , expression } ; { case-clause } [ default ; { statement } ] eswitch ;",
+   "sources": [
+    "S08",
+    "S23"
+   ],
+   "evidence_class": "PROPOSED"
+  },
+  {
+   "name": "case-clause",
+   "rhs": "case expression { , expression } ; { statement }",
+   "sources": [
+    "S08"
+   ],
+   "evidence_class": "PROPOSED"
+  },
+  {
+   "name": "goto-stmt",
+   "rhs": "goto identifier ;",
+   "sources": [
+    "S08",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "label",
+   "rhs": "loc identifier ;",
+   "sources": [
+    "S08",
+    "S26"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "break-stmt",
+   "rhs": "break [ expression ] ;",
+   "sources": [
+    "S08"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "continue-stmt",
+   "rhs": "continue ;",
+   "sources": [
+    "S08"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "return-stmt",
+   "rhs": "return [ expression ] ;",
+   "sources": [
+    "S28",
+    "S33"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "statement",
+   "rhs": "command-invocation | control | declaration | set-stmt",
+   "sources": [
+    "S03"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "record-decl",
+   "rhs": "record identifier ; { attribute-decl } erecord ;",
+   "sources": [
+    "S19"
+   ],
+   "evidence_class": "INFERRED"
+  },
+  {
+   "name": "tuple-decl",
+   "rhs": "tuple identifier ; { attribute-decl } etuple ;",
+   "sources": [
+    "S19"
+   ],
+   "evidence_class": "INFERRED"
+  },
+  {
+   "name": "create-stmt",
+   "rhs": "Create identifier [ , ( named-value { , named-value } ) ] ;",
+   "sources": [
+    "S37"
+   ],
+   "evidence_class": "DOCUMENTED"
+  },
+  {
+   "name": "named-value",
+   "rhs": "identifier = expression",
+   "sources": [
+    "S37"
+   ],
+   "evidence_class": "DOCUMENTED"
+  }
+ ]
+}

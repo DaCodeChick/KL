@@ -1,0 +1,83 @@
+{
+ "phase": "R3",
+ "decisions": [
+  {
+   "id": "OD-R3-01",
+   "title": "Canonical generation",
+   "r3_proposal": "Lowercase KRE generation",
+   "affected": "AM-05, AM-07, CR-01, CR-02, CR-03, CR-10, CR-13"
+  },
+  {
+   "id": "OD-R3-02",
+   "title": "Text/array model",
+   "r3_proposal": "TText/TArray variable model, TOC/S26 command names",
+   "affected": "AM-06, CR-04, CR-05"
+  },
+  {
+   "id": "OD-R3-03",
+   "title": "Canonical profile ratification",
+   "r3_proposal": "Accept 01 section 3 canonical profile as R4 baseline",
+   "affected": "AM-05, AM-06, AM-07"
+  },
+  {
+   "id": "OD-R3-04",
+   "title": "Operator precedence",
+   "r3_proposal": "* / equal precedence, left-to-right",
+   "affected": "AM-11, CR-06"
+  },
+  {
+   "id": "OD-R3-05",
+   "title": "switch/translate admission",
+   "r3_proposal": "Admit switch with S08 syntax; translate deferred",
+   "affected": "AM-09, AM-39, AM-50, CR-12"
+  },
+  {
+   "id": "OD-R3-06",
+   "title": "Memory management",
+   "r3_proposal": "No proposal \u2014 owner decision required",
+   "affected": "AM-52"
+  },
+  {
+   "id": "OD-R3-07",
+   "title": "Overflow / safety-check defaults",
+   "r3_proposal": "Default checked; Unchecked opt-out",
+   "affected": "AM-12, AM-32, AM-14, CR-15"
+  },
+  {
+   "id": "OD-R3-08",
+   "title": "Entry point",
+   "r3_proposal": "Info InitCommand (configuration model)",
+   "affected": "AM-25, CR-07"
+  },
+  {
+   "id": "OD-R3-09",
+   "title": "Error propagation",
+   "r3_proposal": "No proposal \u2014 owner decision required",
+   "affected": "AM-57"
+  },
+  {
+   "id": "OD-R3-10",
+   "title": "Pointer/reference model",
+   "r3_proposal": "References typed/checked; pointers raw/unchecked",
+   "affected": "AM-44, AM-47, AM-48"
+  },
+  {
+   "id": "OD-R3-11",
+   "title": "GetSize units",
+   "r3_proposal": "No proposal \u2014 owner decision required",
+   "affected": "AM-36, AM-41, AM-42, CR-08"
+  },
+  {
+   "id": "OD-R3-12",
+   "title": "Standard-library scope",
+   "r3_proposal": "Documented subset only",
+   "affected": "AM-08, AM-60, AM-61, AM-63, CR-14"
+  },
+  {
+   "id": "OD-R3-13",
+   "title": "Bare uint/int width",
+   "r3_proposal": "No proposal \u2014 owner decision required",
+   "affected": "AM-18"
+  }
+ ]
+}

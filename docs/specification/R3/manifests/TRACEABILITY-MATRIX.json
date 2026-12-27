@@ -1,0 +1,2448 @@
+{
+ "phase": "R3",
+ "housekeeping": [
+  {
+   "id": "HK-01",
+   "correction": "S26 representation labels: original historical KL source file / verbatim preserved KL source, not original HTML / derived Markdown",
+   "file": "docs/reference/catalogue/REPRESENTATION-CATALOGUE.json",
+   "verified": "Against preserved 267-line .kl file; catalogue verifier re-run, ALL CHECKS PASS"
+  },
+  {
+   "id": "HK-02",
+   "correction": "CX-02 date labelling: historical message date 2001-10-27 distinguished from archive capture/retrieval date (unrecorded, not invented)",
+   "file": "docs/reference/catalogue/SOURCE-CATALOGUE.json",
+   "verified": "Catalogue verifier re-run, ALL CHECKS PASS"
+  }
+ ],
+ "traceability": [
+  {
+   "rule": "LEX-001",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11",
+    "S26",
+    "S44"
+   ]
+  },
+  {
+   "rule": "LEX-002",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-003",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S08",
+    "S27"
+   ]
+  },
+  {
+   "rule": "LEX-004",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S01",
+    "S45"
+   ]
+  },
+  {
+   "rule": "LEX-005",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "LEX-006",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S08",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "rule": "LEX-007",
+   "section": "02",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S02",
+    "S18"
+   ]
+  },
+  {
+   "rule": "LEX-008",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "rule": "LEX-009",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26",
+    "S34",
+    "S39",
+    "S40"
+   ]
+  },
+  {
+   "rule": "LEX-010",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "rule": "LEX-011",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S31",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-012",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S31"
+   ]
+  },
+  {
+   "rule": "LEX-013",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LEX-014",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S31",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-015",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09",
+    "S11"
+   ]
+  },
+  {
+   "rule": "LEX-016",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "rule": "LEX-017",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "rule": "LEX-018",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11"
+   ]
+  },
+  {
+   "rule": "LEX-019",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LEX-020",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-021",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-022",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S11",
+    "S12"
+   ]
+  },
+  {
+   "rule": "LEX-023",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "rule": "LEX-024",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-025",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LEX-026",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "rule": "LEX-027",
+   "section": "02",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LEX-028",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S17"
+   ]
+  },
+  {
+   "rule": "LEX-029",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09"
+   ]
+  },
+  {
+   "rule": "LEX-030",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S34"
+   ]
+  },
+  {
+   "rule": "LEX-031",
+   "section": "02",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S23"
+   ]
+  },
+  {
+   "rule": "LEX-032",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "LEX-033",
+   "section": "02",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "rule": "LEX-034",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S17"
+   ]
+  },
+  {
+   "rule": "LEX-035",
+   "section": "02",
+   "evidence_class": "INFERRED",
+   "sources": []
+  },
+  {
+   "rule": "LEX-036",
+   "section": "02",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "TYP-001",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "rule": "TYP-002",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "rule": "TYP-003",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "rule": "TYP-010",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26",
+    "S34",
+    "S39",
+    "S40"
+   ]
+  },
+  {
+   "rule": "TYP-011",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S26"
+   ]
+  },
+  {
+   "rule": "TYP-012",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S40",
+    "S07"
+   ]
+  },
+  {
+   "rule": "TYP-013",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S34",
+    "S40"
+   ]
+  },
+  {
+   "rule": "TYP-014",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26",
+    "S34",
+    "S15"
+   ]
+  },
+  {
+   "rule": "TYP-020",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13",
+    "S26"
+   ]
+  },
+  {
+   "rule": "TYP-021",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S24"
+   ]
+  },
+  {
+   "rule": "TYP-022",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "rule": "TYP-023",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "TYP-024",
+   "section": "04",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "TYP-030",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S34",
+    "S39",
+    "S41"
+   ]
+  },
+  {
+   "rule": "TYP-031",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "rule": "TYP-032",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "rule": "TYP-033",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "rule": "TYP-034",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "rule": "TYP-035",
+   "section": "04",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "rule": "TYP-040",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "TYP-041",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "TYP-042",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S03",
+    "S19"
+   ]
+  },
+  {
+   "rule": "TYP-043",
+   "section": "04",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "TYP-050",
+   "section": "04",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "TYP-051",
+   "section": "04",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "EXP-001",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-002",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-003",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-004",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S41",
+    "S42"
+   ]
+  },
+  {
+   "rule": "EXP-005",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-006",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-010",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-011",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-012",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-013",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-014",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-015",
+   "section": "05",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "rule": "EXP-020",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-021",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-022",
+   "section": "05",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-023",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "EXP-030",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S17",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-031",
+   "section": "05",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-032",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "EXP-033",
+   "section": "05",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-040",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-041",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09",
+    "S25"
+   ]
+  },
+  {
+   "rule": "EXP-042",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S26"
+   ]
+  },
+  {
+   "rule": "EXP-043",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S39",
+    "S09"
+   ]
+  },
+  {
+   "rule": "EXP-044",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S39"
+   ]
+  },
+  {
+   "rule": "EXP-050",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "rule": "EXP-051",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S07"
+   ]
+  },
+  {
+   "rule": "EXP-052",
+   "section": "05",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "EXP-053",
+   "section": "05",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "DEC-001",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "rule": "DEC-002",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "rule": "DEC-003",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "rule": "DEC-004",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "rule": "DEC-005",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "DEC-010",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S09",
+    "S34"
+   ]
+  },
+  {
+   "rule": "DEC-011",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-012",
+   "section": "06",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26",
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-013",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-014",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "DEC-015",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-020",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S28",
+    "S34"
+   ]
+  },
+  {
+   "rule": "DEC-021",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S12",
+    "S26"
+   ]
+  },
+  {
+   "rule": "DEC-022",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "rule": "DEC-023",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-024",
+   "section": "06",
+   "evidence_class": "AMBIGUOUS",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "rule": "DEC-025",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "DEC-026",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03"
+   ]
+  },
+  {
+   "rule": "DEC-030",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-031",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-032",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-040",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "DEC-041",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "DEC-042",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-043",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-044",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "DEC-050",
+   "section": "06",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "DEC-060",
+   "section": "06",
+   "evidence_class": "INFERRED",
+   "sources": []
+  },
+  {
+   "rule": "DEC-061",
+   "section": "06",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "DEC-062",
+   "section": "06",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CAL-001",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S09"
+   ]
+  },
+  {
+   "rule": "CAL-002",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28",
+    "S34"
+   ]
+  },
+  {
+   "rule": "CAL-003",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "rule": "CAL-004",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28",
+    "S33"
+   ]
+  },
+  {
+   "rule": "CAL-010",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CAL-011",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "rule": "CAL-012",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "rule": "CAL-013",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S32"
+   ]
+  },
+  {
+   "rule": "CAL-020",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "rule": "CAL-021",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "rule": "CAL-022",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "rule": "CAL-023",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CAL-030",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26",
+    "S03"
+   ]
+  },
+  {
+   "rule": "CAL-031",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CAL-032",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26",
+    "S03"
+   ]
+  },
+  {
+   "rule": "CAL-033",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CAL-040",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "rule": "CAL-041",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S28",
+    "S33"
+   ]
+  },
+  {
+   "rule": "CAL-042",
+   "section": "07",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CAL-050",
+   "section": "07",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "CAL-051",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CAL-052",
+   "section": "07",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S26",
+    "S27"
+   ]
+  },
+  {
+   "rule": "CAL-060",
+   "section": "07",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S02",
+    "S18"
+   ]
+  },
+  {
+   "rule": "CTL-001",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-002",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-003",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-010",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-011",
+   "section": "08",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-012",
+   "section": "08",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-013",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-020",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-021",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-022",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33",
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-023",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-030",
+   "section": "08",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S08",
+    "S23"
+   ]
+  },
+  {
+   "rule": "CTL-031",
+   "section": "08",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-032",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S23"
+   ]
+  },
+  {
+   "rule": "CTL-033",
+   "section": "08",
+   "evidence_class": "AMBIGUOUS",
+   "sources": [
+    "S08",
+    "S23"
+   ]
+  },
+  {
+   "rule": "CTL-040",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-041",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08",
+    "S26"
+   ]
+  },
+  {
+   "rule": "CTL-042",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-043",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-050",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-051",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S08"
+   ]
+  },
+  {
+   "rule": "CTL-052",
+   "section": "08",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CTL-060",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33",
+    "S28"
+   ]
+  },
+  {
+   "rule": "CTL-061",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-062",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "CTL-063",
+   "section": "08",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33"
+   ]
+  },
+  {
+   "rule": "MEM-001",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19",
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-002",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-003",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-004",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-005",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-006",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-007",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-008",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-009",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-010",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37",
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-020",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-021",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-022",
+   "section": "09",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S37",
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-023",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S19"
+   ]
+  },
+  {
+   "rule": "MEM-030",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S34",
+    "S39",
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-031",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-032",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-033",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-034",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-035",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-036",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37",
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-037",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S39",
+    "S09"
+   ]
+  },
+  {
+   "rule": "MEM-038",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "rule": "MEM-040",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-041",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "rule": "MEM-042",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-043",
+   "section": "09",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "MEM-044",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S07",
+    "S18"
+   ]
+  },
+  {
+   "rule": "MEM-050",
+   "section": "09",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S18",
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-051",
+   "section": "09",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-100",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "MEM-101",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "MEM-102",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "MEM-110",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "MEM-111",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "MEM-112",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "MEM-120",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37",
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-121",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "rule": "MEM-122",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "MEM-123",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S37"
+   ]
+  },
+  {
+   "rule": "MEM-130",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "rule": "MEM-131",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "MEM-140",
+   "section": "10",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "rule": "MEM-141",
+   "section": "10",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-001",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-002",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-003",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-004",
+   "section": "11",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-005",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-010",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-011",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-012",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10",
+    "S06"
+   ]
+  },
+  {
+   "rule": "ERR-020",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S13"
+   ]
+  },
+  {
+   "rule": "ERR-021",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-030",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S28"
+   ]
+  },
+  {
+   "rule": "ERR-031",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "rule": "ERR-032",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "rule": "ERR-033",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "ERR-034",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "ERR-035",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-040",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "ERR-041",
+   "section": "11",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "ERR-042",
+   "section": "11",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S18"
+   ]
+  },
+  {
+   "rule": "CFG-001",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-002",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-003",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-004",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-005",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-006",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-007",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-008",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CFG-009",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CFG-010",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "CFG-011",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "CFG-012",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "CFG-013",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S44"
+   ]
+  },
+  {
+   "rule": "CFG-014",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S43"
+   ]
+  },
+  {
+   "rule": "CFG-020",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S24",
+    "S19",
+    "S23",
+    "S08"
+   ]
+  },
+  {
+   "rule": "CFG-021",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "CFG-030",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S25",
+    "S19",
+    "S07",
+    "S23"
+   ]
+  },
+  {
+   "rule": "CFG-031",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S33",
+    "S08"
+   ]
+  },
+  {
+   "rule": "CFG-040",
+   "section": "13",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S03",
+    "S28",
+    "S12",
+    "S25",
+    "S27"
+   ]
+  },
+  {
+   "rule": "CFG-041",
+   "section": "13",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LIB-001",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-002",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26",
+    "S12"
+   ]
+  },
+  {
+   "rule": "LIB-003",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S12"
+   ]
+  },
+  {
+   "rule": "LIB-004",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-005",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-006",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-007",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S42",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-010",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-011",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-012",
+   "section": "12",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S13",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-013",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-014",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-015",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-020",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-021",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-030",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S42"
+   ]
+  },
+  {
+   "rule": "LIB-031",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "rule": "LIB-040",
+   "section": "12",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S16"
+   ]
+  },
+  {
+   "rule": "LIB-041",
+   "section": "12",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-042",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LIB-043",
+   "section": "12",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LIB-100",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "rule": "LIB-101",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "rule": "LIB-102",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "rule": "LIB-103",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S10"
+   ]
+  },
+  {
+   "rule": "LIB-110",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-111",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15",
+    "S12"
+   ]
+  },
+  {
+   "rule": "LIB-112",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-113",
+   "section": "14",
+   "evidence_class": "UNFINISHED",
+   "sources": [
+    "S15"
+   ]
+  },
+  {
+   "rule": "LIB-120",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-121",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-122",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-123",
+   "section": "14",
+   "evidence_class": "CONTRADICTORY",
+   "sources": [
+    "S26",
+    "S13"
+   ]
+  },
+  {
+   "rule": "LIB-130",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S16"
+   ]
+  },
+  {
+   "rule": "LIB-131",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-132",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": []
+  },
+  {
+   "rule": "LIB-140",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S06"
+   ]
+  },
+  {
+   "rule": "LIB-150",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-151",
+   "section": "14",
+   "evidence_class": "EXAMPLE-SUPPORTED",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-160",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "rule": "LIB-161",
+   "section": "14",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "rule": "LIB-162",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S22"
+   ]
+  },
+  {
+   "rule": "LIB-163",
+   "section": "14",
+   "evidence_class": "INFERRED",
+   "sources": [
+    "S22",
+    "S26"
+   ]
+  },
+  {
+   "rule": "LIB-170",
+   "section": "14",
+   "evidence_class": "DOCUMENTED",
+   "sources": [
+    "S05"
+   ]
+  },
+  {
+   "rule": "LIB-171",
+   "section": "14",
+   "evidence_class": "UNDOCUMENTED",
+   "sources": [
+    "S05",
+    "S18"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "phase": "R3",
+ "requirements": [
+  {
+   "id": "CONF-01",
+   "requirement": "A conforming implementation must accept the canonical-profile grammar of 03 (excluding PROPOSED productions until OD-R3-05).",
+   "section": "03"
+  },
+  {
+   "id": "CONF-02",
+   "requirement": "A conforming implementation must evaluate expression arguments left-to-right (EXP-020).",
+   "section": "05"
+  },
+  {
+   "id": "CONF-03",
+   "requirement": "A conforming implementation must treat * and / as equal-precedence, left-to-right, unless OD-R3-04 is revised.",
+   "section": "05"
+  },
+  {
+   "id": "CONF-04",
+   "requirement": "A conforming implementation must distinguish commands (no return value) from functions (Return with value).",
+   "section": "07"
+  },
+  {
+   "id": "CONF-05",
+   "requirement": "A conforming implementation must support while/ewhile with condition on exactly one end (CTL-020).",
+   "section": "08"
+  },
+  {
+   "id": "CONF-06",
+   "requirement": "A conforming implementation must support record creation via Create with named-value overrides (MEM-002).",
+   "section": "09"
+  },
+  {
+   "id": "CONF-07",
+   "requirement": "A conforming implementation must distinguish Ref[T] and Ptr[T] types and support MakeRef/TargetOf (MEM-030..MEM-032).",
+   "section": "09"
+  },
+  {
+   "id": "CONF-08",
+   "requirement": "A conforming implementation must support ErrorResponse/ContinueError/CancelError/Finally (ERR-001..ERR-003).",
+   "section": "11"
+  },
+  {
+   "id": "CONF-09",
+   "requirement": "A conforming implementation must support in-source Configuration/Info blocks with mandatory Info Name (CFG-001, CFG-005).",
+   "section": "13"
+  },
+  {
+   "id": "CONF-10",
+   "requirement": "A conforming implementation must accept S26 ExampleProgram.kl as valid canonical-profile source (15).",
+   "section": "15"
+  },
+  {
+   "id": "CONF-11",
+   "requirement": "A conforming implementation must not invent behaviour for UNDOCUMENTED constructs; it must reject or defer them explicitly.",
+   "section": "01"
+  },
+  {
+   "id": "CONF-12",
+   "requirement": "A conforming implementation must preserve variant-profile spellings (::, =#, capitalised keywords) only as documented aliases, never as canonical forms.",
+   "section": "01"
+  }
+ ]
+}

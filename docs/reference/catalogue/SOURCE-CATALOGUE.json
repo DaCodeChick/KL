@@ -693,16 +693,18 @@
    "kind": "SECONDARY CONTEXTUAL SOURCE",
    "evidence_class": "CONTEXTUAL",
    "original_url": "https://www.mail-archive.com/wine-devel@winehq.com/msg05887.html",
-   "capture_timestamp": "2001-10-27 (message date; pre-KL era)",
+   "capture_timestamp": null,
    "admission": "SECONDARY CONTEXT ONLY",
    "temporary_aliases": [
     "R2C-S001"
    ],
    "variant_of": null,
-   "provenance_classification": "SECONDARY \u2014 CONTEMPORARY",
+   "provenance_classification": "SECONDARY — CONTEMPORARY",
    "provenance_confidence": "MODERATE",
    "licensing_classification": "PUBLIC DOWNLOAD PERMITTED; REDISTRIBUTION UNESTABLISHED",
-   "evidence_use_restrictions": "Context only; claim-relative (firsthand-asserted KDX design, secondhand user reports; no KL/KRE/compiler evidence). Complete artifact locally retained only (OD-R2-001)."
+   "evidence_use_restrictions": "Context only; claim-relative (firsthand-asserted KDX design, secondhand user reports; no KL/KRE/compiler evidence). Complete artifact locally retained only (OD-R2-001).",
+   "message_date": "2001-10-27",
+   "capture_date_note": "Historical message date 2001-10-27; archive capture/retrieval date not recorded in the admitted evidence (not invented)."
   }
  ]
 }
