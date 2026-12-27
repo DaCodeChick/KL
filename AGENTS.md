@@ -50,6 +50,30 @@
 - Keep source material and generated documentation clearly
   distinguishable.
 
+## Historical evidence workflow (R2 acceptance, `758dd83`)
+
+- The unified historical evidence catalogue at
+  `docs/reference/catalogue/` is the authoritative navigation
+  and identifier layer for historical sources. Consult it
+  before citing historical evidence.
+- Permanent primary source identifiers are S01–S45
+  (S01–S26 original; S27–S45 admitted at R2 acceptance).
+  Temporary recovery identifiers (R2-S001…, R2C-S001) are
+  permanent provenance aliases; duplicates are representations
+  of their underlying document, not independent documents.
+- Secondary contextual evidence uses the CX namespace
+  (CX-01, CX-02) and must never be cited for KL language
+  semantics. Follow `docs/reference/catalogue/EVIDENCE-USE-POLICY.md`.
+- Prefer the readable Markdown/text representations for
+  reading; consult the original raw HTML in KL-old or
+  `docs/recovery/` when representation fidelity matters.
+- CX-02's complete artifact is retained locally only in the
+  ignored `docs/recovery/R2C/local-retention/` directory;
+  cite its metadata and hashes, not a public copy.
+- Do not reopen historical recovery without explicit owner
+  authorization. Recovery is accepted as complete within the
+  authorized scope.
+
 ## Operational rules
 
 - Inspect existing work before replacing it. Do not silently

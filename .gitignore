@@ -159,3 +159,6 @@ vite.config.ts.timestamp-*
 .DS_Store
 .tmp-extract/
 __pycache__/
+
+# R2 acceptance OD-R2-001: locally retained R2C-S001 complete artifacts (ignored, not backed up by Git)
+docs/recovery/R2C/local-retention/

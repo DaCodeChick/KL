@@ -1,0 +1,1023 @@
+{
+ "phase": "R2 acceptance",
+ "representations": [
+  {
+   "representation_id": "S01-RAW",
+   "source_id": "S01",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Arithmetic Overflow.html",
+   "sha256": "43bf22a49b6be2f2d4299df7ef5329b984cf4be8c9dae6ea927a9cd028edf5e2",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S01-MD",
+   "source_id": "S01",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Arithmetic Overflow.md",
+   "sha256": "c8f4a0a9909c4caa43bedf047905bd3e2e00f6a6a33dd930a1b5414428d7b561",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S02-RAW",
+   "source_id": "S02",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Command and Function References.html",
+   "sha256": "5dadcc5fc459eac54fede9e1f776ea67500e7590f074c4c74471e98c6cf715e8",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S02-MD",
+   "source_id": "S02",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Command and Function References.md",
+   "sha256": "3d3db59aafb7014cc77d11f35e3383e2d67b785c5d7fa35c0d5056828545978e",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S03-RAW",
+   "source_id": "S03",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Command Implementations.html",
+   "sha256": "812565440397e9534aae347272e7d81a1a2ca1b920a3759f766dabddacd64322",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S03-MD",
+   "source_id": "S03",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Command Implementations.md",
+   "sha256": "3881f7fbfd8b82c60025af2d1bc28848ceef493cd4bb3f1abe8cce14b60e1086",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S04-RAW",
+   "source_id": "S04",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Criticisms of Other Languages.html",
+   "sha256": "04dbcf58bf82caa032a58e24c8f40894099f598aa7263feefb199df582ab4dc4",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S04-MD",
+   "source_id": "S04",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Criticisms of Other Languages.md",
+   "sha256": "2d8239e15559f2203885b930a20923b37f974006c490ddaa84767cac389fa3ef",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S05-RAW",
+   "source_id": "S05",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Design Philosophy and Advantages.html",
+   "sha256": "1d92360c316b248e63bb637888daf86dea2c2133f767dfd2e10875e27b1daef0",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S05-MD",
+   "source_id": "S05",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Design Philosophy and Advantages.md",
+   "sha256": "580b986edb86e54508a1c2f2cb9b406a324cf13fbe81bb0fc0acfcf2eb385491",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S06-RAW",
+   "source_id": "S06",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Error Management.html",
+   "sha256": "3c67fce276e9353208007da6dfb56397265eb87ce0d788990c55c7b4d99ff96b",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S06-MD",
+   "source_id": "S06",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Error Management.md",
+   "sha256": "e112e92dcd60867ab69470ba70015c18c75fabb90d08d75bbf62b5229a719925",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S07-RAW",
+   "source_id": "S07",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Expressions.html",
+   "sha256": "1b44bd73a080efa98cfa97e3591a0b8b1c6b4a3d7fe66e6d3ec2b20ac6583b4e",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S07-MD",
+   "source_id": "S07",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Expressions.md",
+   "sha256": "2f28fdea51d8b7a5bfe0d9ea9a2250b4d070bc72e682446cea4ecbd3fbe541f1",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S08-RAW",
+   "source_id": "S08",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Flow Control.html",
+   "sha256": "ebefb77fd89a1241c9aed2e0172dda8e902b4c6ce808c8a01d4d8af6edc99f6a",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S08-MD",
+   "source_id": "S08",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Flow Control.md",
+   "sha256": "bea7f7886fbacd4147d86b5501f8aca28a13235c620fd56a10467919a4dcdc91",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S09-RAW",
+   "source_id": "S09",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/General Syntax.html",
+   "sha256": "ca94d8eea34a79a57965e0465ef442065fccb7419c218411f0a4772cb02d1573",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S09-MD",
+   "source_id": "S09",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/General Syntax.md",
+   "sha256": "bc1d834789f18ae9f6e09294af415a8ecf30359a5ca3b3557d7c01ee4081ac62",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S10-RAW",
+   "source_id": "S10",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Haxial Compiler Documentation.html",
+   "sha256": "8c48bb0551861c25d18dc545c4f859b632ce6d0945897de7ff1c5f75c10c40b3",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S10-MD",
+   "source_id": "S10",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Haxial Compiler Documentation.md",
+   "sha256": "ec8c490035e27bc4c21d03c2c4b02898eaab44bed9b0a1ff4987db66ea2b6994",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S11-RAW",
+   "source_id": "S11",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Literal Numbers.html",
+   "sha256": "76c4ee89eb3f6c66774fc323eca51faa694d845790ab136a4698f111b9fd90db",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S11-MD",
+   "source_id": "S11",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Literal Numbers.md",
+   "sha256": "cb5842cccab31269ac068f514bf268bf78277fd7d951bbd19c3b2b4a1608a8ae",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S12-RAW",
+   "source_id": "S12",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Literal_Quoted Text.html",
+   "sha256": "228c331fbdeb2a08764872f017788bbbc213478718603986ce670f7c79c9cf76",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S12-MD",
+   "source_id": "S12",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Literal_Quoted Text.md",
+   "sha256": "dde83c2f683dcc9eeb8941505dadf2024488369e510c00b164f267f20cf97d00",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S13-RAW",
+   "source_id": "S13",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/MArray.html",
+   "sha256": "d591f9535ddc6332e1cf3aef1b9b24a82f307847bd86a7af2a2f66e7d1e56ea6",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S13-MD",
+   "source_id": "S13",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/MArray.md",
+   "sha256": "c663e1532e555221ea1ed9e57eb471c19f53cbb9d7a67cbc0e576f27daad39e7",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S14-RAW",
+   "source_id": "S14",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Measurement Units.html",
+   "sha256": "63c4cb46b6a5aad7a86bf14eea61f5c796cb4f2f3ee47d7dcddf1c08ab8f4882",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S14-MD",
+   "source_id": "S14",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Measurement Units.md",
+   "sha256": "112fade965526d2485cf0a136636025cc0aff9d9ad48b77430e7516290dedca0",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S15-RAW",
+   "source_id": "S15",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/MText.html",
+   "sha256": "68779665af6a1c7758316e58d50670b450d8b37eee930541d13364ed14712785",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S15-MD",
+   "source_id": "S15",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/MText.md",
+   "sha256": "4e1d55360001da2754ae7f80c4e3efbd031e532773974c6efad591bf9bd10930",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S16-RAW",
+   "source_id": "S16",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/MURL.html",
+   "sha256": "1b7f133c8a3c22e90f0425e432cca99355106f70104becc7748906afb02632f8",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S16-MD",
+   "source_id": "S16",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/MURL.md",
+   "sha256": "6d113180b0f6675a19a57df880dc99f3fe77a9d19334cd87116c9a64b4337356",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S17-RAW",
+   "source_id": "S17",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Operator Precedence.html",
+   "sha256": "b36711e7c1f4c6aebf1df616d227464ad0841af1cb46ab86679bfee7efe08ffe",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S17-MD",
+   "source_id": "S17",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Operator Precedence.md",
+   "sha256": "d4b373775b5bdcd763fe363323f4c0a7be769102d0377694518e95eb6e2166db",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S18-RAW",
+   "source_id": "S18",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Pointers.html",
+   "sha256": "c982b4050e680830946052b9b72a4505302f03877338752470364fea6d163e50",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S18-MD",
+   "source_id": "S18",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Pointers.md",
+   "sha256": "127cceffe836c61797f9d58e4d0ca1bff93a58a606c19348467f37f3cc9bfb1d",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S19-RAW",
+   "source_id": "S19",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Records.html",
+   "sha256": "404d8094b9e0eb5afd2cb93407f63078e921189a5bef0bb0f2663c980db9f5e5",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S19-MD",
+   "source_id": "S19",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Records.md",
+   "sha256": "e950f92b260edb8fae973c70e17f083d638fbffcc819d3f30380810f76b95c8f",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S20-RAW",
+   "source_id": "S20",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Reference Subsets.html",
+   "sha256": "60e06b7a34036c6db688fad7cb0b903297a90be1bc79ed759110fb1873a08f71",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S20-MD",
+   "source_id": "S20",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Reference Subsets.md",
+   "sha256": "6f55bd9502fcd1e853c637aa70e96c14379beb9023a9e349485b29845564d1c8",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S21-RAW",
+   "source_id": "S21",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/References.html",
+   "sha256": "f8276fe7ec95cb496b32a887c240e27c94962912f91da09bb2c39823bb9d3e67",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S21-MD",
+   "source_id": "S21",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/References.md",
+   "sha256": "b00a05cf4c73776300dd3d95f76f55cfb7bc01eb8d54287c08379a7a42872825",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S22-RAW",
+   "source_id": "S22",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Table of Content.html",
+   "sha256": "3864d945185fc11e32e30268d0f064311f75b884c3cc3b0f36cf0f58b4e33143",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S22-MD",
+   "source_id": "S22",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Table of Content.md",
+   "sha256": "ba05478af9e95345ad35af19f6bd9c3d98468e2f511d64173d8b17a13725dd26",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S23-RAW",
+   "source_id": "S23",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Translate.html",
+   "sha256": "a6fc27f94aa5a0bb8a33bbee18b272f7ac113b67b583d2ab2f27e4dfef55d138",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S23-MD",
+   "source_id": "S23",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Translate.md",
+   "sha256": "331e3a0eba8852a730a60185ed163ad798fcc4bb2e9c02aa16a8a5f07a32adec",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S24-RAW",
+   "source_id": "S24",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Variable_Attribute Types.html",
+   "sha256": "e86e2a81622983374cf0aa57d0cc9cc0a32a15ead5aae7fc39ef737eaf2d6d35",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S24-MD",
+   "source_id": "S24",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Variable_Attribute Types.md",
+   "sha256": "39052ed118fc04fa6dd8528a3a94ab887475902eea337a2f57d9298e6ad1609c",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S25-RAW",
+   "source_id": "S25",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/Variables.html",
+   "sha256": "51e45916bfea0aa4290e318db71e3a0fc2bf11a3a19d34a852617d21249e2adb",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S25-MD",
+   "source_id": "S25",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/Variables.md",
+   "sha256": "e29437d17dbc7b9cf709d2377e0eea761ae03ef6e11439b4497749f489782454",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S26-RAW",
+   "source_id": "S26",
+   "kind": "ORIGINAL HTML (KL-old, read-only)",
+   "path": "KL-old/ref/examples/ExampleProgram.kl",
+   "sha256": "8c2bc1284d488e4ff12a8d4fac71eee4d1655a0f393e0e4fc82d2d32bf16a2bb",
+   "availability": "READ-ONLY ORIGINAL CORPUS",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "S26-MD",
+   "source_id": "S26",
+   "kind": "MARKDOWN MIRROR (derived, docs/reference)",
+   "path": "docs/reference/examples/ExampleProgram.kl",
+   "sha256": "8c2bc1284d488e4ff12a8d4fac71eee4d1655a0f393e0e4fc82d2d32bf16a2bb",
+   "availability": "TRACKED",
+   "temporary_alias": null
+  },
+  {
+   "representation_id": "R2-S001",
+   "source_id": "S27",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-configurations-20080907191614.html",
+   "sha256": "dd4a4f48f26bf74b5f9b5b89f6e6f1f08054c21859ea896b7907543dbdc7763f",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S001",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080907191614",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S001-MD",
+   "source_id": "S27",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-configurations-20080907191614.md",
+   "sha256": "f8a3cda023226bf0c4f701d5d961454118a8627f89b2be6ac056e8562a82ca21",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S001"
+  },
+  {
+   "representation_id": "R2-S002",
+   "source_id": "S28",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-func-impls-20081121040833.html",
+   "sha256": "15ec2375e34c8c4b519d87aa38588522efcc72da25b94cdfb8104661faab3824",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S002",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121040833",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S002-MD",
+   "source_id": "S28",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-func-impls-20081121040833.md",
+   "sha256": "625ddedcbbfd662e88f2a90fbddde1f724fd06363f771d45189a7571ee047462",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S002"
+  },
+  {
+   "representation_id": "R2-S003",
+   "source_id": "S29",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-MFile-20080605011122.html",
+   "sha256": "afc80d04ce5893f1514e6bc6b752f8515739d631ae44b01d7a1ad6e7f2da001c",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S003",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080605011111",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S003-MD",
+   "source_id": "S29",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-MFile-20080605011122.md",
+   "sha256": "a0e0f426994f57beee0cd478500bdb64ff075d3d8ca7a081ebc282fa8919f412",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S003"
+  },
+  {
+   "representation_id": "R2-S004",
+   "source_id": "S26",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/other/R2-ExampleProgram.kl.txt-20080604082514",
+   "sha256": "6d69638a5ef897f5622bb78c969d0928a11b9c3fee92efcf48799e0e73e60431",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S004",
+   "admission": "RETENTION / DUPLICATE",
+   "capture_timestamp": "20080604082514",
+   "duplicate_classification": "ARCHIVE-INFRASTRUCTURE VARIANT"
+  },
+  {
+   "representation_id": "R2-S005",
+   "source_id": "S26",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/other/R2-ExampleProgram.kl.txt-20080604082514-id_.txt",
+   "sha256": "28c9db2ad221bc5656a0e45689d9573b6a02806e7e0ccb60da578efb83d21c43",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S005",
+   "admission": "RETENTION / DUPLICATE",
+   "capture_timestamp": "20080604082514",
+   "duplicate_classification": "FORMATTING VARIANT"
+  },
+  {
+   "representation_id": "R2-S006",
+   "source_id": "S30",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-download-20081011231332.html",
+   "sha256": "a9440e22c509a1ea4be7638f314592aedaa2561948168875e326db5e29cfc76a",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S006",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081011231332",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S006-MD",
+   "source_id": "S30",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-download-20081011231332.md",
+   "sha256": "33d2ac708c076ae4d1ed5deb3f9c2eb2b28c7bc766ba74e40d612520fbb81532",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S006"
+  },
+  {
+   "representation_id": "R2-S007",
+   "source_id": "S30",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-download-20080604082525.html",
+   "sha256": "a949e973efb75591c4c6ea40131eb7f7ce66ba60935c89c45e31cfd069167854",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S007",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080604082525",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S007-MD",
+   "source_id": "S30",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-download-20080604082525.md",
+   "sha256": "418415f99c3717d680d9a34f1451ccb39da25df69289f37c5d890f2f4ab3a618",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S007"
+  },
+  {
+   "representation_id": "R2-S008",
+   "source_id": "S31",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-download-20080725184710.html",
+   "sha256": "48a6fe053cbd2cae507a80e2d39baf66e77d6267bbc7b35425d8887c890ef97c",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S008",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080725184710",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S008-MD",
+   "source_id": "S31",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-download-20080725184710.md",
+   "sha256": "0913cf7e9cc461833a5ea508514cabdc5ad4345e85afff02db2d8cb99b6c80a0",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S008"
+  },
+  {
+   "representation_id": "R2-S009",
+   "source_id": "S32",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-download-old-20081121054419.html",
+   "sha256": "146eda49098801f725dc1c0d2b292c03bd7fb79e4f9945cb99578626308cd213",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S009",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121054419",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S009-MD",
+   "source_id": "S32",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-download-old-20081121054419.md",
+   "sha256": "3fe6a3fab937a92b67b0fea12c87c56d914fa02b05c07e506a2f4b7da71c30a9",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S009"
+  },
+  {
+   "representation_id": "R2-S010",
+   "source_id": "S33",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-cmd-impls-20081121022402.html",
+   "sha256": "c74434f0862ed8259ef0f3b7787006bf3ef956c6cbf9630deea3c4781cc61037",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S010",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121022402",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S010-MD",
+   "source_id": "S33",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-cmd-impls-20081121022402.md",
+   "sha256": "29ac37d9b5d4934454a8f3b81485d5d909597d9d4f516494221120fe2094e106",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S010"
+  },
+  {
+   "representation_id": "R2-S011",
+   "source_id": "S34",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-expressions-20080907193003.html",
+   "sha256": "67635279000f82ac15ef3f917aa8bd3200c9eb9d1f56f84945beccb62a8c39a3",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S011",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080907193003",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S011-MD",
+   "source_id": "S34",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-expressions-20080907193003.md",
+   "sha256": "eb946d7375c284cea6371646aab5511a882ffd18892844e04e3c9a458e51e264",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S011"
+  },
+  {
+   "representation_id": "R2-S012",
+   "source_id": "S35",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-flow-control-20081121055938.html",
+   "sha256": "9b747bb817e8c9953cfa59156c3204a0db4bcd5a2c1712280c329f6d565a0351",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S012",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121055938",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S012-MD",
+   "source_id": "S35",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-flow-control-20081121055938.md",
+   "sha256": "9058c68c098b753809dfed86edcbf458f5d8aee41af7d68849c946e99f5b7c87",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S012"
+  },
+  {
+   "representation_id": "R2-S013",
+   "source_id": "S36",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-philos-and-adv-20080907191720.html",
+   "sha256": "ddf0eddf0f40bc92c66b83caa57c2b03443392f7ff59ae61877d631bb13db24c",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S013",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080907191720",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S013-MD",
+   "source_id": "S36",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-philos-and-adv-20080907191720.md",
+   "sha256": "716d2f5401f77597866bba11a4a0b536f0c6e04f0919787bc7f9187282bef8f2",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S013"
+  },
+  {
+   "representation_id": "R2-S014",
+   "source_id": "S37",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-records-tuples-20081121014653.html",
+   "sha256": "72612c39c9d4986f6f4c241bc56446ac9bd660204684802d425f7c71e3247c6b",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S014",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121014653",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S014-MD",
+   "source_id": "S37",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-records-tuples-20081121014653.md",
+   "sha256": "48f9d55d5a422429b2f67d5dbe5264761e8b7b8b039eca628c7fdbec9dc8bee5",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S014"
+  },
+  {
+   "representation_id": "R2-S015",
+   "source_id": "S38",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-references-20081121055343.html",
+   "sha256": "5fc54a1b65ea6590bc0a9631066951c6a27bc8d31998318c1e8bde57d6112b0e",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S015",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121055343",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S015-MD",
+   "source_id": "S38",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-references-20081121055343.md",
+   "sha256": "edb818d0c496dd47bc1172872364ab279f4e0200d91c485bd59145f119663ffa",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S015"
+  },
+  {
+   "representation_id": "R2-S016",
+   "source_id": "S39",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-variables-20081121030500.html",
+   "sha256": "c879c2c8eef2d9bdf5fa9ba5e7305f8535b49c644963a6169988ec1d7c1ece8c",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S016",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081121030500",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S016-MD",
+   "source_id": "S39",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-variables-20081121030500.md",
+   "sha256": "88733f1216c34c507d48fda2861a9f98cf399b52cb3231029409de65f343a1b8",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S016"
+  },
+  {
+   "representation_id": "R2-S017",
+   "source_id": "S24",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-attrib-types-20080605083935.html",
+   "sha256": "86f93ec7fe8651c23342d68783a6ba3aac4bf3a32bfae6a59176ecd50c5a6e5b",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S017",
+   "admission": "RETENTION / DUPLICATE",
+   "capture_timestamp": "20080605083935",
+   "duplicate_classification": "EXACT-EXTRACTED-BODY DUPLICATE"
+  },
+  {
+   "representation_id": "R2-S017-MD",
+   "source_id": "S24",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-attrib-types-20080605083935.md",
+   "sha256": "09a3eeb0fa141ed96fa9cf07260c5f29c43a47f35f4de51946285921be5bfcf8",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S017"
+  },
+  {
+   "representation_id": "R2-S018",
+   "source_id": "S09",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-gensyntax-20080605083958.html",
+   "sha256": "1670115d962fabdea51a5f5d30c72417bd5e99ae1da1599101b1986c7323caf1",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S018",
+   "admission": "RETENTION / DUPLICATE",
+   "capture_timestamp": "20080605083958",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)"
+  },
+  {
+   "representation_id": "R2-S018-MD",
+   "source_id": "S09",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-gensyntax-20080605083958.md",
+   "sha256": "eeefacfc8857f04b4e0b5e2f369b0859f2d772192cf73cf0bce8dd5843efe2e5",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S018"
+  },
+  {
+   "representation_id": "R2-S019",
+   "source_id": "S11",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-literal-numbers-20080605084000.html",
+   "sha256": "6b2c691fcbd108ddc2f664c6f4919200a46ce09b7155d2b980f36e56ab0dabe9",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S019",
+   "admission": "RETENTION / DUPLICATE",
+   "capture_timestamp": "20080605084000",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT (ONE-LINE CONTENT DIFFERENCE)"
+  },
+  {
+   "representation_id": "R2-S019-MD",
+   "source_id": "S11",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-literal-numbers-20080605084000.md",
+   "sha256": "c4f3c54a4c06eea556cf6e515ce4e9f2bde1ab527334cee3ece80601e5dc7027",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S019"
+  },
+  {
+   "representation_id": "R2-S020",
+   "source_id": "S40",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-literal-text-20080605084007.html",
+   "sha256": "04e6b9a861f54afe0bcaa492df7869feba963bffc581f96fc661a38b27428874",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S020",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080605084007",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S020-MD",
+   "source_id": "S40",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-literal-text-20080605084007.md",
+   "sha256": "5fc7b762ec33b0721a4f67cd0c6e0900ec633064fe9d7ea1fb048cb6dbfe5545",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S020"
+  },
+  {
+   "representation_id": "R2-S021",
+   "source_id": "S41",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-expressions-20080605083715.html",
+   "sha256": "ed9679605d0699d8066dea06a6439699be13eec3f5a68a35bcd4808de74e57f6",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S021",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080605083715",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S021-MD",
+   "source_id": "S41",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-expressions-20080605083715.md",
+   "sha256": "0a2826dad3bfa737fffbceba826a46b83990f4554b565faf936a54e9825905cd",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S021"
+  },
+  {
+   "representation_id": "R2-S022",
+   "source_id": "S42",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-docs-index-20080604082520.html",
+   "sha256": "6e5347264c72e26ef71bbcde28a4383f23f9b2c446b37a511070814ceb90d448",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S022",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20080604082520",
+   "duplicate_classification": "SUBSTANTIVE HISTORICAL VARIANT"
+  },
+  {
+   "representation_id": "R2-S022-MD",
+   "source_id": "S42",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-docs-index-20080604082520.md",
+   "sha256": "e984d31c9892f88ec3026d7cf1688ec7446748c904c77f8f6ab0b627946c20a7",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S022"
+  },
+  {
+   "representation_id": "R2-S023",
+   "source_id": "S43",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-compiler-landing-20081011045229.html",
+   "sha256": "65fb9b6491d3a59fc9ddb8f4b6d1fce1e4953f793d28f1e655d868cbe4861ed4",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S023",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20081011045229",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S023-MD",
+   "source_id": "S43",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-compiler-landing-20081011045229.md",
+   "sha256": "fe0b75419c790e330a7a5426bf2e590a1f045ebc3cb9b00a25781781f9fa8045",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S023"
+  },
+  {
+   "representation_id": "R2-S024",
+   "source_id": "S44",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-kre-landing-20071115181625.html",
+   "sha256": "a43b212ed0b3fe290f947c029cfd3eb29c7c9ca063e7f5ff1df3f88599827d46",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S024",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20071216052145",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S024-MD",
+   "source_id": "S44",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-kre-landing-20071115181625.md",
+   "sha256": "ab9e5133e8ce18f339a0b04dc762e345103d8dfcf07d11df8bd0d47e07c3c6f4",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S024"
+  },
+  {
+   "representation_id": "R2-S025",
+   "source_id": "CX-01",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-secondary-technowiki-history.html",
+   "sha256": "583ad6f38d176beb0eb0c8346294dfb9a328ca53e8d633db33e1c23321787fb8",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S025",
+   "admission": "SECONDARY CONTEXT ONLY",
+   "capture_timestamp": null,
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S025-MD",
+   "source_id": "CX-01",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-secondary-technowiki-history.md",
+   "sha256": "bb7d4f056fb4de6a2379a3769b41525db18cf7c8e138bc0d72b6472a491e182a",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S025"
+  },
+  {
+   "representation_id": "R2-S026",
+   "source_id": "S45",
+   "kind": "R2 RAW CAPTURE",
+   "path": "docs/recovery/R2/raw/html/R2-haxial-home-cessation-20090803062008.html",
+   "sha256": "9618ee723bdaa1dfa6283244e2bc550ef8e95f2e8ad1d6322df188858538118a",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S026",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "capture_timestamp": "20090803062008",
+   "duplicate_classification": "DISTINCT HISTORICAL DOCUMENT"
+  },
+  {
+   "representation_id": "R2-S026-MD",
+   "source_id": "S45",
+   "kind": "R2 DERIVED MARKDOWN",
+   "path": "docs/recovery/R2/derived/markdown/R2-haxial-home-cessation-20090803062008.md",
+   "sha256": "e9410f762bb6a031a5d6f0ff5d66a6fbfa070428c4171d5afe4786046084e792",
+   "availability": "TRACKED",
+   "temporary_alias": "R2-S026"
+  },
+  {
+   "representation_id": "R2C-S001",
+   "source_id": "CX-02",
+   "kind": "R2C RAW HTML (mail-archive rendering)",
+   "path": "docs/recovery/R2C/local-retention/R2C-S001-wine-devel-msg05887-20011027.html",
+   "sha256": "2f3c797688917cbb631153d75d0f38852447a04efebc50285989d7a132f7cc05",
+   "availability": "LOCAL-ONLY RETAINED (ignored; OD-R2-001)",
+   "temporary_alias": "R2C-S001",
+   "admission": "SECONDARY CONTEXT ONLY",
+   "historical_tracked_path": "docs/recovery/R2C/raw/other/R2C-S001-wine-devel-msg05887-20011027.html"
+  },
+  {
+   "representation_id": "R2C-S001-TXT",
+   "source_id": "CX-02",
+   "kind": "R2C DERIVED TEXT",
+   "path": "docs/recovery/R2C/local-retention/R2C-S001-wine-devel-msg05887-20011027.txt",
+   "sha256": "3b91e9f871c9b31afdef37f5e0235a99fc126e51c5693ccb17d34707e2cde9b7",
+   "availability": "LOCAL-ONLY RETAINED (ignored; OD-R2-001)",
+   "temporary_alias": "R2C-S001",
+   "admission": "SECONDARY CONTEXT ONLY",
+   "historical_tracked_path": "docs/recovery/R2C/derived/text/R2C-S001-wine-devel-msg05887-20011027.txt"
+  }
+ ]
+}

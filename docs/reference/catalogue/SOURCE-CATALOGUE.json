@@ -1,0 +1,708 @@
+{
+ "phase": "R2 acceptance",
+ "accepted_revision": "758dd839f30a85a613622d77da363bfaea79013b",
+ "note": "Primary identifiers S01-S45 (26 original + 19 newly admitted). Contextual namespace CX-*. Duplicates are representations, not documents.",
+ "documents": [
+  {
+   "source_id": "S01",
+   "title": "Arithmetic Overflow",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/arith-overflow.html",
+   "capture_timestamp": "20090304180552",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S02",
+   "title": "Command and Function References",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/cmd-refs.html",
+   "capture_timestamp": "20090105183215",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S03",
+   "title": "Command Implementations",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/cmd-impls.html",
+   "capture_timestamp": "20080605083950",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S04",
+   "title": "Criticisms of Other Languages",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/other-langs.html",
+   "capture_timestamp": "20090105193325",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S05",
+   "title": "Design Philosophy and Advantages",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/philos-and-adv.html",
+   "capture_timestamp": "20090105192931",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S06",
+   "title": "Error Management",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/errors.html",
+   "capture_timestamp": "20080605083953",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S07",
+   "title": "Expressions",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/expressions.html",
+   "capture_timestamp": "20090105162657",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S08",
+   "title": "Flow Control",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/flow-control.html",
+   "capture_timestamp": "20080605011122",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S09",
+   "title": "General Syntax",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/gensyntax.html",
+   "capture_timestamp": "20090105190433",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date.",
+   "retained_representations": [
+    "R2-S018"
+   ]
+  },
+  {
+   "source_id": "S10",
+   "title": "Haxial Compiler Documentation",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/",
+   "capture_timestamp": "20081121002135",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S11",
+   "title": "Literal Numbers",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/literal-numbers.html",
+   "capture_timestamp": "20090401163813",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date.",
+   "retained_representations": [
+    "R2-S019"
+   ]
+  },
+  {
+   "source_id": "S12",
+   "title": "Literal_Quoted Text",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/literal-text.html",
+   "capture_timestamp": "20090218070018",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S13",
+   "title": "MArray",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/MArray.html",
+   "capture_timestamp": "20080605083720",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S14",
+   "title": "Measurement Units",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/measurement-units.html",
+   "capture_timestamp": "20081013101616",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S15",
+   "title": "MText",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/MText.html",
+   "capture_timestamp": "20080620003500",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S16",
+   "title": "MURL",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/MURL.html",
+   "capture_timestamp": "20080605083911",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S17",
+   "title": "Operator Precedence",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/oper-prec.html",
+   "capture_timestamp": "20080605084012",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S18",
+   "title": "Pointers",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/docs/pointers.html",
+   "capture_timestamp": "20090105204428",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S19",
+   "title": "Records",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/records-tuples.html",
+   "capture_timestamp": "20080605084017",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S20",
+   "title": "Reference Subsets",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/refsubsets.html",
+   "capture_timestamp": "20080605084027",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S21",
+   "title": "References",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/references.html",
+   "capture_timestamp": "20080605084022",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S22",
+   "title": "Table of Content",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/compiler/HCLibDoc/",
+   "capture_timestamp": "20090105205426",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S23",
+   "title": "Translate",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/translate.html",
+   "capture_timestamp": "20080605084032",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S24",
+   "title": "Variable_Attribute Types",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/attrib-types.html",
+   "capture_timestamp": "20080605083935",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date.",
+   "retained_representations": [
+    "R2-S017"
+   ]
+  },
+  {
+   "source_id": "S25",
+   "title": "Variables",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/variables.html",
+   "capture_timestamp": "20080605084044",
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date."
+  },
+  {
+   "source_id": "S26",
+   "title": "examples/ExampleProgram.kl",
+   "kind": "ORIGINAL HISTORICAL SOURCE",
+   "evidence_class": "PRIMARY",
+   "original_url": null,
+   "capture_timestamp": null,
+   "admission": "ORIGINAL CORPUS (R1, preserved)",
+   "temporary_aliases": [],
+   "variant_of": null,
+   "evidence_use_restrictions": "Primary historical evidence; cite by source id. Capture date is not publication date.",
+   "retained_representations": [
+    "R2-S004",
+    "R2-S005"
+   ]
+  },
+  {
+   "source_id": "S27",
+   "title": "Configurations (KRE)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/configurations.html",
+   "capture_timestamp": "20080907191614",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S001"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S28",
+   "title": "Function Implementations (KRE)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/func-impls.html",
+   "capture_timestamp": "20081121040833",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S002"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S29",
+   "title": "MFile Module (contents)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/MFile.html",
+   "capture_timestamp": "20080605011111",
+   "requested_capture_timestamp": "20080605011122",
+   "embedded_capture_timestamp": "20080605011111",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S003"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S30",
+   "title": "Compiler download directory (2008-10-11)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/download/",
+   "capture_timestamp": "20081011231332",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S006",
+    "R2-S007"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S31",
+   "title": "KRE download directory",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/download/",
+   "capture_timestamp": "20080725184710",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S008"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S32",
+   "title": "KRE download/old directory",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/download/old/",
+   "capture_timestamp": "20081121054419",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S009"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S33",
+   "title": "Command Implementations (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/cmd-impls.html",
+   "capture_timestamp": "20081121022402",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S010"
+   ],
+   "variant_of": "S03",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S34",
+   "title": "Expressions (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/expressions.html",
+   "capture_timestamp": "20080907193003",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S011"
+   ],
+   "variant_of": "S07",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S35",
+   "title": "Flow Control (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/flow-control.html",
+   "capture_timestamp": "20081121055938",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S012"
+   ],
+   "variant_of": "S08",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S36",
+   "title": "Design Philosophy and Advantages (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/philos-and-adv.html",
+   "capture_timestamp": "20080907191720",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S013"
+   ],
+   "variant_of": "S05",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S37",
+   "title": "Records and Tuples (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/records-tuples.html",
+   "capture_timestamp": "20081121014653",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S014"
+   ],
+   "variant_of": "S19",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S38",
+   "title": "References (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/references.html",
+   "capture_timestamp": "20081121055343",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S015"
+   ],
+   "variant_of": "S21",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S39",
+   "title": "Variables (KRE variant)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com/products/kre/docs/variables.html",
+   "capture_timestamp": "20081121030500",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S016"
+   ],
+   "variant_of": "S25",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S40",
+   "title": "Literal/Quoted Text (early capture)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/literal-text.html",
+   "capture_timestamp": "20080605084007",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S020"
+   ],
+   "variant_of": "S12",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S41",
+   "title": "Expressions (early capture)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/expressions.html",
+   "capture_timestamp": "20080605083715",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S021"
+   ],
+   "variant_of": "S07",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S42",
+   "title": "Compiler Documentation index (early capture)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/docs/",
+   "capture_timestamp": "20080604082520",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S022"
+   ],
+   "variant_of": "S10",
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S43",
+   "title": "Haxial Compiler landing page",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/compiler/",
+   "capture_timestamp": "20081011045229",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S023"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "S44",
+   "title": "KRE landing page",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/products/kre/",
+   "capture_timestamp": "20071216052145",
+   "requested_capture_timestamp": "20071115181625",
+   "embedded_capture_timestamp": "20071216052145",
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S024"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "CX-01",
+   "title": "Haxial KDX - History (technowiki)",
+   "kind": "SECONDARY CONTEXTUAL SOURCE",
+   "evidence_class": "CONTEXTUAL",
+   "original_url": "https://kdx.technowiki.info/history.php",
+   "capture_timestamp": null,
+   "admission": "SECONDARY CONTEXT ONLY",
+   "temporary_aliases": [
+    "R2-S025"
+   ],
+   "variant_of": null,
+   "provenance_classification": "SECONDARY - RETROSPECTIVE",
+   "provenance_confidence": "MODERATE",
+   "evidence_use_restrictions": "Context only; never language-semantics evidence."
+  },
+  {
+   "source_id": "S45",
+   "title": "Haxial Software home page (cessation)",
+   "kind": "ADMITTED PRIMARY HISTORICAL DOCUMENT",
+   "evidence_class": "PRIMARY",
+   "original_url": "http://www.haxial.com:80/",
+   "capture_timestamp": "20090803062008",
+   "requested_capture_timestamp": null,
+   "embedded_capture_timestamp": null,
+   "admission": "RECOMMENDED PRIMARY EVIDENCE",
+   "temporary_aliases": [
+    "R2-S026"
+   ],
+   "variant_of": null,
+   "provenance_classification": "PRIMARY - ORIGINAL HAXIAL PUBLICATION",
+   "provenance_confidence": "HIGH",
+   "evidence_use_restrictions": "Primary historical evidence; cite the specific representation (capture). Substantive variants are cited separately; no tree supersedes the other; documentation does not establish shipped behaviour."
+  },
+  {
+   "source_id": "CX-02",
+   "title": "WINE and Haxial programs (wine-devel@winehq.com mailing-list post)",
+   "kind": "SECONDARY CONTEXTUAL SOURCE",
+   "evidence_class": "CONTEXTUAL",
+   "original_url": "https://www.mail-archive.com/wine-devel@winehq.com/msg05887.html",
+   "capture_timestamp": "2001-10-27 (message date; pre-KL era)",
+   "admission": "SECONDARY CONTEXT ONLY",
+   "temporary_aliases": [
+    "R2C-S001"
+   ],
+   "variant_of": null,
+   "provenance_classification": "SECONDARY \u2014 CONTEMPORARY",
+   "provenance_confidence": "MODERATE",
+   "licensing_classification": "PUBLIC DOWNLOAD PERMITTED; REDISTRIBUTION UNESTABLISHED",
+   "evidence_use_restrictions": "Context only; claim-relative (firsthand-asserted KDX design, secondhand user reports; no KL/KRE/compiler evidence). Complete artifact locally retained only (OD-R2-001)."
+  }
+ ]
+}
