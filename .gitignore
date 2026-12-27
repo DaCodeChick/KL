@@ -156,4 +156,6 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 
+.DS_Store
+.tmp-extract/
 __pycache__/
