@@ -1,0 +1,224 @@
+{
+ "phase": "R4",
+ "decisions": [
+  {
+   "id": "A1",
+   "group": "A",
+   "covers": [
+    "OD-R3-01",
+    "OD-R3-03"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Canonical Historical Reconstruction Profile; lowercase declaration forms per historical evidence; per-construct justification; no implied chronology; no dialects/normalization",
+   "authorized_by": "project owner (stage 2)"
+  },
+  {
+   "id": "A2",
+   "group": "A",
+   "covers": [
+    "OD-R3-02"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "TText/TArray canonical variable model; RText/RNumArray historical variants outside canonical baseline",
+   "authorized_by": "project owner (stage 2)"
+  },
+  {
+   "id": "A3",
+   "group": "A",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "#= canonical rebinding operator; =# documented historical variant",
+   "authorized_by": "project owner (stage 2)"
+  },
+  {
+   "id": "A4",
+   "group": "A",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Dot qualification canonical; :: historical variant",
+   "authorized_by": "project owner (stage 2)"
+  },
+  {
+   "id": "A5",
+   "group": "A",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Case-sensitive identifiers/keywords; no universal lowercase policy; preserve exact historical capitalization (While, Create, Configuration, ErrorResponse, ...)",
+   "authorized_by": "project owner (stage 2, with clarification)"
+  },
+  {
+   "id": "A6",
+   "group": "A",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Alternate historical syntax preserved in variant register only; no automatic canonical acceptance",
+   "authorized_by": "project owner (stage 2)"
+  },
+  {
+   "id": "B1",
+   "group": "B",
+   "covers": [
+    "OD-R3-04"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Uniform flat left-to-right grouping for all binary infix operators; parentheses override; prefix structure explicit; comparison/logical extension is owner policy",
+   "authorized_by": "project owner (stage 3)"
+  },
+  {
+   "id": "B2",
+   "group": "B",
+   "covers": [
+    "OD-R3-07"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Checked/safety by default (S01); Unchecked scope preserved (S33); circular arithmetic wraps without overflow error",
+   "authorized_by": "project owner (stage 3)"
+  },
+  {
+   "id": "B3",
+   "group": "B",
+   "covers": [
+    "OD-R3-13"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Division by zero = catchable language error (owner policy)",
+   "authorized_by": "project owner (stage 3)"
+  },
+  {
+   "id": "C1",
+   "group": "C",
+   "covers": [
+    "OD-R3-06",
+    "OD-R3-10"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Automatic memory management: references never dangle; target alive while reference reachable; assignment does not invalidate other references; scope exit does not invalidate reachable targets; nullable may be Null; unnullable always valid; reclamation timing unobservable; mechanism deferred to D1 (owner policy)",
+   "authorized_by": "project owner (stage 4)"
+  },
+  {
+   "id": "D1",
+   "group": "D",
+   "covers": [
+    "OD-R3-05",
+    "OD-R3-09"
+   ],
+   "status": "PENDING",
+   "choice": null
+  },
+  {
+   "id": "E1",
+   "group": "E",
+   "covers": [
+    "OD-R3-11"
+   ],
+   "status": "PENDING",
+   "choice": null
+  },
+  {
+   "id": "F1",
+   "group": "F",
+   "covers": [
+    "OD-R3-08"
+   ],
+   "status": "PENDING",
+   "choice": null
+  },
+  {
+   "id": "G1",
+   "group": "G",
+   "covers": [
+    "OD-R3-12"
+   ],
+   "status": "PENDING",
+   "choice": null
+  },
+  {
+   "id": "B7",
+   "group": "B-supplemental",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "IEEE 754 default FP semantics: signed infinity on nonzero/0, NaN on 0/0, signed zero preserved, no FP errors/traps, unordered NaN comparisons, int->float rounds, float->int truncates toward zero; NaN/inf/out-of-range float->int = catchable KL error (owner policy)",
+   "authorized_by": "project owner (stage 4)"
+  },
+  {
+   "id": "D1",
+   "group": "D",
+   "covers": [
+    "C4"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Copy-back: normal return/fall-through/CancelError yes (initialized outputs only); ContinueError propagation/unhandled error no; declaration order; no rollback of side effects; uninitialized Out leaves destination unchanged on CancelError (owner policy)",
+   "authorized_by": "project owner (stage 5)"
+  },
+  {
+   "id": "D2",
+   "group": "D",
+   "covers": [
+    "OD-R3-05"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Restricted single-value exact-match switch admitted: selector once, constant cases, no fallthrough, stacked cases share body, default; (no colon) after cases, at most one; switch is not a break/continue target; ranges/multi-value/action switch deferred (owner reconstruction)",
+   "authorized_by": "project owner (stage 5)"
+  },
+  {
+   "id": "D3",
+   "group": "D",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Translate/aso excluded from baseline; evidence preserved; future admission needs dedicated authorization",
+   "authorized_by": "project owner (stage 5)"
+  },
+  {
+   "id": "D4",
+   "group": "D",
+   "covers": [
+    "OD-R3-09"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "S06 error model adopted as historically established (chain search, hidden base, ContinueError/CancelError, errType/errInfo, no handler re-entry, Finally mutual exclusion); implementation deferred to D1",
+   "authorized_by": "project owner (stage 5)"
+  },
+  {
+   "id": "E1",
+   "group": "E",
+   "covers": [
+    "OD-R3-11"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "MText.GetSize/Truncate byte-based on logical encoded content; boundary-validated truncation; invalid offsets/boundaries = catchable error, text unchanged (owner policy with clarification)",
+   "authorized_by": "project owner (stage 6)"
+  },
+  {
+   "id": "E2",
+   "group": "E",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Unicode scalar values (U+0000-U+10FFFF excl. surrogates) as logical character unit; per-operation index units determined independently; invalid scalars/boundaries = catchable error, no U+FFFD substitution (owner policy)",
+   "authorized_by": "project owner (stage 6)"
+  },
+  {
+   "id": "E3",
+   "group": "E",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Logical character count distinguished from encoded byte size; no undocumented public count API; no implicit normalization",
+   "authorized_by": "project owner (stage 6)"
+  },
+  {
+   "id": "E4",
+   "group": "E",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Array count = element count (0-based, subset, shifting preserved); payload size formula only for contiguous fixed-size arrays; reference targets excluded; capacity not conflated (owner policy)",
+   "authorized_by": "project owner (stage 6)"
+  },
+  {
+   "id": "E5",
+   "group": "E",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "S14 binary measurement units preserved (KB=1024 etc.); no decimal SI replacement",
+   "authorized_by": "project owner (stage 6)"
+  }
+ ]
+}
