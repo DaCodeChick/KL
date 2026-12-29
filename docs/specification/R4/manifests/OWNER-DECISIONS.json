@@ -219,6 +219,40 @@
    "status": "AUTHORIZED",
    "choice": "S14 binary measurement units preserved (KB=1024 etc.); no decimal SI replacement",
    "authorized_by": "project owner (stage 6)"
+  },
+  {
+   "id": "F1",
+   "group": "F",
+   "covers": [
+    "OD-R3-08"
+   ],
+   "status": "AUTHORIZED",
+   "choice": "Both entry mechanisms supported: Info InitCommand (mandatory per Configuration) and SetInitCmd (configuration-free files); SetInitCmd in included files must not override selected configuration; same command permitted, different = compile-time conflict; unselected configurations do not conflict (owner policy)",
+   "authorized_by": "project owner (stage 7)"
+  },
+  {
+   "id": "F2",
+   "group": "F",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Multiple configurations preserved; single auto-selected; multiple require explicit selection, else ambiguity diagnostic; no filesystem/enumeration-order dependence; invocation mechanism deferred to D1 (owner policy, modified)",
+   "authorized_by": "project owner (stage 7)"
+  },
+  {
+   "id": "F3",
+   "group": "F",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "Unknown Info types = compile-time error; documented Info behavior preserved; no invented directives; no global safety-check configuration (owner policy)",
+   "authorized_by": "project owner (stage 7)"
+  },
+  {
+   "id": "F4",
+   "group": "F",
+   "covers": [],
+   "status": "AUTHORIZED",
+   "choice": "SetInitCmd top-level only, after final emodule, only in files without a Configuration block; invalid placement = compile-time error (owner policy)",
+   "authorized_by": "project owner (stage 7)"
   }
  ]
 }

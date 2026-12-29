@@ -69,6 +69,19 @@ Records only explicit project-owner authorizations. Recommendations are never re
 | E4 | Array size semantics | **APPROVED WITH CLARIFICATION.** Count = element count (0-based, subset, shifting preserved); payload formula only for contiguous fixed-size arrays; reference targets excluded; capacity distinct. |
 | E5 | Measurement units | **APPROVED WITH CLARIFICATION.** S14 binary units preserved (KB = 1024, etc.). |
 
-## Decision Groups F–G
+## Decision Group F — Configuration and entry point
 
-Pending. See `02-owner-decision-briefing.md` for the proposed groups. No authorization is recorded for any F–G decision.
+**Authorized by project owner, stage 7 response.** Covers OD-R3-08.
+
+| ID | Decision | Authorized choice |
+|---|---|---|
+| F1 | Entry-point coexistence | **APPROVED WITH CLARIFICATION.** Both mechanisms supported; `Info InitCommand` mandatory per Configuration; `SetInitCmd` in included files must not override a selected configuration; same command permitted, different = compile-time conflict; configuration-free programs require unambiguous `SetInitCmd`. |
+| F2 | Configuration selection | **APPROVED WITH MODIFICATION.** Single configuration auto-selected; multiple require explicit selection (ambiguity diagnostic otherwise); no enumeration-order dependence; invocation mechanism deferred to D1. |
+| F3 | Unknown `Info` types | **APPROVED.** Unknown `Info` types = compile-time error; documented `Info` behavior preserved; no invented directives or global safety-check configuration. |
+| F4 | `SetInitCmd` placement | **APPROVED.** Top-level only, after final `emodule`, only in files without a `Configuration` block; invalid placement = compile-time error. |
+
+Source-inclusion mechanisms (`IncludeFile`, `InputFolder`, `InputFolderDescend`, `OutputFolder`) and all other documented `Info` directives are preserved as historically established (S27). Backend availability is classified separately from language-level semantics.
+
+## Decision Group G
+
+Pending. See `02-owner-decision-briefing.md`. No authorization is recorded for any G decision.
